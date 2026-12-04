@@ -1409,8 +1409,8 @@ controleren en, indien onaf, over te nemen — met expliciete nadruk op **geen d
 
 ## 2026-12-04 — Product tijdelijk niet leverbaar: vlag in plaats van pagina offline halen
 
-Amare NL leverde Sunset, Restore en Ignite for HIM niet meer (hun product-URL redirect naar shop-all). Pagina's NIET op 404 zetten: `/sunset` stond op positie ~3 in Google. In plaats daarvan: `"unavailable": true` in `data/products/<slug>.json` + `npx tsx scripts/generate-product-index.ts`.
+Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect naar shop-all). Sunset stond kort ook uit, maar is op 04-12 op verzoek van de eigenaar weer als beschikbaar gemarkeerd (live Amare-link redirectte op dat moment nog naar shop-all: bij klachten eerst die link controleren). Pagina's NIET op 404 zetten: `/sunset` stond op positie ~3 in Google. In plaats daarvan: `"unavailable": true` in `data/products/<slug>.json` + `npx tsx scripts/generate-product-index.ts`.
 - `AffiliateCTA` toont dan automatisch "Tijdelijk niet leverbaar" (geen klik, geen tracking), `StickyMobileCTA` verdwijnt.
-- `UnavailableNotice` (bovenaan `/sunset`, `/restore`, `/producten/[slug]`) toont alternatieven + een affiliate-knop naar Amare shop-all, zodat de bezoeker met affiliate-ID in de winkel blijft.
+- `UnavailableNotice` (bovenaan `/restore` en `/producten/[slug]`) toont alternatieven + een affiliate-knop naar Amare shop-all, zodat de bezoeker met affiliate-ID in de winkel blijft.
 - Schema krijgt `OutOfStock`. Terugzetten: vlag verwijderen (of `false`), index opnieuw genereren. Alternatieven per pagina staan in de page-bestanden zelf.
 - Controleer eerst live of de product-URL weer werkt (`curl`/browser: redirect naar `/shop-all` = nog niet leverbaar), vóór je de vlag weghaalt.
