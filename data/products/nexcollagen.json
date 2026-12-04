@@ -1,0 +1,118 @@
+{
+  "slug": "nexcollagen",
+  "name": "Amare NexCollagen™",
+  "nameNL": "Amare NexCollagen™",
+  "shortNameNL": "Amare NexCollagen™",
+  "category": "schoonheid",
+  "taglineNL": "Collageen, hyaluronzuur en probiotica in één dagelijkse stickpack",
+  "description": {
+    "short": "Collageenpeptiden, hyaluronzuur, levende bacterieculturen, aminozuren en vitaminen in één dagelijkse stickpack",
+    "long": "Amare NexCollagen™ is een nieuw voedingssupplement dat collageenpeptiden (waaronder Collavant® n2 natuurlijk type II collageen en GPX-4™ collageentripeptiden), een hyaluronzuurmatrix (Mobilee®), levende bacterieculturen (Cerebiome®: Lactobacillus helveticus R0052, Bifidobacterium longum R0175 en Lacticaseibacillus rhamnosus R0011), L-glutamine en de vitaminen C, biotine en B12 combineert in één dagelijkse portie. Vitamine C draagt bij aan de normale vorming van collageen voor de normale werking van de huid, botten en het kraakbeen. Biotine draagt bij aan de instandhouding van een normale huid en normaal haar. Vitamine B12 draagt bij aan de vermindering van vermoeidheid en moeheid. Cafeïnevrij, zuivelvrij en zonder kunstmatige zoetstoffen, kleurstoffen, smaakstoffen of conserveermiddelen. Bevat collageen van dierlijke oorsprong en is dus niet geschikt voor veganisten."
+  },
+  "pricing": {
+    "subscription": 64.0,
+    "oneTime": 71.0,
+    "currency": "EUR",
+    "savings": 7.0,
+    "savingsPercent": 9.9
+  },
+  "images": {
+    "primary": "https://amarecdn.azureedge.net/webassets/web/prod/products/EU_NexCollagen_Single_800_26.jpg",
+    "alt": "Amare NexCollagen™ — collageen, hyaluronzuur en probiotica"
+  },
+  "ingredients": [
+    {
+      "name": "Collageenpeptiden (Type I, II en III)",
+      "amount": "—",
+      "form": "o.a. Collavant® n2 (natuurlijk type II, kip) en GPX-4™ (tripeptiden)"
+    },
+    {
+      "name": "Hyaluronzuurmatrix (Mobilee®)",
+      "amount": "—"
+    },
+    {
+      "name": "Levende bacterieculturen (Cerebiome®)",
+      "amount": "—",
+      "form": "Lactobacillus helveticus R0052, Bifidobacterium longum R0175, Lacticaseibacillus rhamnosus R0011"
+    },
+    {
+      "name": "L-glutamine en aanvullende aminozuren",
+      "amount": "—"
+    },
+    {
+      "name": "Vitamine C, biotine en vitamine B12",
+      "amount": "—"
+    }
+  ],
+  "benefits": [
+    "Drie bronnen van collageenpeptiden (type I, II en III) in één stickpack",
+    "Met hyaluronzuurmatrix en levende bacterieculturen",
+    "Vitamine C draagt bij aan de normale vorming van collageen voor de normale werking van de huid, botten en het kraakbeen",
+    "Biotine draagt bij aan de instandhouding van een normale huid en normaal haar",
+    "Cafeïnevrij, zuivelvrij, zonder kunstmatige zoetstoffen"
+  ],
+  "usage": {
+    "dosage": "Meng 1 stickpack met 240–350 ml water of je favoriete drank. Niet mengen met kokende of zeer hete vloeistoffen. Dagelijks gebruiken als onderdeel van een gevarieerde voeding en gezonde levensstijl.",
+    "timing": "Op elk moment van de dag; kies een vast moment zodat je het volhoudt",
+    "duration": "Een doos is voor 15 dagen. Veel gebruikers ervaren de eerste verschillen na enkele weken dagelijks gebruik."
+  },
+  "mechanismNL": "Collageen is een structureel eiwit dat van nature voorkomt in huid, kraakbeen, botten en bindweefsel. NexCollagen levert collageenpeptiden samen met vitamine C, dat bijdraagt aan de normale collageenvorming. De informatie over genoemde ingrediënten is ontleend aan onderzoek naar de afzonderlijke ingrediënten, niet naar het product zelf.",
+  "targetAudienceNL": "Volwassenen die naast collageen ook hyaluronzuur en probiotica in één dagelijkse stickpack willen. Niet geschikt voor veganisten. Ben je zwanger, geef je borstvoeding, gebruik je medicijnen of heb je een medische aandoening, raadpleeg dan eerst je arts of apotheker.",
+  "faqs": [
+    {
+      "q": "Wat is Amare NexCollagen?",
+      "a": "NexCollagen is een nieuw collageen supplement van Amare in stickpacks. Het combineert collageenpeptiden (type I, II en III), een hyaluronzuurmatrix, levende bacterieculturen, aminozuren en de vitaminen C, biotine en B12 in één dagelijkse portie."
+    },
+    {
+      "q": "Hoe gebruik je NexCollagen?",
+      "a": "Meng één stickpack met 240 tot 350 ml water of je favoriete drank en neem het dagelijks. Meng het niet met kokende of zeer hete vloeistoffen. Gebruik het als onderdeel van een gevarieerde voeding en een gezonde levensstijl."
+    },
+    {
+      "q": "Is NexCollagen plantaardig?",
+      "a": "Nee. NexCollagen bevat collageenpeptiden van dierlijke bronnen, waaronder kip. Het product is dus niet geschikt voor veganisten of mensen met een allergie voor deze grondstoffen."
+    },
+    {
+      "q": "Wat is het verschil met HL5?",
+      "a": "HL5 is een vloeibaar collageen (5 g gehydrolyseerd rundercollageen Type I & III per sachet). NexCollagen is een stickpack dat je in water mengt en combineert meerdere collageenbronnen met hyaluronzuur, probiotica en vitaminen."
+    },
+    {
+      "q": "Kan ik NexCollagen gebruiken tijdens zwangerschap of borstvoeding?",
+      "a": "Ben je zwanger, geef je borstvoeding, gebruik je receptplichtige medicijnen of heb je een medische aandoening, raadpleeg dan voor gebruik je arts of apotheker."
+    }
+  ],
+  "affiliate": {
+    "url": "https://www.amare.com/susp_2075008/nl-nl/pdp/nexcollagen",
+    "sourceTag": "vitaalroute-product-page"
+  },
+  "ratings": {
+    "value": 0,
+    "count": 0
+  },
+  "relatedProducts": [
+    "hl5-peach",
+    "skin-to-mind-collection"
+  ],
+  "tags": [
+    "nexcollagen",
+    "collageen supplement",
+    "collageen hyaluronzuur",
+    "collageen probiotica",
+    "nieuw collageen 2026"
+  ],
+  "seo": {
+    "title": "NexCollagen™ kopen: collageen + hyaluronzuur",
+    "description": "Amare NexCollagen: collageenpeptiden type I, II en III met hyaluronzuur, probiotica en vitamine C, biotine en B12. Ingrediënten, gebruik en prijs bekijken.",
+    "keywords": [
+      "nexcollagen",
+      "collageen hyaluronzuur",
+      "collageen supplement",
+      "collageen kopen"
+    ]
+  },
+  "isNew": true,
+  "isBestseller": false,
+  "isPack": false,
+  "priority": 2,
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}

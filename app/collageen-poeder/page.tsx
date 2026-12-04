@@ -237,6 +237,27 @@ export default function Page() {
             </div>
           </div>
 
+          <div className="mt-8 bg-white rounded-2xl p-8 border border-[var(--color-border)]">
+            <span className="inline-block px-3 py-1 bg-[var(--color-accent)]/15 text-[var(--color-text)] rounded-full text-xs font-bold mb-3">
+              Nieuw bij Amare
+            </span>
+            <h3 className="text-2xl font-bold text-[var(--color-text)] mb-2">Amare NexCollagen™</h3>
+            <p className="text-sm text-[var(--color-text-muted)] mb-4">
+              Een stickpack dat je in water mengt, met collageenpeptiden uit drie bronnen (type I, II en III), een hyaluronzuurmatrix, levende bacterieculturen en de vitaminen C, biotine en B12. Vitamine C draagt bij aan de normale vorming van collageen voor de normale werking van de huid, botten en het kraakbeen.
+            </p>
+            <ul className="space-y-2 mb-6 text-sm text-[var(--color-text-muted)]">
+              <li className="flex items-start gap-2"><Check size={16} className="text-green-600 mt-0.5 shrink-0" /> Cafeïnevrij en zuivelvrij, zonder kunstmatige zoetstoffen</li>
+              <li className="flex items-start gap-2"><X size={16} className="text-red-500 mt-0.5 shrink-0" /> Niet vegan (collageen van dierlijke bronnen, o.a. kip)</li>
+            </ul>
+            <p className="text-xs text-[var(--color-text-muted)] mb-3">
+              * Affiliate link — je betaalt hetzelfde bedrag. Doos voor 15 dagen: abonnement €64,00, of eenmalig €71,00. 2-Pack (30 dagen): abonnement €112,00.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <AffiliateCTA label="Bekijk NexCollagen bij Amare →" product="nexcollagen" variant="secondary" />
+              <Link href="/producten/nexcollagen" className="px-6 py-3 text-center text-[var(--color-primary)] underline">Meer over NexCollagen</Link>
+            </div>
+          </div>
+
           <p className="text-center text-sm text-[var(--color-text-muted)] mt-8">
             Alles over de formule, innamemoment en ervaringen lees je op de{" "}
             <Link href="/hl5" className="text-[var(--color-primary)] underline">HL5-productpagina</Link>.
