@@ -192,6 +192,33 @@ export default function HL5Page() {
         </div>
       </section>
 
+      {/* ── Nieuw naast HL5: NexCollagen ── */}
+      <section className="py-10 bg-white border-b border-[var(--color-border)]">
+        <div className="container-page max-w-3xl">
+          <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg-soft)] p-6 md:p-8">
+            <span className="inline-block px-3 py-1 bg-[var(--color-accent)]/15 text-[var(--color-text)] rounded-full text-xs font-bold mb-3">
+              Nieuw bij Amare
+            </span>
+            <h2 className="text-2xl font-cormorant font-bold text-[var(--color-text)] mb-2">
+              Naast HL5: Amare NexCollagen™
+            </h2>
+            <p className="text-sm text-[var(--color-text-muted)] mb-3">
+              HL5 blijft beschikbaar. Wil je meer dan alleen collageenpeptiden? NexCollagen is een stickpack dat je in water mengt, met collageen uit drie bronnen (type I, II en III), een hyaluronzuurmatrix, levende bacterieculturen en de vitaminen C, biotine en B12. Vitamine C draagt bij aan de normale vorming van collageen voor de normale werking van de huid, botten en het kraakbeen.
+            </p>
+            <p className="text-sm text-[var(--color-text-muted)] mb-4">
+              <strong>Kies HL5</strong> voor een vloeibare dagportie van 5 g gehydrolyseerd rundercollageen (Type I &amp; III). <strong>Kies NexCollagen</strong> voor een breder pakket in één stickpack. NexCollagen is niet vegan.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-3 mb-3">
+              <AffiliateCTA label="Bekijk NexCollagen → €64,00/maand" product="nexcollagen" variant="secondary" />
+              <a href="/producten/nexcollagen" className="px-6 py-3 text-center text-[var(--color-primary)] underline text-sm">Meer over NexCollagen</a>
+            </div>
+            <p className="text-[9px] text-[var(--color-text-muted)]">
+              * Affiliate link — je betaalt hetzelfde bedrag. Doos voor 15 dagen, eenmalig €71,00.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* ── Wat is HL5? ── */}
       <section className="py-16 bg-white">
         <div className="container-page max-w-3xl">
