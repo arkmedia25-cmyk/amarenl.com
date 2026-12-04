@@ -1,5 +1,6 @@
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
+import UnavailableNotice from "@/components/ui/UnavailableNotice";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
 import { getProduct } from "@/lib/products";
 import { SITE_NAME } from "@/lib/site-config";
@@ -85,6 +86,7 @@ export default function SunsetPage() {
       "Amare Sunset is een avondsupplement met EPA 520 mg, DHA 223 mg uit wilde visolie. Verrijkt met vitamine D3 (6 µg), A, E en 2 mg astaxanthine. Melatoninevrij — ondersteunt hart, hersenen en nachtelijk herstel.",
     image: productImage,
     slug: "sunset",
+    availability: "https://schema.org/OutOfStock",
     priceRetail: 75,
     priceSubscription: 67.50,
     ratingValue: 4.6,
@@ -113,6 +115,14 @@ export default function SunsetPage() {
         <span className="mx-2">/</span>
         <span className="text-[var(--color-primary)] font-semibold">Sunset</span>
       </nav>
+
+      <UnavailableNotice
+        productName="Amare Sunset"
+        alternatives={[
+          { href: "/sunrise", label: "Amare Sunrise", text: "de ochtendformule met 22 superfoods en 9 vitamines" },
+          { href: "/triangle-of-wellness-xtreme", label: "Triangle of Wellness Xtreme", text: "het complete dag-nacht systeem" },
+        ]}
+      />
 
       {/* ── HERO + CTA #1 ── */}
       <section className="bg-[var(--color-bg-soft)] border-y border-[var(--color-border)]">

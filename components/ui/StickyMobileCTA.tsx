@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import AffiliateCTA from "./AffiliateCTA";
+import { isProductUnavailable } from "@/lib/products";
 
 interface StickyMobileCTAProps {
   product: string;
@@ -34,7 +35,7 @@ export default function StickyMobileCTA({ product, subscriptionPrice, oneTimePri
     };
   }, []);
 
-  if (!visible) return null;
+  if (!visible || isProductUnavailable(product)) return null;
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 lg:hidden">

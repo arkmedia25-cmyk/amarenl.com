@@ -110,5 +110,7 @@
   "isPack": false,
   "priority": 26,
   "publishedAt": "2024-01-15",
-  "updatedAt": "2026-09-13"
+  "updatedAt": "2026-09-13",
+  "unavailable": true,
+  "unavailableSince": "2026-12-04"
 }

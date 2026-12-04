@@ -145,5 +145,7 @@
   "isPack": false,
   "priority": 10,
   "publishedAt": "2024-01-15",
-  "updatedAt": "2026-05-17"
+  "updatedAt": "2026-05-17",
+  "unavailable": true,
+  "unavailableSince": "2026-12-04"
 }

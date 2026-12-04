@@ -9,6 +9,7 @@ const CANONICAL_REDIRECTS: Record<string, string> = {
 import Image from "next/image";
 import Link from "next/link";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
+import UnavailableNotice from "@/components/ui/UnavailableNotice";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
 import { getProduct, getAllProducts, buildProductMetaTitle, buildProductMetaDescription } from "@/lib/products";
 import { getArticlesForProduct } from "@/lib/blog";
@@ -122,6 +123,7 @@ export default async function ProductPage({ params }: Props) {
       ratingValue: 4.6,
       ratingCount: 250,
       affiliateUrl: product.affiliateUrl,
+      ...(product.unavailable ? { availability: "https://schema.org/OutOfStock" } : {}),
     }),
     generateFAQSchema(faqs),
     generateBreadcrumbSchema([
@@ -153,6 +155,16 @@ export default async function ProductPage({ params }: Props) {
         <span className="mx-2">/</span>
         <span className="text-[var(--color-primary)] font-semibold">{product.nameNL}</span>
       </nav>
+
+      {product.unavailable && (
+        <UnavailableNotice
+          productName={product.nameNL}
+          alternatives={[
+            { href: "/supplementen", label: "Alle supplementen", text: "bekijk wat nu direct bestelbaar is" },
+            { href: "/producten", label: "Alle producten", text: "ons volledige assortiment" },
+          ]}
+        />
+      )}
 
       {/* HERO — Hook + directe voordelen */}
       <section className="bg-gradient-to-br from-[var(--color-bg-soft)] to-white border-y border-[var(--color-border)]">

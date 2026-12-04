@@ -1404,3 +1404,13 @@ controleren en, indien onaf, over te nemen — met expliciete nadruk op **geen d
   hierboven — verwar ze niet. Die map (`~/projects/worldcup-shorts/social-media/artikelen/`) heeft
   nog steeds maar 25 statische bestanden; als die queue weer leeg raakt, waarschuwt het script nu
   in plaats van te herhalen, maar er is nog geen nieuwe content toegevoegd aan die map.
+
+---
+
+## 2026-12-04 — Product tijdelijk niet leverbaar: vlag in plaats van pagina offline halen
+
+Amare NL leverde Sunset, Restore en Ignite for HIM niet meer (hun product-URL redirect naar shop-all). Pagina's NIET op 404 zetten: `/sunset` stond op positie ~3 in Google. In plaats daarvan: `"unavailable": true` in `data/products/<slug>.json` + `npx tsx scripts/generate-product-index.ts`.
+- `AffiliateCTA` toont dan automatisch "Tijdelijk niet leverbaar" (geen klik, geen tracking), `StickyMobileCTA` verdwijnt.
+- `UnavailableNotice` (bovenaan `/sunset`, `/restore`, `/producten/[slug]`) toont alternatieven + een affiliate-knop naar Amare shop-all, zodat de bezoeker met affiliate-ID in de winkel blijft.
+- Schema krijgt `OutOfStock`. Terugzetten: vlag verwijderen (of `false`), index opnieuw genereren. Alternatieven per pagina staan in de page-bestanden zelf.
+- Controleer eerst live of de product-URL weer werkt (`curl`/browser: redirect naar `/shop-all` = nog niet leverbaar), vóór je de vlag weghaalt.

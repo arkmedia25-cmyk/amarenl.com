@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
+import UnavailableNotice from "@/components/ui/UnavailableNotice";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
 import ExpertVideoSection from "@/components/ui/ExpertVideoSection";
 import { getProduct } from "@/lib/products";
@@ -107,6 +108,7 @@ export default function RestorePage() {
       "Amare Restore combineert 5 probiotische bacteriestammen (2 miljard KVE) met 5 spijsverteringsenzymen (incl. lactase) en 9 botanische extracten voor complete spijsverteringsondersteuning. Lactosevrij, glutenvrij, sojavrij.",
     image: productImage,
     slug: "restore",
+    availability: "https://schema.org/OutOfStock",
     priceRetail: 33.01,
     priceSubscription: 29.70,
     ratingValue: 4.5,
@@ -133,6 +135,14 @@ export default function RestorePage() {
         <span className="mx-2">/</span>
         <span className="text-[var(--color-primary)] font-semibold">Restore</span>
       </nav>
+
+      <UnavailableNotice
+        productName="Amare Restore"
+        alternatives={[
+          { href: "/mentabiotics", label: "Amare MentaBiotics", text: "probiotica voor de darm-hersen-as, nu direct bestelbaar" },
+          { href: "/supplementen", label: "Alle supplementen", text: "bekijk wat nu beschikbaar is" },
+        ]}
+      />
 
       {/* ── HERO + CTA #1 ── */}
       <section className="bg-[var(--color-bg-soft)] border-y border-[var(--color-border)]">

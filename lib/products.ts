@@ -118,6 +118,9 @@ export interface Product {
   // Meta
   publishedAt: string;
   updatedAt: string;
+
+  // Voorraad (tijdelijk niet leverbaar bij Amare)
+  unavailable?: boolean;
 }
 
 // ── Categories ─────────────────────────────────────────────────────────────
@@ -190,6 +193,7 @@ interface RawProduct {
   faqs?: ProductFAQ[];
   publishedAt?: string;
   updatedAt?: string;
+  unavailable?: boolean;
 }
 
 function normalizeProduct(p: RawProduct): Product {
@@ -246,6 +250,7 @@ function normalizeProduct(p: RawProduct): Product {
 
     publishedAt: p.publishedAt ?? '',
     updatedAt: p.updatedAt ?? '',
+    unavailable: p.unavailable ?? false,
   };
 }
 
@@ -286,6 +291,11 @@ export function getRelatedProducts(slug: string): Product[] {
   return product.relatedProducts
     .map((s) => getProduct(s))
     .filter((p): p is Product => !!p);
+}
+
+/** True als Amare het product tijdelijk niet levert: CTA's worden dan uitgeschakeld. */
+export function isProductUnavailable(productId: string): boolean {
+  return getProduct(productId)?.unavailable === true;
 }
 
 export function getAffiliateUrl(productId: string): string {

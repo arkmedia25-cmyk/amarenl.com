@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import { getAffiliateUrl } from "@/lib/products";
+import { getAffiliateUrl, isProductUnavailable } from "@/lib/products";
 import { storeAffiliateVisit } from "@/lib/affiliate";
 import { initiateCheckout } from "@/lib/meta-pixel";
 
@@ -10,6 +10,8 @@ type Variant = "primary" | "secondary" | "urgency";
 interface Props {
   label: string;
   product: string;
+  /** Optioneel: vaste bestemming (bv. Amare shop-all) in plaats van de productlink. */
+  urlOverride?: string;
   variant?: Variant;
   className?: string;
 }
@@ -26,10 +28,12 @@ const styles: Record<Variant, string> = {
 export default function AffiliateCTA({
   label,
   product,
+  urlOverride,
   variant = "primary",
   className = "",
 }: Props) {
-  const url = getAffiliateUrl(product);
+  const url = urlOverride ?? getAffiliateUrl(product);
+  const unavailable = !urlOverride && isProductUnavailable(product);
 
   const handleClick = () => {
     storeAffiliateVisit();
@@ -48,6 +52,17 @@ export default function AffiliateCTA({
     }).catch(() => {});
     window.open(url, "_blank", "noopener noreferrer");
   };
+
+  if (unavailable) {
+    return (
+      <span
+        aria-disabled="true"
+        className={`inline-flex items-center justify-center rounded-full font-bold font-nunito text-sm px-6 py-3 bg-[var(--color-border)] text-[var(--color-text-muted)] cursor-not-allowed ${className}`}
+      >
+        Tijdelijk niet leverbaar
+      </span>
+    );
+  }
 
   return (
     <button

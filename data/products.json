@@ -2037,7 +2037,9 @@
     "isPack": false,
     "priority": 10,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-05-17"
+    "updatedAt": "2026-05-17",
+    "unavailable": true,
+    "unavailableSince": "2026-12-04"
   },
   {
     "slug": "sunrise-2-pack",
@@ -2433,7 +2435,9 @@
     "isPack": false,
     "priority": 15,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-05-17"
+    "updatedAt": "2026-05-17",
+    "unavailable": true,
+    "unavailableSince": "2026-12-04"
   },
   {
     "slug": "xtreme-56ml-2-pack",
@@ -2897,7 +2901,9 @@
     "isPack": false,
     "priority": 26,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-09-13"
+    "updatedAt": "2026-09-13",
+    "unavailable": true,
+    "unavailableSince": "2026-12-04"
   },
   {
     "slug": "skin-to-mind-optimist-awaken-glow-facial-mist",
