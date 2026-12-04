@@ -19,6 +19,41 @@
 
 ---
 
+## 🆕 4 DECEMBER 2026 — Google Keyword Planner (NL) + verkoopgerichte kuyruk
+
+**Status vóór deze ronde:** de 13 onderwerpen van 18-10 en A-D van 27-10 zijn op `slechte slaap` na
+allemaal geschreven (laatste live artikel: `intermittent-vasten-eetvenster-en-supplementen`, 04-12).
+Telogene haaruitval, omega 3-6-9, rimpels bovenlip en gebufferde vitamine C staan nog open (zie 18-10).
+
+**Bron:** Google Ads Keyword Planner, locatie Nederland, 04-12-2026, 40 kandidaten. Het account heeft geen
+actieve uitgaven, dus Google toont **volumeklassen** i.p.v. exacte aantallen (100-1K / 1K-10K / 10K-100K).
+DataForSEO gaf op 04-12 HTTP 401 (login ongeldig), Semrush niet gebruikt.
+
+**Dedupe:** elke kandidaat gecontroleerd tegen 168 bestaande slugs (`data/extra-articles.json` + `lib/blog.ts`).
+Al gedekt, dus NIET schrijven: berberine, cortisol verlagen, brain fog, concentratie, creatine, darmflora,
+probiotica kuur, menopauze supplement, hormoonbalans, multivitamine, eiwit, nagels/haar, opgeblazen buik,
+focus/nootropica, stress, slaap. Zonder Amare-product (geen verkoopdoel) geschrapt: spirulina, chlorella,
+colostrum, vitamine K2.
+
+### Nieuwe, verkoopgerichte onderwerpen (volgorde = schrijfvolgorde)
+
+| # | Onderwerp | Keyword | Volume NL/mnd | Rekabet | Product (slug) | Feitencheck |
+|---|---|---|---|---|---|---|
+| 1 | [ ] Opvliegers: oorzaken en wat je zelf kunt doen | opvliegers | 1K-10K | Orta | Sunrise (`sunrise`) | Alleen EFSA-taal, geen behandelclaim; link naar bestaand menopauze-artikel |
+| 2 | [ ] Astaxanthine: wat het is en waar je het in vindt | astaxanthine | 1K-10K | Yüksek | Sunset (`sunset`), Nitro Xtreme (`nitro-xtreme-56ml`) | Beide JSON's bevatten astaxanthine; dosering uit JSON overnemen |
+| 3 | [ ] L-glutamine: wat doet het voor darmen en herstel? | l glutamine | 1K-10K | Yüksek | MentaBiotics (`mentabiotics`) | Eerst in JSON controleren of het echt L-glutamine is; anders NexCollagen |
+| 4 | [ ] Huid verstevigen: wat werkt van binnenuit | huid verstevigen | 100-1K | Yüksek | NexCollagen (`nexcollagen`), Skin to Mind (`skin-to-mind-collection`) | Titel zonder woord "collageen" (cluster-limiet staat vol) |
+| 5 | [ ] Greens poeder: wat zit erin en is het de moeite waard? | greens poeder | 100-1K | Yüksek | Sunrise (`sunrise`) | Aantal superfoods uit `sunrise.json` |
+
+**Niet gemeten (rij viel buiten het scherm):** vetverbrander, vitamine B complex, stress supplement,
+slaap verbeteren, telogene haaruitval. Volgende ronde in Keyword Planner opnieuw ophalen.
+
+**Blokkade voor publicatie:** de CI-run van 04-12 faalde omdat DeepSeek (402 geen saldo), Gemini (402) en
+OpenRouter (429) allemaal geweigerd zijn. Zolang er geen saldo is, schrijft de pipeline niets, ook niet met
+deze kuyruk.
+
+---
+
 ## 🆕 18 OKTOBER 2026 — DataForSEO ile ÖLÇÜLMÜŞ kuyruk (tek yazar, haftada 4)
 
 **Neden bu bölüm:** 18-10-2026'da günlük Telegram makale kuyruğu (51/51 bitti) **emekliye ayrıldı** ve
