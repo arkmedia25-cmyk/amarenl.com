@@ -2327,8 +2327,105 @@ export function getArticlesForProduct(productText: string, limit = 3): BlogPost[
   return [...scored.map((x) => x.p), ...rest].slice(0, limit);
 }
 
+/**
+ * Fallback-verkooppad voor artikelen zonder expliciete mapping.
+ *
+ * Reden (08-12-2026): 109 van de 125 artikelen in `data/extra-articles.json` hadden géén
+ * `articleProductMap`-entry. Die pagina's kregen dus geen productblok en geen affiliate-link:
+ * verkeer zonder route naar de winkel — de grootste omzetlek van de site. Deze regels matchen op
+ * slug + titel en geven maximaal twee passende producten. Expliciete mappings blijven leidend.
+ */
+const PRODUCT_FALLBACK_RULES: { match: RegExp; links: ProductLink[] }[] = [
+  {
+    match: /collageen|huid|rimpel|haar|nagel|hyaluron|msm|dermaroller|shampoo|hoofdhuid|serum/,
+    links: [
+      { name: "HL5", url: "/hl5", isInternal: true, price: "€65,21/maand", tagline: "5 g gehydrolyseerd collageen Type 1&3 + vitamine C, hyaluronzuur en biotine" },
+      { name: "Amare Restore", url: "/restore", isInternal: true, price: "€29,70/maand", tagline: "5 spijsverteringsenzymen, 5 probioticastammen en 9 plantaardige stoffen" },
+    ],
+  },
+  {
+    match: /darm|probiot|prebiot|spijsverter|opgeblazen|venkel|maag|lever|transit|obstipatie|diarree|microbioom/,
+    links: [
+      { name: "Amare Restore", url: "/restore", isInternal: true, price: "€29,70/maand", tagline: "5 spijsverteringsenzymen, 5 probioticastammen en 9 plantaardige stoffen" },
+      { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71,83/maand", tagline: "Cerebiome® blend met magnesium — psychobiotica voor darm en stemming" },
+    ],
+  },
+  {
+    match: /slaap|nacht|stress|cortisol|angst|zenuw|stemming|serotonine|saffraan|theanine|burn-?out|mentaal/,
+    links: [
+      { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71,83/maand", tagline: "Cerebiome® blend met magnesium — psychobiotica voor rust en veerkracht" },
+      { name: "Amare Sunset", url: "/sunset", isInternal: true, tagline: "Omega-3 DHA 223 mg met vitamine D3, A en E — de avondformule" },
+    ],
+  },
+  {
+    match: /magnesium|mineralen/,
+    links: [
+      { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71,83/maand", tagline: "Bevat magnesium, dat bijdraagt aan een normale psychologische functie" },
+      { name: "Amare Sunset", url: "/sunset", isInternal: true, tagline: "Omega-3 DHA met vitamine D3, A en E" },
+    ],
+  },
+  {
+    match: /omega|visolie|dha|epa|hart|cholesterol/,
+    links: [
+      { name: "Amare Sunset", url: "/sunset", isInternal: true, tagline: "Omega-3 DHA 223 mg + vitamine D3 6 µg, A en E" },
+      { name: "Triangle of Wellness Xtreme", url: "/triangle-of-wellness-xtreme", isInternal: true, price: "€123,55/maand", tagline: "Sunrise, Nitro Xtreme en Sunset als dag-nacht-systeem" },
+    ],
+  },
+  {
+    match: /immuun|weerstand|griep|verkoudheid|zink|selenium|vitamine-?d|d3|zon/,
+    links: [
+      { name: "Amare Sunrise", url: "/sunrise", isInternal: true, price: "€85,78/maand", tagline: "9 B-vitamines + vitamine C 60 mg uit 22 superfoods" },
+      { name: "Amare Nitro Xtreme", url: "/nitro-xtreme", isInternal: true, tagline: "Zink 3,45 mg, chroom en CoQ10 750 µg" },
+    ],
+  },
+  {
+    match: /overgang|menopauze|hormoon|testosteron|pms|pcos|vrouw/,
+    links: [
+      { name: "Amare Sunrise", url: "/sunrise", isInternal: true, price: "€85,78/maand", tagline: "9 B-vitamines + vitamine C 60 mg voor energie en zenuwstelsel" },
+      { name: "Amare Sunset", url: "/sunset", isInternal: true, tagline: "Omega-3 DHA + vitamine D3, A en E" },
+    ],
+  },
+  {
+    match: /afvallen|metabolisme|buikvet|suiker|bloedsuiker|verzadig/,
+    links: [
+      { name: "Amare Nitro Xtreme", url: "/nitro-xtreme", isInternal: true, tagline: "Zink 3,45 mg + chroom (draagt bij aan een normale bloedsuikerspiegel) en CoQ10" },
+      { name: "Happy Juice Pack", url: "/happy-juice-pack", isInternal: true, price: "€143,08/maand", tagline: "MentaBiotics + Energy+ + EDGE+ in één bundel" },
+    ],
+  },
+  {
+    match: /gewricht|knie|rug|spier|blessure|herstel|beweging|binde/,
+    links: [
+      { name: "HL5", url: "/hl5", isInternal: true, price: "€65,21/maand", tagline: "5 g gehydrolyseerd collageen Type 1&3 + vitamine C voor collageenvorming" },
+      { name: "Amare Restore", url: "/restore", isInternal: true, price: "€29,70/maand", tagline: "5 spijsverteringsenzymen, 5 probioticastammen en 9 plantaardige stoffen" },
+    ],
+  },
+  {
+    match: /energie|vermoei|moe|ijzer|b12|q10|mitochondri|sport|prestatie|focus|concentratie|geheugen/,
+    links: [
+      { name: "Amare Sunrise", url: "/sunrise", isInternal: true, price: "€85,78/maand", tagline: "9 B-vitamines + vitamine C 60 mg — draagt bij aan normale energie" },
+      { name: "Energy+", url: "/energy", isInternal: true, price: "€55,48/maand", tagline: "27,64 mg natuurlijke cafeïne per portie, vergelijkbaar met groene thee" },
+    ],
+  },
+];
+
+const DEFAULT_PRODUCT_LINKS: ProductLink[] = [
+  { name: "Triangle of Wellness Xtreme", url: "/triangle-of-wellness-xtreme", isInternal: true, price: "€123,55/maand", tagline: "Sunrise, Nitro Xtreme en Sunset als dag-nacht-systeem" },
+  { name: "Amare Sunrise", url: "/sunrise", isInternal: true, price: "€85,78/maand", tagline: "9 B-vitamines + vitamine C 60 mg uit 22 superfoods" },
+];
+
+function fallbackProductLinks(slug: string): ProductLink[] {
+  const post = getAllBlogPosts().find((p) => p.slug === slug);
+  const hay = `${slug} ${post?.title || ""}`.toLowerCase();
+  for (const rule of PRODUCT_FALLBACK_RULES) {
+    if (rule.match.test(hay)) return rule.links;
+  }
+  return DEFAULT_PRODUCT_LINKS;
+}
+
 export function getProductLinksForArticle(slug: string): ProductLink[] {
-  return articleProductMap[slug] || [];
+  const explicit = articleProductMap[slug];
+  if (explicit && explicit.length > 0) return explicit;
+  return fallbackProductLinks(slug);
 }
 
 /**
@@ -2416,7 +2513,9 @@ function buildLink(href: string, text: string, isExternal: boolean, cssClass = "
  */
 export function linkifyProductMentions(html: string, slug: string): string {
   let result = html;
-  const products = articleProductMap[slug] || [];
+  // Zelfde resolver als het productblok: anders blijft een artikel zonder expliciete mapping
+  // ook hier zonder productlink (omzetlek, zie PRODUCT_FALLBACK_RULES).
+  const products = getProductLinksForArticle(slug);
 
   // STAP 1: Specifieke producten → directe productlinks (button-stijl)
   for (const product of products) {

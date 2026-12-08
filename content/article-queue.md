@@ -19,6 +19,62 @@
 
 ---
 
+## 🆕 8 DECEMBER 2026 — GSC-meting (120 dagen) + Ads-klassen: 6 nieuwe onderwerpen + 7 optimalisaties
+
+**Status vóór deze ronde:** 5 onderwerpen van 04-12 staan nog open, plus 4 van 18-10 (telogene haaruitval,
+omega 3-6-9, rimpels bovenlip, gebufferde vitamine C). Samen ≈ 2,5 weken bij 4 artikelen/week.
+
+**Meetbron:** Google Search Console, 08-08-2026 → 06-12-2026 (120 dagen), properties `vitaalroute.nl`
+(709 queries, 3.263 vertoningen, 23 klikken) en `amarenl.com` (625 queries, 4.917 vertoningen). Exacte
+zoekvolumes ontbreken: DataForSEO geeft 401 (login ongeldig) en de Keyword Planner-exports van 10/11-10-2026
+geven alleen volume-klassen. Waar een klasse genoemd staat, komt die uit die export (NL).
+
+**Waarom geen 15 nieuwe onderwerpen:** 168 artikelen live; 57% van alle vertoningen staat op positie 51+ en de
+grote clusters zitten op hun limiet (collageen 10 titels, probiotica 8, darm 14, vitamine 14, haar 12, huid 12).
+Een nieuw artikel in zo'n cluster kannibaliseert. Nieuwe onderwerpen komen daarom alleen uit clusters met
+0-1 titel én gemeten vraag; de grootste winst zit in optimalisatie van bestaande pagina's (tabel 2).
+
+### Nieuwe onderwerpen (volgorde = schrijfvolgorde)
+
+| # | Onderwerp | Keyword | Bewijs | Product (slug) | Feitencheck |
+|---|---|---|---|---|---|
+| 1 | [ ] Plantaardig eten: welke nutriënten mis je? | plantaardige supplementen | GSC 41 vertoningen pos. 50; Ads plantaardige omega 3 500/mnd + plantaardige eiwitshake 500/mnd; cluster leeg | Sunrise (`sunrise-2-pack`) | 9 B-vitamines + vitamine C 60 mg; **geen** D, **geen** zink. Sunset is visolie → niet plantaardig, zeg dat expliciet |
+| 2 | [ ] Het supplementenetiket: 7 dingen die je moet checken | etiket supplementen lezen | GSC 15 vertoningen pos. 82,8; cluster leeg | HL5 (`hl5-peach`) als voorbeeld | Alleen EFSA-taal; geen "klinisch bewezen" |
+| 3 | [ ] Multivitamine voor vrouwen na 50 | multivitamine vrouw | Ads 5.000/mnd (NL); cluster: 1 titel | Sunrise (`sunrise-2-pack`) | Geen vervangingsclaim: aanvulling, geen vervanging van voeding |
+| 4 | [ ] Vitamine B12: welke vorm, welke dosering, voor wie | vitamine b12 vorm | Ads vitamine b12 5.000+/mnd; cluster: 1 titel (tekortsymptomen) | Sunrise (`sunrise-2-pack`) | Dosering uit `data/products/*.json`; geen vermoeidheidsclaim buiten EFSA-context |
+| 5 | [ ] Histamine-intolerantie: wat het is en wat je zelf kunt doen ⚠️ | histamine intolerantie | Ads 50-500/mnd; cluster leeg | MentaBiotics (`mentabiotics`) | ⚠️ YMYL: geen behandelclaim, geen dieet-als-therapie; doorverwijzen naar huisarts/diëtist |
+| 6 | [ ] Vitamine D3 + K2 samen: zinvol of marketing? | vitamin d3 k2 | Ads 5.000/mnd; cluster: 1 D3-titel | Sunset (`sunset`) | Sunset = D3 6 µg + A + E, **geen K2** → benoem dat eerlijk |
+
+### Optimalisatie i.p.v. nieuwe artikelen (GSC-bewijs, 120 dagen)
+
+| Query | Vertoningen | Positie | Actie |
+|---|---|---|---|
+| energie supplementen + supplementen energie + supplementen meer energie | 393 + 86 + 66 | 66,3 / 65,7 / 72,6 | Bestaand artikel "beste supplementen tegen vermoeidheid energie": diepgang per nutriënt, FAQ-blok, interne links vanaf 6 artikelen |
+| collageen poeder of capsules | 88 | 40,1 | Bestaand vergelijkingsartikel: titel/description + HL5-link boven de vouw |
+| supplement slapen + slaap supplement | 48 + 11 | 56,4 / 58,7 | Slaapcluster: één hub-pagina, geen nieuw artikel |
+| gehydrolyseerd collageen kopen | 38 | 17,7 | Alleen meta/CTR; pagina staat al goed |
+| probiotica vrouw | 25 | 53,9 | Sectie "intieme flora" in bestaand probiotica-artikel + MentaBiotics-link (Ads 5.000/mnd) |
+| msm gel | 23 | 76,1 | MSM-artikel uitbreiden met toepassingsvormen |
+| waar zit zink in + in welk eten zit zink | 20 + 7 | 26,1 / 16,0 | Zinkcluster zit op 3 titels: eerst consolideren, niet uitbreiden |
+| elektrolyten (+ sporten, wanneer nemen) | 19 + 18 | 84,7-89,7 | Bestaande gids herschrijven op intentie "wanneer/hoeveel", niet "wat zijn het" |
+
+### Afgewezen (met reden)
+
+- collageen type 2 / collageen capsules / collageen mannen — cluster 10 titels (limiet).
+- probiotica kuur, probiotica vrouw intiem — cluster 8 titels.
+- melatonine dosering, slaap verbeteren — cluster 5 titels + YMYL-dosering.
+- creatine, ashwagandha-varianten, L-glutamine, apigenine — geen Amare-product, dus geen verkoopdoel.
+- alle `amare …`-merkqueries — merknamen horen op product-/merkpagina's, niet in artikelen.
+- eiwitshake-vergelijkingen — 2 titels en geen eiwit-SKU.
+
+**CI-blokkade (opgelost 08-12-2026):** alle vier artikel-workflows faalden 04-12 t/m 08-12 met
+`DeepSeek API 402 Insufficient Balance` — het GitHub-secret bevatte een lege oude key. Vervangen door de
+werkende key (saldo $9,98) in `amarenl.com`, `amarefr`, `vital4you` en `wearkmedia`; run 48069390993
+slaagde daarna (1.434 woorden, PR #99). Gemini (402, prepaid op) en Anthropic (credit op) blijven onbruikbaar:
+DeepSeek is de enige live lijn — houd het saldo in de gaten.
+
+---
+
 ## 🆕 4 DECEMBER 2026 — Google Keyword Planner (NL) + verkoopgerichte kuyruk
 
 **Status vóór deze ronde:** de 13 onderwerpen van 18-10 en A-D van 27-10 zijn op `slechte slaap` na
