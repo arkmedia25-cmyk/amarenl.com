@@ -19,6 +19,34 @@
 
 ---
 
+## 🆕 25 DECEMBER 2026 — kuyruk dolumu (6 onderwerpen, gemeten)
+
+**Status vóór deze ronde:** 6 open onderwerpen (multivitamine vrouw 50+, B12-vorm, D3+K2, omega 3-6-9,
+rimpels bovenlip, gebufferde vitamine C) ≈ 1,5 week bij 4 artikelen/week. Kuyrukspoor wordt nu dagelijks
+bewaakt (`queue_watchdog.py`, NL-runway < 8).
+
+**Meetbron:** Keyword Planner-export sep–okt 2026 (NL, volumeklassen 500/5.000) + GSC 120 dagen
+(vitaalroute.nl). DataForSEO geeft nog 401 → geen exacte volumes. Grote clusters staan op hun limiet
+(collageen 10, probiotica 8, darm 14, vitamine 14, haar 12, huid 12) → daar geen nieuw artikel, wel de
+optimalisatie-tabel van 08-12. Nieuwe onderwerpen alleen uit clusters met ruimte (immuniteit 1, magnesium 5,
+slaap 5, omega 5) of een concreet sub-intent met eigen vraag.
+
+| # | Onderwerp | Keyword | Bewijs | Product (slug) | Feitencheck |
+|---|---|---|---|---|---|
+| 1 | [ ] Verkouden en moe: waarom herstel je zo langzaam? | verkouden en moe | Ads 500/mnd; GSC 0; cluster immuniteit 1 titel | Sunrise (`sunrise-2-pack`) | Sunrise = 9 B-vitamines + C 60 mg, **geen zink**; geen "griep voorkomen"-claim (EFSA-taal) |
+| 2 | [ ] Vitamine C en zink: samen innemen of niet? | vitamine c met zink / vitamine c zink tabletten | Ads 500/mnd (beide); cluster immuniteit | Sunrise + Nitro Xtreme (`nitro-xtreme-56ml`, zink 3,45 mg) | Dosering uit `data/products/*.json`; geen behandeltclaim; zink-UL benoemen |
+| 3 | [ ] Magnesium voor sporters: hoeveel en wanneer | magnesium voor sporters / magnesium voor spieren | Ads 500 + 5.000/mnd; cluster magnesium 5 titels | Magnesium (`magnesium-supplement`) | Vormen (oxide/citraat/bisglycinaat) uit bestaand artikel, niet herhalen; EFSA: spierfunctie |
+| 4 | [ ] Magnesium bij slapen: wat zegt het onderzoek? | magnesium voor slapen / magnesium slapen | Ads 5.000 + 500/mnd; slaapcluster 5 titels | Magnesium (`magnesium-supplement`) + Sunset (`sunset`) | Geen slaapmiddel-claim; zegt eerlijk dat bewijs beperkt is; geen melatondosering |
+| 5 | [ ] Haaruitval: welke vitamines en tekorten tellen? | haaruitval welke vitamine / vitaminen voor haargroei | Ads 5.000 + 500/mnd; haarcluster 8 titels (limiet 12) | HL5 (`hl5-peach`), biotine | Haaruitval-oorzaken ≠ behandeling; doorverwijzen bij plots verlies; biotine-bewijs beperkt |
+| 6 | [ ] Visolie capsules: waar moet je op letten? | visolie capsules / beste visolie | Ads 5.000 + 500/mnd; omegacluster 5 titels | Sunset (`sunset`, DHA 223 mg + D3 6 µg + A + E) | Geen "beste"-claim op merk; EPA/DHA-gehalte, zuiverheid, oxidatie; niet vegan |
+
+**Afgewezen deze ronde:** vitamine D uit voeding (5.000/mnd, maar vitaminecluster 14 = limiet), collageen
+in welke voeding (collageen 10 = limiet), beste eiwitshake (geen eiwit-SKU), ashwagandha (geen product),
+probiotica kinderen en overgang + hormonen (YMYL / geen product), overgang en vermoeidheid (hormooncluster
+7 titels en geen passende SKU).
+
+---
+
 ## 🆕 8 DECEMBER 2026 — GSC-meting (120 dagen) + Ads-klassen: 6 nieuwe onderwerpen + 7 optimalisaties
 
 **Status vóór deze ronde:** 5 onderwerpen van 04-12 staan nog open, plus 4 van 18-10 (telogene haaruitval,
