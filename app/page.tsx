@@ -18,11 +18,11 @@ import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Amare Global producten: prijzen & ingrediënten",
+  title: "Amare Global: producten, prijzen & ingrediënten (NL)",
   description:
-    "Alle Amare supplementen met volledige ingrediëntenlijst, dosering en actuele prijs in euro's. Onafhankelijk uitgelegd, met vergelijkingen en snelle levering.",
+    "Amare Global in Nederland: complete lijst van supplementen met ingrediëntenlijst, dosering en prijs in euro's. Onafhankelijk uitgelegd — vergelijk en kies in één overzicht.",
   openGraph: {
-    title: "Amare Global producten: prijzen & ingrediënten",
+    title: "Amare Global: producten, prijzen & ingrediënten (NL)",
     description:
       "Alle Amare supplementen met volledige ingrediëntenlijst en actuele prijs. Onafhankelijk uitgelegd.",
     url: "/",
