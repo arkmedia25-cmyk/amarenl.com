@@ -149,8 +149,8 @@ export default function Contact() {
                     <h3 className="font-bold text-[var(--color-text)] text-sm mb-1">E-mail</h3>
                     <p className="text-xs text-[var(--color-text-muted)]">
                       Stuur ons een e-mail via het contactformulier of direct op{" "}
-                      <a href="mailto:info@amarenl.com" className="text-[var(--color-primary)] hover:underline">
-                        info@amarenl.com
+                      <a href="mailto:info@vitaalroute.nl" className="text-[var(--color-primary)] hover:underline">
+                        info@vitaalroute.nl
                       </a>
                     </p>
                   </div>
