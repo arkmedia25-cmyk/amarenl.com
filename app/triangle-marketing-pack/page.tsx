@@ -96,7 +96,7 @@ export default function TriangleMarketingPage() {
         <div className="container-page max-w-2xl">
           <h2 className="text-2xl font-cormorant font-bold mb-4">Klaar om te starten met delen & verdienen?</h2>
           <p className="text-white/80 mb-6">Bestel het Triangle Marketing Pack en start vandaag nog als Amare Brand Partner.</p>
-          <a href="https://www.amare.com/susp_2075008/nl-nl/triangle-marketing-pack" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-amber-700 rounded-full text-lg font-bold hover:opacity-90 shadow-lg">
+          <a href="https://www.amare.com/susp_2075008/nl-nl/triangle-marketing-pack" target="_blank" rel="sponsored nofollow noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-amber-700 rounded-full text-lg font-bold hover:opacity-90 shadow-lg">
             <ShoppingCart size={20} /> Bestel Triangle Pack bij Amare →
           </a>
           <p className="text-white/40 text-xs mt-4">* Je wordt doorgestuurd naar de officiële Amare productpagina.</p>
