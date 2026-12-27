@@ -28,6 +28,7 @@ export function generateOrganizationSchema(input?: OrganizationInput) {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: ORG_NAME,
+    alternateName: ["VitaalRoute", "AmareNL", "amarenl.com"],
     url: SITE_URL,
     logo: `${SITE_URL}/images/vitaalroute-logo.svg`,
     description:
