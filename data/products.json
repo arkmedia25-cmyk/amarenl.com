@@ -1,9 +1,9 @@
 [
   {
     "slug": "happy-juice-pack-amare-edge-mango",
-    "name": "Amare Happy Juice Pack® - Amare EDGE+™ Mango",
-    "nameNL": "Amare Happy Juice Pack® - Amare EDGE+™ Mango",
-    "shortNameNL": "Amare Happy Juice Pack®",
+    "name": "Amare Happy Juice® Trio Pack — Mango",
+    "nameNL": "Amare Happy Juice® Trio Pack — Mango",
+    "shortNameNL": "Amare Happy Juice® Trio Pack",
     "category": "hersenen",
     "taglineNL": "Mentale focus & veerkracht",
     "description": {
@@ -70,9 +70,9 @@
   },
   {
     "slug": "happy-juice-pack-amare-edge-watermelon",
-    "name": "Amare Happy Juice Pack® - Amare EDGE+™ Watermelon",
-    "nameNL": "Amare Happy Juice Pack® - Amare EDGE+™ Watermelon",
-    "shortNameNL": "Amare Happy Juice Pack®",
+    "name": "Amare Happy Juice® Trio Pack — Watermelon",
+    "nameNL": "Amare Happy Juice® Trio Pack — Watermelon",
+    "shortNameNL": "Amare Happy Juice® Trio Pack",
     "category": "hersenen",
     "taglineNL": "Mentale focus & veerkracht",
     "description": {
@@ -293,9 +293,9 @@
   },
   {
     "slug": "happy-juice-2-pack-mango",
-    "name": "Amare Happy Juice® 2-Pack — EDGE+™ Mango",
-    "nameNL": "Amare Happy Juice® 2-Pack — EDGE+™ Mango",
-    "shortNameNL": "Amare Happy Juice® 2-Pack — EDGE+™ Mango",
+    "name": "Amare Happy Juice® Duo Pack — Mango",
+    "nameNL": "Amare Happy Juice® Duo Pack — Mango",
+    "shortNameNL": "Amare Happy Juice® Duo Pack",
     "category": "hersenen",
     "taglineNL": "Mentale focus & veerkracht",
     "description": {
@@ -366,9 +366,9 @@
   },
   {
     "slug": "happy-juice-2-pack-watermelon",
-    "name": "Amare Happy Juice® 2-Pack — EDGE+™ Watermelon",
-    "nameNL": "Amare Happy Juice® 2-Pack — EDGE+™ Watermelon",
-    "shortNameNL": "Amare Happy Juice® 2-Pack — EDGE+™ Watermelon",
+    "name": "Amare Happy Juice® Duo Pack — Watermelon",
+    "nameNL": "Amare Happy Juice® Duo Pack — Watermelon",
+    "shortNameNL": "Amare Happy Juice® Duo Pack",
     "category": "hersenen",
     "taglineNL": "Mentale focus & veerkracht",
     "description": {
@@ -2435,7 +2435,9 @@
     "isPack": false,
     "priority": 15,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-05-17"
+    "updatedAt": "2026-05-17",
+    "unavailable": true,
+    "unavailableNote": "Amare verkoopt Sunset in Nederland alleen binnen Triangle of Wellness Xtreme."
   },
   {
     "slug": "xtreme-56ml-2-pack",
@@ -2951,7 +2953,9 @@
     "isPack": false,
     "priority": 26,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-05-17"
+    "updatedAt": "2026-05-17",
+    "unavailable": true,
+    "unavailableNote": "OptiMIST staat niet meer in de Nederlandse Amare-shop."
   },
   {
     "slug": "skin-to-mind-collection",
@@ -3001,7 +3005,9 @@
     "isPack": false,
     "priority": 27,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-05-17"
+    "updatedAt": "2026-05-17",
+    "unavailable": true,
+    "unavailableNote": "De Skin to Mind Collection staat niet meer in de Nederlandse Amare-shop."
   },
   {
     "slug": "ahaacv-pre-shampoo-hoofdhuid-verhelderende-spoelin",
