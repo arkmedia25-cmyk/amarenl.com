@@ -31,7 +31,7 @@ export default function GutBrainGidsPage() {
             Ontdek hoe je darmen en hersenen met elkaar communiceren — en welke supplementen
             deze connectie ondersteunen voor meer energie, een betere stemming en diepe slaap.
           </p>
-          <p className="text-white/60 text-sm">PDF • 12 pagina's • Direct in je inbox</p>
+          <p className="text-white/60 text-sm">PDF • 8 pagina's • Direct in je inbox</p>
         </div>
       </section>
 
