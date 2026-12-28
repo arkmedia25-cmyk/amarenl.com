@@ -14,6 +14,7 @@ import { SITE_NAME } from "@/lib/site-config";
 // amare.com-homepage.
 const PRODUCT_PAGE_SLUGS: Record<string, string> = {
   "/hl5": "hl5-peach",
+  "/producten/nexcollagen": "nexcollagen",
   "/mentabiotics": "mentabiotics",
   "/energy": "energy",
   "/restore": "restore",
@@ -24,7 +25,7 @@ const PRODUCT_PAGE_SLUGS: Record<string, string> = {
 
 const categoryLinks = [
   ["🧠 Mentale Wellness", "/supplementen/"],
-  ["💧 Collageen", "/hl5"],
+  ["💧 Collageen", "/collageen-poeder"],
   ["🦠 Darmgezondheid", "/darmgezondheid/"],
   ["✨ Schoonheid", "/schoonheid/"],
   ["🌿 Essentials", "/essentials/"],
@@ -51,6 +52,7 @@ const productLinks = [
   ]},
   { label: "Schoonheid", items: [
     ["HL5 Collageen", "/hl5"],
+    ["NexCollagen", "/producten/nexcollagen"],
   ]},
   { label: "Dagelijkse Essentials", items: [
     ["Sunrise", "/sunrise"],
@@ -172,7 +174,7 @@ export default function Header() {
             <div className="border-b border-[var(--color-border)] pb-4">
               <span className="text-sm font-bold text-[var(--color-text-muted)] uppercase tracking-wider">Populaire Producten</span>
               <div className="mt-3 space-y-3">
-                {["Happy Juice Pack","MentaBiotics","EDGE+","Energy+","HL5 Collageen","Triangle of Wellness Xtreme","Amare ON","Restore","Sunrise"].map(name => (
+                {["Happy Juice Pack","MentaBiotics","EDGE+","Energy+","HL5 Collageen","NexCollagen","Triangle of Wellness Xtreme","Amare ON","Restore","Sunrise"].map(name => (
                   <Link key={name} href={productLinks.flatMap(g => g.items).find(([l]) => l === name)?.[1] || "/"} onClick={() => setIsMenuOpen(false)} className="block text-md font-bold text-[var(--color-text)] hover:text-[var(--color-primary)]">
                     {name}
                   </Link>
