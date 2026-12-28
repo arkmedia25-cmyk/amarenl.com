@@ -209,7 +209,7 @@ export default function HL5Page() {
               <strong>Kies HL5</strong> voor een vloeibare dagportie van 5 g gehydrolyseerd rundercollageen (Type I &amp; III). <strong>Kies NexCollagen</strong> voor een breder pakket in één stickpack. NexCollagen is niet vegan.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 mb-3">
-              <AffiliateCTA label="Bekijk NexCollagen → €64,00/maand" product="nexcollagen" variant="secondary" />
+              <AffiliateCTA label="Bekijk NexCollagen → €64,00 / 15 dagen" product="nexcollagen" variant="secondary" />
               <a href="/producten/nexcollagen" className="px-6 py-3 text-center text-[var(--color-primary)] underline text-sm">Meer over NexCollagen</a>
             </div>
             <p className="text-[9px] text-[var(--color-text-muted)]">

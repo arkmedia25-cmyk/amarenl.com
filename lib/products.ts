@@ -68,6 +68,8 @@ export interface Product {
     currency: 'EUR';
     savings: number;
     savingsPercent: number;
+    /** Looptijd van één doos als dat geen maand is, bv. "15 dagen" */
+    period?: string;
   };
 
   // Images (flat + nested)
@@ -177,7 +179,7 @@ interface RawProduct {
   isPack?: boolean;
   priority?: number;
   description?: { short: string; long: string };
-  pricing?: { subscription: number; oneTime: number; currency: string; savings: number; savingsPercent: number };
+  pricing?: { subscription: number; oneTime: number; currency: string; savings: number; savingsPercent: number; period?: string };
   images?: { primary: string; gallery?: string[]; alt: string };
   benefits?: string[];
   usage?: { dosage: string; timing: string; duration: string };
@@ -221,6 +223,7 @@ function normalizeProduct(p: RawProduct): Product {
       currency: 'EUR' as const,
       savings: p.pricing?.savings ?? 0,
       savingsPercent: p.pricing?.savingsPercent ?? 0,
+      period: p.pricing?.period,
     },
 
     image: p.images?.primary || '',

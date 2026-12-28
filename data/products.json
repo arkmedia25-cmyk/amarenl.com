@@ -557,6 +557,7 @@
     "pricing": {
       "subscription": 64,
       "oneTime": 71,
+      "period": "15 dagen",
       "currency": "EUR",
       "savings": 7,
       "savingsPercent": 9.9

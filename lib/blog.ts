@@ -252,11 +252,11 @@ export const blogPosts: BlogPost[] = [
     title: "Beste collageen supplement 2026: welke werkt echt?",
     date: "2026-06-03",
     category: "schoonheid",
-    metaDescription: "Beste viscollageen poeder vergeleken: HL5, NeuCollagen en supermarkt collageen. Welke werkt echt, welke dosering heb je nodig en waar let je op bij het kopen?",
-    excerpt: "De collageenmarkt is explosief gegroeid — van supermarkt tot premium merken. Maar welk collageen supplement werkt echt? We vergelijken HL5, NeuCollagen en budget opties op dosering, type, biologische beschikbaarheid en prijs.",
+    metaDescription: "Beste viscollageen poeder vergeleken: HL5, NexCollagen en supermarkt collageen. Welke werkt echt, welke dosering heb je nodig en waar let je op bij het kopen?",
+    excerpt: "De collageenmarkt is explosief gegroeid — van supermarkt tot premium merken. Maar welk collageen supplement werkt echt? We vergelijken HL5, NexCollagen en budget opties op dosering, type, biologische beschikbaarheid en prijs.",
     content: `
       <h2>Welk collageen supplement werkt écht?</h2>
-      <p>De collageenmarkt is explosief gegroeid — van supermarktschap tot premium merken, allemaal met claims over huid, haar en nagels. De basis (wat collageen is, type 1 versus 3, waarom gehydrolyseerd collageen beter opneembaar is) leggen we uit in onze <a href="/blogs/nieuws/vloeibaar-collageen-hl5-huid-haar-nagels">complete gids over collageen</a>. Hier vergelijken we concreet HL5, NeuCollagen en een aantal bekende budgetopties op dosering, type, vorm en prijs per gram — zodat je weet waar je voor betaalt.</p>
+      <p>De collageenmarkt is explosief gegroeid — van supermarktschap tot premium merken, allemaal met claims over huid, haar en nagels. De basis (wat collageen is, type 1 versus 3, waarom gehydrolyseerd collageen beter opneembaar is) leggen we uit in onze <a href="/blogs/nieuws/vloeibaar-collageen-hl5-huid-haar-nagels">complete gids over collageen</a>. Hier vergelijken we concreet HL5, NexCollagen en een aantal bekende budgetopties op dosering, type, vorm en prijs per gram — zodat je weet waar je voor betaalt.</p>
       <h2>Dosering: hoeveel collageen per dag werkt echt?</h2>
       <p>De meeste klinische studies vinden positieve effecten bij 2,5 tot 10 gram collageen peptiden per dag. De "sweet spot" voor huidverbetering ligt rond de 5 gram per dag gedurende minimaal 8 weken.</p>
       <p>Wat zeggen de studies:</p>
@@ -271,19 +271,19 @@ export const blogPosts: BlogPost[] = [
       <table>
       <tr><th>Product</th><th>Type</th><th>Dosering/dag</th><th>Vorm</th><th>Co-factoren</th><th>Prijs/maand</th><th>Prijs/gram</th></tr>
       <tr><td>HL5 (Amare)</td><td>Type 1&3 (runder)</td><td>5g</td><td>Vloeibaar</td><td>FOS, appelciderazijn</td><td>€130,42</td><td>€0,43</td></tr>
-      <tr><td>NeuCollagen (Amare)</td><td>6-dimensionaal (multi-type)</td><td>5g+</td><td>Poeder</td><td>Adaptogenen, mineralen</td><td>~€90</td><td>~€0,30</td></tr>
+      <tr><td>NexCollagen (Amare)</td><td>Type I, II en III</td><td>niet vermeld</td><td>Stickpack (poeder)</td><td>Hyaluronzuur, bacterieculturen, vitamine C, biotine, B12</td><td>€112 (2-pack, 30 dagen)</td><td>niet te berekenen</td></tr>
       <tr><td>Lucovitaal Collageen</td><td>Type 1 (runder)</td><td>5g</td><td>Poeder</td><td>Vit. C</td><td>~€25</td><td>~€0,08</td></tr>
       <tr><td>Holland & Barrett</td><td>Type 1&3 (runder)</td><td>2,5g</td><td>Capsules</td><td>Geen</td><td>~€18</td><td>~€0,24</td></tr>
       <tr><td>Orthica Collageen</td><td>Type 1 (vis)</td><td>5g</td><td>Poeder</td><td>Vit. C, Q10</td><td>~€35</td><td>~€0,12</td></tr>
       </table>
       <p><strong>HL5</strong> is de premium keuze voor pure collageenondersteuning. De vloeibare vorm zorgt voor tot 90% opname (tegenover ~30% bij poeder), en 5g gehydrolyseerd rundercollageen Type 1&3 is aangevuld met fructo-oligosachariden (een prebiotische vezel) en appelciderazijnpoeder. De prijs is hoog — maar je betaalt voor de klinisch gevalideerde dosering én het gemak van een kant-en-klaar vloeibaar sachet.</p>
-      <p><strong>NeuCollagen</strong> is het nieuwste collageenproduct van Amare (gelanceerd maart 2026) met een bredere insteek: naast huid en haar richt het zich op gewrichten, spieren en cortisolbalans via een 6-dimensionale collageenmatrix met adaptogenen. Het is goedkoper per gram dan HL5 en breder inzetbaar — de beste keuze als je één collageenproduct zoekt dat meerdere systemen dekt.</p>
+      <p><strong>NexCollagen</strong> is het nieuwste collageenproduct van Amare: een stickpack met collageenpeptiden (type I, II en III), een hyaluronzuurmatrix, levende bacterieculturen en de vitaminen C, biotine en B12. Vitamine C draagt bij aan de normale vorming van collageen voor de normale werking van de huid. Een doos voor 15 dagen kost €64, het 2-pack voor 30 dagen €112. De hoeveelheid collageen per portie vermelden wij niet, omdat we die niet hebben kunnen controleren.</p>
       <p><strong>Supermarkt collageen</strong> (Lucovitaal, Kruidvat, H&B) kan effectief zijn áls de dosering klopt. Let dan specifiek op: minimaal 5g per dag, gehydrolyseerd (staat niet altijd duidelijk op de verpakking), en bij voorkeur met toegevoegde vitamine C. Het prijsvoordeel is fors (€0,08/gram vs €0,43/gram voor HL5), maar de kans op ondermaatse hydrolyse of afwezigheid van co-factoren is groter. Wil je precies weten welke vier factoren dat prijsverschil verklaren en hoe je de "werkzame prijs per gram" berekent? Lees onze uitgebreide <a href="/blogs/nieuws/collageen-hl5-vs-supermarkt-vergelijken">vergelijking van HL5 versus supermarktcollageen</a>.</p>
       <h2>Waar moet je op letten bij het kopen van collageen?</h2>
       <p>1. <strong>Type</strong>: Voor huid kies je Type 1&3. Voor gewrichten Type 2. Sommige formules combineren meerdere typen. 2. <strong>Hydrolyse</strong>: Zoek naar "gehydrolyseerd", "collageen peptiden" of "enzymatisch gehydrolyseerd" op het etiket. Dit is de belangrijkste kwaliteitsindicator. 3. <strong>Dosering</strong>: Minimaal 2,5g per dag om enig effect te mogen verwachten, 5g voor optimaal resultaat. 4. <strong>Co-factoren</strong>: Vitamine C is essentieel — je lichaam kan geen collageen aanmaken zonder vitamine C. Biotine en hyaluronzuur zijn waardevolle toevoegingen. 5. <strong>Bron</strong>: Rundercollageen (Type 1&3) is het meest onderzocht. Marine collageen (uit vis) heeft een kleiner molecuulgewicht en zou sneller opneembaar zijn, maar is duurder. Beide werken. 6. <strong>Smaak en vorm</strong>: Poeder is de meest economische vorm. Capsules zijn handiger maar bevatten vaak lagere doseringen (het past simpelweg niet in een capsule van redelijk formaat).</p>
       <h2>Veelgestelde vragen</h2>
       <p><strong>Vraag: Wat is het beste collageen supplement voor de huid?</strong></p>
-      <p>Voor de huid is een gehydrolyseerd collageen Type 1&3 supplement met minimaal 5 gram per dag de beste keuze. HL5 voldoet aan deze criteria — vloeibaar voor snelle opname, aangevuld met fructo-oligosachariden en appelciderazijnpoeder. NeuCollagen is een alternatief als je naast huid ook gewrichten en stressrespons wilt ondersteunen. In het budgetsegment zijn Lucovitaal en Orthica redelijke keuzes — controleer wel of de verpakking "gehydrolyseerd" vermeldt.</p>
+      <p>Voor de huid is een gehydrolyseerd collageen Type 1&3 supplement met minimaal 5 gram per dag de beste keuze. HL5 voldoet aan deze criteria — vloeibaar voor snelle opname, aangevuld met fructo-oligosachariden en appelciderazijnpoeder. NexCollagen is een alternatief als je collageen met hyaluronzuur, bacterieculturen en vitaminen in één stickpack wilt. In het budgetsegment zijn Lucovitaal en Orthica redelijke keuzes — controleer wel of de verpakking "gehydrolyseerd" vermeldt.</p>
       <p><strong>Vraag: Hoe snel zie je resultaat van collageen supplementen?</strong></p>
       <p>De eerste effecten zijn meestal na 4 tot 8 weken zichtbaar — en vaak merk je het eerst aan je nagels (snellere groei, minder breken). Huidverbetering (elasticiteit, hydratatie, fijne lijntjes) wordt typisch na 8 tot 12 weken gerapporteerd. Voor haaruitval en haargroei duurt het langer: 3 tot 6 maanden. Collageen is een bouwstof, geen quick fix — consistentie is belangrijker dan een hoge dosering.</p>
       <p><strong>Vraag: Is duurder collageen altijd beter?</strong></p>
@@ -293,7 +293,7 @@ export const blogPosts: BlogPost[] = [
       <h2>Conclusie</h2>
       <p>Het beste collageen supplement in 2026 hangt af van je budget, je doel en je bereidheid om minimaal 8 weken consistent te gebruiken.</p>
       <p><strong>Voor pure huid-, haar- en nagelondersteuning</strong> is HL5 (€130,42/maand) de meest complete keuze: 5 gram gehydrolyseerd rundercollageen Type 1&3 in een kant-en-klaar vloeibaar sachet. De prijs is hoog, maar je koopt een klinisch relevante dosering met tot 90% opname.</p>
-      <p><strong>Voor brede collageenondersteuning</strong> (huid + gewrichten + stress) is NeuCollagen (~€90/maand) een sterke nieuwkomer met zijn 6-dimensionale aanpak. Het is voordeliger per gram dan HL5 en geschikt als je meerdere systemen tegelijk wilt ondersteunen.</p>
+      <p><strong>Voor collageen met extra ingrediënten</strong> is NexCollagen (€112 voor 30 dagen) een optie: collageenpeptiden samen met hyaluronzuur, levende bacterieculturen en vitamine C, biotine en B12.</p>
       <p><strong>Voor een beperkt budget</strong> kies je een supermarkt collageen dat voldoet aan de basiseisen: minimaal 5g gehydrolyseerd collageen per dag, Type 1&3, mét vitamine C. Let goed op het etiket — het woord "gehydrolyseerd" is je belangrijkste kwaliteitscheck. Lucovitaal (€25/maand) en Orthica (€35/maand) zijn redelijke uitgangspunten.</p>
       <p>*Deze uitspraken zijn niet beoordeeld door de NVWA. Voedingssupplementen zijn geen vervanging voor een gevarieerd voedingspatroon en een gezonde levensstijl. Raadpleeg bij huid- of gewrichtsklachten een arts of dermatoloog.*</p>
     
@@ -359,7 +359,7 @@ export const blogPosts: BlogPost[] = [
       <h2>Conclusie</h2>
       <p>Supermarktcollageen en Amare HL5 zijn fundamenteel verschillende producten — ook al heten ze allebei "collageen". Het verschil zit in type (gespecificeerd Type 1&3 versus vaag "rundercollageen"), vorm (gehydrolyseerd vloeibaar versus niet-gehydrolyseerd poeder), dosering (5 gram klinisch effectief versus 10-20 gram bulk), en zuiverheid (geen vulstoffen versus maltodextrine en antiklontermiddelen).</p>
       <p>De rekensom is niet €0,43 versus €0,03 per gram. De rekensom is: hoeveel gram bereikt je cellen, van het juiste type collageen, zonder ongewenste toevoegingen? Op die maatstaf wint HL5 het ruimschoots van de supermarktalternatieven — en is het prijsverschil kleiner dan het op het eerste gezicht lijkt.</p>
-      <p>Wil je ook zien hoe HL5 zich verhoudt tot NeuCollagen en andere premium merken, niet alleen tot de supermarkt? Bekijk ons <a href="/blogs/nieuws/beste-collageen-supplement-2026-werkt-echt">complete overzicht van de beste collageen supplementen van 2026</a>.</p>
+      <p>Wil je ook zien hoe HL5 zich verhoudt tot NexCollagen en andere premium merken, niet alleen tot de supermarkt? Bekijk ons <a href="/blogs/nieuws/beste-collageen-supplement-2026-werkt-echt">complete overzicht van de beste collageen supplementen van 2026</a>.</p>
       <p>*Deze uitspraken zijn niet beoordeeld door de NVWA. Voedingssupplementen zijn geen vervanging voor een gevarieerd voedingspatroon en een gezonde levensstijl. Prijzen zijn indicatief — controleer de actuele prijzen op de Amare website.*</p>
     
 <h2>Gerelateerde producten & categorieën</h2><p>Meer lezen: <a href="/hl5">Amare HL5</a> · <a href="/edge-plus">Amare EDGE+</a> · <a href="/collageen-poeder">collageen poeder</a>.</p>
@@ -1672,7 +1672,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>Alles uit de Basic bundel</li>
         <li><strong>Triangle of Wellness (Sunrise + Nitro Xtreme + Sunset):</strong> De complete dagcyclus voor energie, focus en slaap</li>
-        <li><strong>NeuCollagen:</strong> 6-dimensioneel collageen voor huid, haar, nagels, gewrichten, spieren én cortisolbalans</li>
+
       </ul>
       <p>De Pro bundel kost ongeveer <strong>€649,64 per maand</strong> op abonnementsbasis — een flinke investering, maar per product aanzienlijk voordeliger dan los kopen. Voor de echte wellness-liefhebber die alles uit zijn dagelijkse routine wil halen.</p>
 
@@ -1688,7 +1688,7 @@ export const blogPosts: BlogPost[] = [
       <h2>Basic vs Pro: welke kies je?</h2>
       <p>De keuze tussen Basic en Pro hangt af van drie factoren: je budget, je doelen en je ervaring met supplementen.</p>
       <p><strong>Kies Basic als:</strong> je net begint met Amare en de kernproducten wilt ervaren. De Basic bundel dekt 80% van wat de meeste mensen nodig hebben — energie, focus, stemming en basisvoeding — voor een toegankelijk maandbedrag.</p>
-      <p><strong>Kies Pro als:</strong> je al bekend bent met Amare en het maximale uit je routine wilt halen. De toegevoegde producten in de Pro (met name NeuCollagen en de volledige Triangle of Wellness) bieden extra dimensies die op lange termijn het verschil maken in huidkwaliteit en dagelijkse energie.</p>
+      <p><strong>Kies Pro als:</strong> je al bekend bent met Amare en het maximale uit je routine wilt halen. De toegevoegde producten in de Pro (met name de volledige Triangle of Wellness) bieden extra dimensies die op lange termijn het verschil maken in huidkwaliteit en dagelijkse energie.</p>
 
       <h2>Veelgestelde vragen</h2>
 
@@ -1880,7 +1880,7 @@ export const blogPosts: BlogPost[] = [
       <table>
       <tr><th>Product</th><th>Werkzame stoffen</th><th>Effect</th></tr>
       <tr><td><strong>HL5</strong></td><td>5g gehydrolyseerd collageen type I+III</td><td>Bouwsteen voor haar en nagels</td></tr>
-      <tr><td><strong>NeuCollagen</strong></td><td>Premium collageen + hyaluronzuur</td><td>Extra hydratatie voor huid én haar</td></tr>
+      <tr><td><strong>NexCollagen</strong></td><td>Collageen type I, II en III, hyaluronzuur, biotine, vitamine C</td><td>Biotine draagt bij aan de instandhouding van normaal haar en een normale huid</td></tr>
       <tr><td><strong>Sunrise</strong></td><td>Vitamine C + volledig B-complex (incl. biotine)</td><td>Micronutriëntenbasis voor haar</td></tr>
       </table>
       <h2>Vergeet de basis niet</h2>
@@ -2086,7 +2086,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
 "beste-collageen-supplement-2026-werkt-echt": [
     { name: "HL5", url: "/hl5", isInternal: true, price: "€130,42/maand", tagline: "5g gehydrolyseerd collageen Type 1&3 + co-factoren — complete huidformule" },
     { name: "Amare HL5", url: `${AFFILIATE_BASE}/hl5-peach-2pack`, isInternal: false, price: "€130,42/maand", tagline: "5g gehydrolyseerd rundercollageen + FOS + appelciderazijn in één vloeibaar sachet" },
-    { name: "NeuCollagen", url: `${AFFILIATE_BASE}/neucollagen`, isInternal: false, price: "~€90/maand", tagline: "6-dimensionaal collageen — huid, gewrichten, spieren & cortisolbalans" }
+    { name: "NexCollagen", url: "/producten/nexcollagen", isInternal: true, price: "€64,00 / 15 dagen", tagline: "Collageen, hyaluronzuur, bacterieculturen en vitamine C in één stickpack" }
   ],
   "beste-eiwitpoeder-2026-plantaardig-wei-vergelijking": [
     { name: "Amare Restore", url: "/restore", isInternal: true, price: "€29,70/maand", tagline: "9 plantaardige stoffen, 5 bacteriestammen en 5 spijsverteringsenzymen — ondersteunt spijsvertering en stofwisseling" }
@@ -2236,7 +2236,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
   "beste-supplementen-haar-nagels-werkt-echt": [
     { name: "HL5", url: "/hl5", isInternal: true, price: "€130.42/maand", tagline: "5g gehydrolyseerd collageen Type 1&3 — 2-pack beste waarde" },
     { name: "Amare HL5", url: "/hl5", isInternal: true, price: "€130.42/maand", tagline: "5g rundercollageen peptiden + FOS + appelciderazijn — haar & nagels" },
-    { name: "NeuCollagen", url: `${AFFILIATE_BASE}/neucollagen`, isInternal: false, price: "~€90/maand", tagline: "6-dimensionaal collageen — huid, haar, nagels & gewrichten" },
+    { name: "NexCollagen", url: "/producten/nexcollagen", isInternal: true, price: "€64,00 / 15 dagen", tagline: "Collageen, hyaluronzuur, bacterieculturen en vitamine C in één stickpack" },
     { name: "Sunrise", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "Vitamine C + volledig B-complex — complete basis" },
   ],
   "middagdip-oplossen-zonder-koffie-nitro-xtreme": [

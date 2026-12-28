@@ -241,7 +241,7 @@ export default async function ProductPage({ params }: Props) {
               <div className="flex flex-col sm:flex-row gap-3 mb-3">
                 {product.priceSubscription > 0 && (
                   <AffiliateCTA
-                    label={`Probeer nu → €${product.priceSubscription.toFixed(2).replace(".", ",")}/maand`}
+                    label={`Probeer nu → €${product.priceSubscription.toFixed(2).replace(".", ",")}/${product.pricing.period ?? "maand"}`}
                     product={slug}
                     variant="primary"
                   />
@@ -500,7 +500,7 @@ export default async function ProductPage({ params }: Props) {
                   <h3 className="font-bold text-lg text-[var(--color-text)] mb-1 mt-2">Abonnement</h3>
                   <p className="text-3xl font-bold text-[var(--color-primary)]">
                     €{product.priceSubscription.toFixed(2).replace(".", ",")}
-                    <span className="text-base font-normal text-[var(--color-text-muted)]">/maand</span>
+                    <span className="text-base font-normal text-[var(--color-text-muted)]">/{product.pricing.period ?? "maand"}</span>
                   </p>
                   <ul className="mt-4 space-y-2 text-xs text-[var(--color-text-muted)]">
                     <li>✓ 10% korting op elke levering</li>
