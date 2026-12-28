@@ -2076,7 +2076,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
   ],
 "stress-verminderen-supplementen-cortisol-ontspanning": [
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71,83/maand", tagline: "Psychobiotica voor stressmodulatie via de gut-brain axis" },
-    { name: "Amare MentaBiotics", url: `${AFFILIATE_BASE}/mentabiotics`, isInternal: false, price: "€71,83/maand", tagline: "Klinisch onderzochte psychobiotica voor mentale veerkracht" },
+    { name: "Amare MentaBiotics", url: `${AFFILIATE_BASE}/pdp/mentabiotics-sticks`, isInternal: false, price: "€71,83/maand", tagline: "Klinisch onderzochte psychobiotica voor mentale veerkracht" },
     { name: "EDGE+ Watermelon", url: `${AFFILIATE_BASE}/amareedge-plus-watermelon`, isInternal: false, price: "€77,28/maand", tagline: "Cafeïnevrij nootropicum — gojibes, Boswellia serrata, vitamine B5" }
   ],
 "natuurlijke-afvallen-supplementen-metabolisme": [
@@ -2108,16 +2108,16 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "Triangle of Wellness", url: `${AFFILIATE_BASE}/triangle-of-wellness-xtreme`, isInternal: false, price: "€123.55/maand", tagline: "Sunrise + Nitro Xtreme + Sunset — complete dag-nacht routine" },
     { name: "Amare Triangle of Wellness", url: `${AFFILIATE_BASE}/triangle-of-wellness-xtreme-2pack`, isInternal: false, price: "€205.96/maand", tagline: "Triangle of Wellness Xtreme 2-Pack — beste prijs-kwaliteit" },
     { name: "Sunrise", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "22 superfoods + 9 vitamines — de ochtendbasis" },
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
     { name: "Nitro Xtreme", url: `${AFFILIATE_BASE}/nitro-xtreme`, isInternal: false, price: "€80/maand", tagline: "Noni-concentraat + zink, chroom & B-vitamines voor de middag" },
   ],
   "darmflora-verbeteren-herstel-spijsvertering-natuurlijk": [
     { name: "Restore", url: "/restore", isInternal: true, price: "€29.70/maand", tagline: "5 probiotica stammen + 5 spijsverteringsenzymen" },
-    { name: "Amare Restore", url: `${AFFILIATE_BASE}/restore`, isInternal: false, price: "€29.70/maand", tagline: "Probiotica + enzymen — darmflora & spijsvertering in balans" },
+    { name: "Amare Restore", url: "/restore", isInternal: true, price: "€29.70/maand", tagline: "Probiotica + enzymen — darmflora & spijsvertering in balans" },
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — probiotica specifiek voor de darm-hersen-as" },
   ],
   "hormoonbalans-supplement-vrouwen-levensfase-ondersteuning": [
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3 — ondersteunt ontstekingsbalans & slaap" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3 — ondersteunt ontstekingsbalans & slaap" },
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71,83/maand", tagline: "Cerebiome® blend — probiotica voor stemming en stressveerkracht" },
   ],
   "focus-supplement-natuurlijke-nootropics-concentratie": [
@@ -2146,10 +2146,10 @@ const articleProductMap: Record<string, ProductLink[]> = {
   "beste-probiotica-2026-kopen-vergelijken": [
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — probiotica voor stemming & mentale veerkracht" },
     { name: "Restore", url: "/restore", isInternal: true, price: "€29.70/maand", tagline: "5 spijsverteringsenzymen + 5 probiotica stammen" },
-    { name: "Amare MentaBiotics", url: `${AFFILIATE_BASE}/mentabiotics`, isInternal: false, price: "€71.83/maand", tagline: "Klinisch onderzochte stammen voor de darm-hersen-as" },
+    { name: "Amare MentaBiotics", url: `${AFFILIATE_BASE}/pdp/mentabiotics-sticks`, isInternal: false, price: "€71.83/maand", tagline: "Klinisch onderzochte stammen voor de darm-hersen-as" },
   ],
   "vitamine-d-energie-vermoeidheid-winter": [
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Vitamine D3 + Omega-3 + Astaxanthine in vetbasis voor optimale opname" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Vitamine D3 + Omega-3 + Astaxanthine in vetbasis voor optimale opname" },
     { name: "Sunrise 2-Pack", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "22 plantaardige concentraten + 9 essentiële vitaminen" },
   ],
   "supplementen-voor-meer-energie-dit-werkt-echt": [
@@ -2174,15 +2174,15 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Magnesium 56,25mg + Cerebiome® blend voor ontspanning & slaap" },
   ],
   "omega-3-hersenen-cognitie-supplement-wetenschap": [
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 (EPA/DHA) voor hart, brein & gewrichten" },
-    { name: "Amare Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 (EPA/DHA) voor hart, brein & gewrichten" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 (EPA/DHA) voor hart, brein & gewrichten" },
+    { name: "Amare Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 (EPA/DHA) voor hart, brein & gewrichten" },
   ],
   "adaptogenen-natuurlijke-stressverlichting-ashwagandha-rhodiola": [
     { name: "EDGE+ Watermelon", url: `${AFFILIATE_BASE}/amareedge-plus-watermelon`, isInternal: false, price: "€77,28/maand", tagline: "Cafeïnevrij nootropicum — gojibes, Boswellia serrata, vitamine B5" },
     { name: "Happy Juice Pack", url: "/happy-juice-pack", isInternal: true, price: "€143.08/maand", tagline: "#1 bestseller — energie, stemming & focus in één pakket" },
   ],
   "calcium-botten-supplement-nederland": [
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
   ],
   "zink-testosteron-supplement-nederland": [
     { name: "Nitro Xtreme", url: `${AFFILIATE_BASE}/nitro-xtreme`, isInternal: false, price: "€80/maand", tagline: "Noni-concentraat + zink, chroom & B-vitamines" },
@@ -2192,7 +2192,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "Amare Sunrise", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "Natuurlijke vitamine C uit 22 superfoods — 2-pack" },
   ],
   "vitamine-e-huid-haar-supplement": [
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Vitamine E + omega-3 + astaxanthine voor huid & haar" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Vitamine E + omega-3 + astaxanthine voor huid & haar" },
   ],
   "b-vitamines-energie-supplement-nederland": [
   ],
@@ -2242,7 +2242,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
   "middagdip-oplossen-zonder-koffie-nitro-xtreme": [
     { name: "Nitro Xtreme", url: "/nitro-xtreme", isInternal: true, price: "€53.74/maand", tagline: "Noni-concentraat — CoQ10, B-vitamines & chroom voor de middag" },
     { name: "Sunrise", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "Ochtendbasis van de Triangle of Wellness" },
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Avondherstel van de Triangle of Wellness" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Avondherstel van de Triangle of Wellness" },
   ],
   "natuurlijke-slaap-supplementen-beter-slapen-zonder-melatonine": [
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71,83/maand", tagline: "Magnesium + Cerebiome® blend — ondersteunt ontspanning via de gut-brain axis" },
@@ -2260,7 +2260,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "Nitro Xtreme", url: `${AFFILIATE_BASE}/nitro-xtreme`, isInternal: false, price: "€80/maand", tagline: "Noni-concentraat + zink, chroom & B-vitamines voor de middag" },
     { name: "Triangle of Wellness", url: `${AFFILIATE_BASE}/triangle-of-wellness-xtreme`, isInternal: false, price: "€123.55/maand", tagline: "Sunrise + Nitro Xtreme + Sunset — complete dag-nacht routine" },
     { name: "Sunrise", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "22 superfoods + 9 vitamines — de ochtendbasis" },
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
   ],
   "supplementen-bewaren-zomer-hitte-vocht-zonlicht": [
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — psychobioticum voor de darm-hersen-as" },
@@ -2274,7 +2274,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "Nitro Xtreme", url: `${AFFILIATE_BASE}/nitro-xtreme`, isInternal: false, price: "€80/maand", tagline: "Noni-concentraat + zink, chroom & B-vitamines voor de middag" },
     { name: "Triangle of Wellness", url: `${AFFILIATE_BASE}/triangle-of-wellness-xtreme`, isInternal: false, price: "€123.55/maand", tagline: "Sunrise + Nitro Xtreme + Sunset — complete dag-nacht routine" },
     { name: "Sunrise", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "22 superfoods + 9 vitamines — de ochtendbasis" },
-    { name: "Sunset", url: `${AFFILIATE_BASE}/sunset`, isInternal: false, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
+    { name: "Sunset", url: "/sunset", isInternal: true, price: "€70.23/maand", tagline: "Omega-3 + vitamine D3, A, E + astaxanthine — avondformule" },
   ],
   "terug-naar-kantoor-darmen-mentabiotics-restore": [
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — probiotica voor stemming & mentale veerkracht" },
