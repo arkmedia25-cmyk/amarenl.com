@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { getAffiliateUrl, isProductUnavailable } from "@/lib/products";
 import { storeAffiliateVisit } from "@/lib/affiliate";
 import { initiateCheckout } from "@/lib/meta-pixel";
+import { affiliateClick } from "@/lib/analytics";
 
 type Variant = "primary" | "secondary" | "urgency";
 
@@ -37,6 +38,7 @@ export default function AffiliateCTA({
 
   const handleClick = () => {
     storeAffiliateVisit();
+    affiliateClick(url, label);
     // Meta Pixel: track affiliate outbound as InitiateCheckout
     initiateCheckout(product, product);
     // Server-side mirror (CAPI) — survives ad blockers / Safari ITP

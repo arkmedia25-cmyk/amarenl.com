@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { isReturnVisitor, getAmareUrl, storeAffiliateVisit } from "@/lib/affiliate";
 import { ArrowRight, X } from "lucide-react";
+import { affiliateClick } from "@/lib/analytics";
 
 /**
  * Geri Dönen Ziyaretçi Banner'ı (Katman 3)
@@ -22,6 +23,7 @@ export default function ReturnVisitorBanner() {
 
   const handleGo = () => {
     storeAffiliateVisit();
+    affiliateClick(getAmareUrl(), "welkom terug banner");
     window.open(getAmareUrl(), "_blank", "noopener noreferrer");
   };
 

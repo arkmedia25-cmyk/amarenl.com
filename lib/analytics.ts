@@ -27,12 +27,35 @@ export function trackEvent(
   }
 }
 
-export function affiliateClick(productId: string, productName: string) {
-  trackEvent("affiliate_click", {
-    product_id: productId,
-    product_name: productName,
-    event_category: "affiliate",
-  });
+/**
+ * Elke doorklik naar Amare: GA4 `affiliate_click` + Cited `amare_klik`.
+ * Alleen partnerlinks tellen in GA4; bronlinks naar amare.com zonder partner-ID niet.
+ */
+export function affiliateClick(url: string, label: string) {
+  if (typeof window === "undefined") return;
+
+  let target: URL;
+  try {
+    target = new URL(url, window.location.href);
+  } catch {
+    return;
+  }
+  const path = target.pathname.replace(/\/$/, "");
+  const page = window.location.pathname.slice(0, 90);
+  const text = label.replace(/\s+/g, " ").trim().slice(0, 60);
+
+  if (path.startsWith("/susp_")) {
+    trackEvent("affiliate_click", {
+      product_id: path.split("/").pop() || "home",
+      link_text: text,
+      source_page: page,
+    });
+  }
+
+  const cited = (window as Window & {
+    cited?: { track?: (name: string, props?: Record<string, string>) => void };
+  }).cited;
+  cited?.track?.("amare_klik", { page, target: target.pathname.slice(0, 90), label: text });
 }
 
 export function formSubmit(formType: "newsletter" | "contact" | "exit-popup") {

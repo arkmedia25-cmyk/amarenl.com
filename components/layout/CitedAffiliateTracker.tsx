@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import { affiliateClick } from "@/lib/analytics";
 
 /**
- * Amare affiliate tıklama ölçümü (Cited).
+ * Amare affiliate tıklama ölçümü (GA4 + Cited).
+ * <button> + window.open kullanan yerler affiliateClick'i kendisi çağırır.
  *
  * Neden global dinleyici: affiliate linkleri 40+ yerde geçiyor (elle yazılmış
  * sayfalar, ürün kartları, makale HTML'i). Her linke tek tek `data-cited-event`
@@ -11,7 +13,7 @@ import { useEffect } from "react";
  * böylece sonradan eklenen linkler ve dangerouslySetInnerHTML içindeki linkler
  * de ölçülür.
  *
- * Olay: `amare_klik`
+ * Cited olayı: `amare_klik` (GA4: `affiliate_click`)
  *   page   → tıklamanın yapıldığı vitaalroute.nl sayfası
  *   target → amare.com hedef yolu (hangi ürün)
  *   label  → link metni (hangi buton)
@@ -19,10 +21,6 @@ import { useEffect } from "react";
  * Amare sipariş e-postası saat damgası + bu olay = birebir atıf.
  */
 const AFFILIATE_HOST = "amare.com";
-
-type CitedWindow = Window & {
-  cited?: { track?: (name: string, props?: Record<string, string>, value?: number) => void };
-};
 
 export default function CitedAffiliateTracker() {
   useEffect(() => {
@@ -42,14 +40,7 @@ export default function CitedAffiliateTracker() {
       }
       if (host !== AFFILIATE_HOST && !host.endsWith(`.${AFFILIATE_HOST}`)) return;
 
-      const cited = (window as CitedWindow).cited;
-      if (!cited || typeof cited.track !== "function") return;
-
-      cited.track("amare_klik", {
-        page: window.location.pathname.slice(0, 90),
-        target: path.slice(0, 90) || "/",
-        label: (anchor.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60),
-      });
+      affiliateClick(anchor.href, anchor.textContent || "");
     };
 
     // Yakalama fazı: link başka bir katmanda durdurulsa bile olay yazılır.
