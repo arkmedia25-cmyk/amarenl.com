@@ -11,7 +11,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: amarenl-article-publish
+  group: vitaalroute-article-publish
   cancel-in-progress: false
 
 jobs:
@@ -50,7 +50,7 @@ jobs:
           SLUG: ${{ steps.generate.outputs.slug }}
         run: |
           BRANCH="draft/${SLUG}"
-          git config user.name "AmareNL Article Bot"
+          git config user.name "VitaalRoute Article Bot"
           git config user.email "actions@github.com"
           git checkout -b "$BRANCH"
           git add data/extra-articles.json public/sitemap.xml

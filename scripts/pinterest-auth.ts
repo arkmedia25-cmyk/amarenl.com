@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * Pinterest OAuth — production flow via amarenl.com callback.
+ * Pinterest OAuth — production flow via vitaalroute.nl callback.
  * Kullanım: bun run scripts/pinterest-auth.ts
  *
  * 1. Tarayıcıda Pinterest onay sayfası açar
@@ -21,5 +21,5 @@ console.log(`   URL: ${AUTH_URL}\n`);
 execSync(`open "${AUTH_URL}"`);
 
 console.log("⏳ Pinterest'te 'Allow' butonuna bas.");
-console.log("   Onay sonrası amarenl.com seni callback sayfasına yönlendirecek.");
+console.log("   Onay sonrası vitaalroute.nl seni callback sayfasına yönlendirecek.");
 console.log("   Oradaki access_token'ı kopyala ve bana ver.\n");

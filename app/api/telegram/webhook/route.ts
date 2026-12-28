@@ -162,7 +162,7 @@ async function updatePinQueueFile(items: PinQueueItem[], sha: string, message: s
         message,
         content,
         sha,
-        committer: { name: "AmareNL Pinterest Bot", email: "actions@github.com" },
+        committer: { name: "VitaalRoute Pinterest Bot", email: "actions@github.com" },
       }),
     }
   );
@@ -205,7 +205,7 @@ async function updateSocialQueueFile(items: SocialQueueItem[], sha: string, mess
         message,
         content,
         sha,
-        committer: { name: "AmareNL Social Bot", email: "actions@github.com" },
+        committer: { name: "VitaalRoute Social Bot", email: "actions@github.com" },
       }),
     }
   );
@@ -248,7 +248,7 @@ async function updateVideoQueueFile(items: VideoQueueItem[], sha: string, messag
         message,
         content,
         sha,
-        committer: { name: "AmareNL Video Bot", email: "actions@github.com" },
+        committer: { name: "VitaalRoute Video Bot", email: "actions@github.com" },
       }),
     }
   );

@@ -1219,28 +1219,6 @@
       "source": "/voorwaarden",
       "destination": "/retour-en-garantie",
       "permanent": true
-    },
-    {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "amarenl.com"
-        }
-      ],
-      "destination": "https://vitaalroute.nl/$1",
-      "permanent": true
-    },
-    {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.amarenl.com"
-        }
-      ],
-      "destination": "https://vitaalroute.nl/$1",
-      "permanent": true
     }
   ]
 }

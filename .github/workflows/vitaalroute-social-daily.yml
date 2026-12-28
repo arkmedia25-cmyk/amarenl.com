@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: amarenl-social-daily
+  group: vitaalroute-social-daily
   cancel-in-progress: false
 
 jobs:
@@ -53,7 +53,7 @@ jobs:
 
       - name: Commit updated queue
         run: |
-          git config user.name "AmareNL Social Bot"
+          git config user.name "VitaalRoute Social Bot"
           git config user.email "actions@github.com"
           git add content/social-queue.json
           git commit -m "social: günün Instagram taslağı üretildi" || echo "Değişiklik yok"
@@ -68,7 +68,7 @@ jobs:
 
       - name: Commit queue status update (queued → pending)
         run: |
-          git config user.name "AmareNL Social Bot"
+          git config user.name "VitaalRoute Social Bot"
           git config user.email "actions@github.com"
           git add content/social-queue.json
           git commit -m "social: taslak Telegram'a gönderildi (onay bekliyor)" || echo "Değişiklik yok"

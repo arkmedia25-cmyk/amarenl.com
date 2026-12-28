@@ -7,7 +7,7 @@ import { ArrowRight, X } from "lucide-react";
 /**
  * Geri Dönen Ziyaretçi Banner'ı (Katman 3)
  *
- * Daha önce amarenl.com'u ziyaret etmiş kullanıcılara
+ * Daha önce vitaalroute.nl'u ziyaret etmiş kullanıcılara
  * sayfanın üstünde özel bir karşılama banner'ı gösterir.
  * "Amare'ye devam et →" butonuyla hızlı yönlendirme.
  */

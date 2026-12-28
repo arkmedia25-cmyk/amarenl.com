@@ -1,5 +1,5 @@
 /**
- * Google Analytics 4 event helpers voor amarenl.com
+ * Google Analytics 4 event helpers voor vitaalroute.nl
  */
 
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-W57PZEGYM9";

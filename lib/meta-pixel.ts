@@ -1,5 +1,5 @@
 /**
- * Meta Pixel + Conversions API (CAPI) helpers voor amarenl.com
+ * Meta Pixel + Conversions API (CAPI) helpers voor vitaalroute.nl
  *
  * SETUP:
  * 1. Maak een Meta Pixel aan in Events Manager (business.facebook.com)

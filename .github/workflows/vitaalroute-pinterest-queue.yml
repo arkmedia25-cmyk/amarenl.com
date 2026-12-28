@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: amarenl-pinterest-queue
+  group: vitaalroute-pinterest-queue
   cancel-in-progress: false
 
 jobs:
@@ -45,7 +45,7 @@ jobs:
       - name: Commit queue status update
         if: steps.notify.outputs.changed == 'true'
         run: |
-          git config user.name "AmareNL Pinterest Bot"
+          git config user.name "VitaalRoute Pinterest Bot"
           git config user.email "actions@github.com"
           git add content/pinterest-queue.json
           git commit -m "pin: sıradaki pin Telegram'a gönderildi (onay bekliyor)"

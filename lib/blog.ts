@@ -1,5 +1,5 @@
 /**
- * BLOG VERİTABANI - AMARE NL
+ * BLOG VERİTABANI - VITAALROUTE
  */
 
 export interface BlogPost {
@@ -2050,7 +2050,7 @@ interface ProductLink {
   name: string;
   /** Interne productpagina (e.g. /mentabiotics) of volledige Amare URL */
   url: string;
-  /** true = interne amarenl.com pagina, false = directe affiliate link */
+  /** true = interne vitaalroute.nl pagina, false = directe affiliate link */
   isInternal: boolean;
   price?: string;
   tagline?: string;

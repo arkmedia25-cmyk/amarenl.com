@@ -1,5 +1,5 @@
 /**
- * AmareNL Affiliate Tracking Systeem — 3-katmanlı koruma
+ * VitaalRoute Affiliate Tracking Systeem — 3-katmanlı koruma
  *
  * Katman 1 — localStorage: Ziyaretçinin tarayıcısına affiliate ID kaydeder.
  *   Buton tıklamalarında her zaman bu ID URL'ye eklenir.

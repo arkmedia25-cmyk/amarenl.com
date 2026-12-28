@@ -305,7 +305,7 @@ function generateReport(allResults, outputPath) {
   if (filesWithViolations.length > 0) {
     report += '## Violations by File\n\n';
     filesWithViolations.forEach((result) => {
-      const shortPath = result.filePath.replace(/^.*?AmareNL\.com\//, '');
+      const shortPath = result.filePath.replace(/^.*?VitaalRoute\.com\//, '');
       report += `### ${shortPath} (${result.violations.length} violations)\n\n`;
       report += '| Line | Rule | Severity | Matched |\n';
       report += '|------|------|----------|--------|\n';
@@ -323,14 +323,14 @@ function generateReport(allResults, outputPath) {
     if (filesMissingDisclaimer.length > 0) {
       report += '### Missing Medical Disclaimer\n';
       filesMissingDisclaimer.forEach((r) => {
-        report += `- \`${r.filePath.replace(/^.*?AmareNL\.com\//, '')}\`\n`;
+        report += `- \`${r.filePath.replace(/^.*?VitaalRoute\.com\//, '')}\`\n`;
       });
       report += '\n';
     }
     if (filesMissingNVWA.length > 0) {
       report += '### Missing NVWA Disclaimer\n';
       filesMissingNVWA.forEach((r) => {
-        report += `- \`${r.filePath.replace(/^.*?AmareNL\.com\//, '')}\`\n`;
+        report += `- \`${r.filePath.replace(/^.*?VitaalRoute\.com\//, '')}\`\n`;
       });
       report += '\n';
     }

@@ -23,7 +23,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: amarenl-article-publish
+  group: vitaalroute-article-publish
   cancel-in-progress: false
 
 jobs:
@@ -76,7 +76,7 @@ jobs:
           done
 
           if [ "$FIXED_ANY" = "true" ]; then
-            git config user.name "AmareNL Publish Queue Bot"
+            git config user.name "VitaalRoute Publish Queue Bot"
             git config user.email "actions@github.com"
             git add content/publish-queue.json
             git commit -m "queue: self-healing — bayat 'pending' kayıtları gerçek GitHub durumuna göre düzeltildi"
@@ -118,7 +118,7 @@ jobs:
           # main has moved past the branch's base — this is what happened to
           # PR #3 on the first run of this workflow (2026-08-03).
           BRANCH=$(gh pr view "$PR_NUMBER" --json headRefName -q .headRefName)
-          git config user.name "AmareNL Publish Queue Bot"
+          git config user.name "VitaalRoute Publish Queue Bot"
           git config user.email "actions@github.com"
           git fetch origin "$BRANCH"
           git checkout -B "$BRANCH" "origin/$BRANCH"
@@ -225,7 +225,7 @@ jobs:
             'map(if .pr == $pr then . + {status: "published", published_at: $date} else . end)' \
             content/publish-queue.json > /tmp/queue.json
           mv /tmp/queue.json content/publish-queue.json
-          git config user.name "AmareNL Publish Queue Bot"
+          git config user.name "VitaalRoute Publish Queue Bot"
           git config user.email "actions@github.com"
           git add content/publish-queue.json
           git commit -m "queue: PR #$PR_NUMBER yayınlandı (staggered publish)"
@@ -241,7 +241,7 @@ jobs:
           TITLE: ${{ steps.next.outputs.title }}
           REMAINING: ${{ steps.next.outputs.remaining_after }}
         run: |
-          TEXT=$(printf '✅ Kuyruktan yayınlandı — PR #%s\n\n%s\n\nhttps://amarenl.com\n\n📋 Kuyrukta kalan: %s makale (2 günde bir devam edecek)' \
+          TEXT=$(printf '✅ Kuyruktan yayınlandı — PR #%s\n\n%s\n\nhttps://vitaalroute.nl\n\n📋 Kuyrukta kalan: %s makale (2 günde bir devam edecek)' \
             "$PR_NUMBER" "$TITLE" "$REMAINING")
           PAYLOAD=$(jq -n --arg chat_id "$TELEGRAM_CHAT_ID" --arg text "$TEXT" \
             --arg thread_id "${TELEGRAM_THREAD_ID:-}" \

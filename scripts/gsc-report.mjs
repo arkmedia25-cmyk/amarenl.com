@@ -13,7 +13,7 @@ import { homedir } from "node:os";
 import { join } from "node:path";
 
 const KEY_PATH = process.env.GSC_KEY_PATH || join(homedir(), ".config/amarenl-gsc/service-account.json");
-const SITE_URL = process.env.GSC_SITE_URL || "https://amarenl.com/";
+const SITE_URL = process.env.GSC_SITE_URL || "sc-domain:vitaalroute.nl";
 const SCOPE = "https://www.googleapis.com/auth/webmasters.readonly";
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
 

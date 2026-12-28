@@ -9,7 +9,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: amarenl-article-publish
+  group: vitaalroute-article-publish
   cancel-in-progress: false
 
 jobs:
@@ -39,7 +39,7 @@ jobs:
           # `gh pr merge` fails with "merge conflicts" for any PR approved
           # after main has moved past its base.
           BRANCH=$(gh pr view "$PR_NUMBER" --json headRefName -q .headRefName)
-          git config user.name "AmareNL Article Bot"
+          git config user.name "VitaalRoute Article Bot"
           git config user.email "actions@github.com"
           git fetch origin "$BRANCH"
           git checkout -B "$BRANCH" "origin/$BRANCH"
@@ -139,7 +139,7 @@ jobs:
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
           PR_NUMBER: ${{ github.event.client_payload.pr_number }}
         run: |
-          TEXT=$(printf '✅ PR #%s canlıya alındı — https://amarenl.com' "$PR_NUMBER")
+          TEXT=$(printf '✅ PR #%s canlıya alındı — https://vitaalroute.nl' "$PR_NUMBER")
           PAYLOAD=$(jq -n --arg chat_id "$TELEGRAM_CHAT_ID" --arg text "$TEXT" \
             --arg thread_id "${TELEGRAM_THREAD_ID:-}" \
             '{chat_id: $chat_id, text: $text} + (if $thread_id != "" then {message_thread_id: ($thread_id | tonumber)} else {} end)')

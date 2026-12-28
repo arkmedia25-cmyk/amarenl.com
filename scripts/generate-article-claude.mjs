@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * AmareNL Article Generator — Claude API (Faz 2)
+ * VitaalRoute Article Generator — Claude API (Faz 2)
  *
  * Reads content/article-queue.md directly (no brittle checkbox parser —
  * Claude picks the best next topic itself, the same way a human editor

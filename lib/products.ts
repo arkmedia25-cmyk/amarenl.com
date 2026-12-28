@@ -1,5 +1,5 @@
 /**
- * AmareNL Product Data Access Layer
+ * VitaalRoute Product Data Access Layer
  *
  * Source of truth: data/products.json (43 products generated from data/products/*.json)
  * Regenerate: npx tsx scripts/generate-product-index.ts

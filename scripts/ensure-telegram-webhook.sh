@@ -12,7 +12,7 @@
 
 set -euo pipefail
 
-# 2026-09-23: stond op https://amarenl.com/... — dat domein 308-redirect naar
+# 2026-09-23: stond op https://vitaalroute.nl/... — dat domein 308-redirect naar
 # vitaalroute.nl, en Telegram weigert een webhook die een redirect teruggeeft
 # ("Wrong response from the webhook: 308 Permanent Redirect"). Gevolg: elke
 # ✅/❌-tik werd stil in Telegram's wachtrij gezet en NOOIT verwerkt.

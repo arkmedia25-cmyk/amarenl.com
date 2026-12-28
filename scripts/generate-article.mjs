@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * AmareNL Article Generator — GitHub Actions pipeline
+ * VitaalRoute Article Generator — GitHub Actions pipeline
  *
  * Generates ONE validated blog article via OpenRouter (non-streaming) and
  * appends it to data/extra-articles.json. Replaces the old Hermes cron
@@ -247,7 +247,7 @@ async function main() {
     baseURL: BASE_URL,
     defaultHeaders: {
       "HTTP-Referer": "https://vitaalroute.nl",
-      "X-Title": "AmareNL Article Generator",
+      "X-Title": "VitaalRoute Article Generator",
     },
   });
 

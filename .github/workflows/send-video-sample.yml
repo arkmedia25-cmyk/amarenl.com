@@ -49,7 +49,7 @@ jobs:
 
       - name: Commit updated video queue
         run: |
-          git config user.name "AmareNL Video Bot"
+          git config user.name "VitaalRoute Video Bot"
           git config user.email "actions@github.com"
           git add content/video-queue.json
           git commit -m "video: örnek Telegram'a gönderildi (onay bekliyor)" || echo "Değişiklik yok"

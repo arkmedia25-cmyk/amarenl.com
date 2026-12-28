@@ -45,7 +45,7 @@ function mapUsage(old: OldProduct): ProductUsage {
 function mapAffiliate(old: OldProduct): ProductAffiliate {
   return {
     url: `${AFFILIATE_BASE}${old.affiliateUrl || slugify(old.id)}`,
-    sourceTag: 'amarenl-product-page',
+    sourceTag: 'vitaalroute-product-page',
   };
 }
 
