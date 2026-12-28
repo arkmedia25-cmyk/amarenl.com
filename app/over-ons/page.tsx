@@ -99,9 +99,6 @@ export default function OverOns() {
           <p className="text-sm">
             <strong>Contact:</strong> info@vitaalroute.nl
           </p>
-          <p className="text-xs text-[var(--color-text-muted)]">
-            Onze officiële website is vitaalroute.nl. De oudere domeinnaam amarenl.com is sinds december 2026 niet meer in gebruik.
-          </p>
         </div>
       </div>
     </>
