@@ -1,10 +1,9 @@
 /** @type {import('next').NextConfig} */
-// Preview deploy'larında Vercel görsel optimizasyonunu kapat: her preview binlerce
-// dönüşüm üretip görsel kotasını (Hobby 5K/ay) tek başına tüketiyordu. Üretim
-// davranışı değişmez (VERCEL_ENV yalnızca Vercel'de dolu).
+// Vercel'in görsel optimizasyon kotası (Hobby 5K/ay) dolunca /_next/image 402 döndürüyor
+// ve ürün görselleri kırılıyor. Görseller kaynağından doğrudan sunulur.
 const nextConfig = {
   images: {
-    unoptimized: process.env.VERCEL_ENV === 'preview',
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
