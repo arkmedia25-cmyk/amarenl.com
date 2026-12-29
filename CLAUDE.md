@@ -1447,8 +1447,9 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 
 ### Açık
 1. Buton hâlâ 500 veriyor: Vercel'deki `GH_DISPATCH_TOKEN` geçersiz ("Bad credentials"). Kullanıcı yeni fine-grained token üretip Vercel'e kendisi yazacak (yalnız `amarenl.com` reposu; Contents + Pull requests: read/write). Sonra yeniden deploy et ve ❌ Reddet ile test et.
-2. `vitaalroute-publish-next-draft.yml` taslakları onay beklemeden yayınlıyor (#138, #142). Kullanıcıya soruldu: yalnız onayla yayınlansın mı? Cevap bekleniyor; cevapsız değiştirme.
+2. KARAR (29.12): yeni yazılar yalnız kullanıcı onayıyla yayınlanır. `vitaalroute-publish-next-draft.yml` kapatıldı (`gh workflow disable`); tekrar açma, çünkü onay beklemeden yayınlıyordu. Token düzelene kadar yeni taslak onayını kullanıcı sohbette verir.
 3. Bot adı hâlâ "AmareNL İçerik Botu" (kullanıcı BotFather `/setname` ile değiştirir).
 
 ### Kurallar
 - Buton çalışmıyorsa önce `vercel logs --project amarenl-com --since 30m --json` ile durum koduna bak, çünkü `getWebhookInfo` adresi doğru gösterse de anahtar yanlış olabilir.
+- Taslak yayınlamadan önce dosyaların `main`'de olup olmadığına bak, çünkü eski paketler yayınlanmış yazıları yeniden içerebiliyor (wearkmedia #85: 11 dosya zaten canlıydı).
