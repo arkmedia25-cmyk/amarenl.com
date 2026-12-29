@@ -1414,3 +1414,26 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 - `UnavailableNotice` (bovenaan `/restore` en `/producten/[slug]`) toont alternatieven + een affiliate-knop naar Amare shop-all, zodat de bezoeker met affiliate-ID in de winkel blijft.
 - Schema krijgt `OutOfStock`. Terugzetten: vlag verwijderen (of `false`), index opnieuw genereren. Alternatieven per pagina staan in de page-bestanden zelf.
 - Controleer eerst live of de product-URL weer werkt (`curl`/browser: redirect naar `/shop-all` = nog niet leverbaar), vóór je de vlag weghaalt.
+
+---
+
+## 33. YAPILAN İŞLER VE KURALLAR (29 Aralık 2026) — aynı işi tekrarlama
+
+### Yapıldı, tekrar yapma
+- 14 affiliate linki `susp_2075008` formatına çevrildi; NeuCollagen önerileri NexCollagen oldu; menüye NexCollagen eklendi.
+- Görseller: `images.unoptimized: true` (Vercel görsel kotası 402 verdi; ücretli plan istenmiyor).
+- Tıklama ölçümü: `lib/analytics.ts` `affiliateClick()` → GA4 `affiliate_click` + Cited `amare_klik`.
+- Başlık/açıklama yenilendi: `vermoeid-na-griep-...` ve `venkelthee-...`. Başlangıç değeri (28.09–27.12): griep 3 tık / 836 gösterim / poz 9,1; venkelthee 5 / 494 / 8,2. ~19.01.2027'den önce tekrar değiştirme, sonra bu sayılarla karşılaştır.
+
+### Kurallar
+- Affiliate linkini her zaman `https://www.amare.com/susp_2075008/nl-nl/...` yaz, çünkü `susp_` olmadan ürün sayfası 404 verir ve satış yazılmaz.
+- Yeni satış düğmesi `window.open` kullanıyorsa `affiliateClick()` çağır, çünkü otomatik dinleyici yalnız `<a>` linklerini sayar.
+- `npm run build` `public/sitemap.xml`'i değiştirir; ilgisiz commit'ten önce `git checkout public/sitemap.xml`.
+
+### Açık
+- `restore`, `sunset`, `skin-mind-collection` Amare'de mağaza ana sayfasına yönleniyor (`sunset` sitede stokta görünüyor).
+
+### Ölçüm ve analiz kuralları (tüm siteler)
+- Cited (https://cited-ark.fly.dev, 4 site) 29.12.2026 öncesi ülke ve ziyaretçi sayılarını YANLIŞ kaydetti (hepsi US); o döneme güvenme, çünkü Fly'ın kendi IP'si okunuyordu (düzeltildi).
+- Arama analizinde Search Console'u esas al; Cited'deki kullanıcının kendi ziyaretleri BAE (AE) görünür, çünkü kullanıcı Dubai'de.
+- Rapor/audit dosyasındaki bir tespiti uygulamadan önce canlıda yeniden ölç, çünkü eskimiş olabilir (25.12 raporundaki "yeni yazılara link yok" 29.12'de geçerli değildi).

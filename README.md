@@ -717,3 +717,10 @@ controleren en, indien onaf, over te nemen — met expliciete nadruk op **geen d
   hierboven — verwar ze niet. Die map (`~/projects/worldcup-shorts/social-media/artikelen/`) heeft
   nog steeds maar 25 statische bestanden; als die queue weer leeg raakt, waarschuwt het script nu
   in plaats van te herhalen, maar er is nog geen nieuwe content toegevoegd aan die map.
+
+---
+
+## 29-12-2026 — wijzigingen
+- Affiliate-links, NexCollagen, afbeeldingen en klikmeting (`affiliate_click` / `amare_klik`) bijgewerkt.
+- Titels en descriptions van 'moe na griep' en 'venkelthee' vernieuwd.
+- Regels en openstaande punten: `CLAUDE.md` sectie 33.
