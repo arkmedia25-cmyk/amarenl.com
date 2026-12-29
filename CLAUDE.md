@@ -1437,3 +1437,18 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 - Cited (https://cited-ark.fly.dev, 4 site) 29.12.2026 öncesi ülke ve ziyaretçi sayılarını YANLIŞ kaydetti (hepsi US); o döneme güvenme, çünkü Fly'ın kendi IP'si okunuyordu (düzeltildi).
 - Arama analizinde Search Console'u esas al; Cited'deki kullanıcının kendi ziyaretleri BAE (AE) görünür, çünkü kullanıcı Dubai'de.
 - Rapor/audit dosyasındaki bir tespiti uygulamadan önce canlıda yeniden ölç, çünkü eskimiş olabilir (25.12 raporundaki "yeni yazılara link yok" 29.12'de geçerli değildi).
+
+---
+
+## 34. TELEGRAM ONAY BUTONU (29 Aralık 2026) — yarım kaldı, buradan devam
+
+### Yapıldı
+- Buton 401 veriyordu (botun kayıtlı anahtarı eskiydi). Bot yeniden kaydedildi: `gh workflow run vitaalroute-telegram-webhook.yml`. `scripts/ensure-telegram-webhook.sh` artık her çalışmada yeniden kaydeder.
+
+### Açık
+1. Buton hâlâ 500 veriyor: Vercel'deki `GH_DISPATCH_TOKEN` geçersiz ("Bad credentials"). Kullanıcı yeni fine-grained token üretip Vercel'e kendisi yazacak (yalnız `amarenl.com` reposu; Contents + Pull requests: read/write). Sonra yeniden deploy et ve ❌ Reddet ile test et.
+2. `vitaalroute-publish-next-draft.yml` taslakları onay beklemeden yayınlıyor (#138, #142). Kullanıcıya soruldu: yalnız onayla yayınlansın mı? Cevap bekleniyor; cevapsız değiştirme.
+3. Bot adı hâlâ "AmareNL İçerik Botu" (kullanıcı BotFather `/setname` ile değiştirir).
+
+### Kurallar
+- Buton çalışmıyorsa önce `vercel logs --project amarenl-com --since 30m --json` ile durum koduna bak, çünkü `getWebhookInfo` adresi doğru gösterse de anahtar yanlış olabilir.
