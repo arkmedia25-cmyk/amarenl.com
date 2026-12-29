@@ -18,20 +18,17 @@ set -euo pipefail
 # ✅/❌-tik werd stil in Telegram's wachtrij gezet en NOOIT verwerkt.
 # Registreer daarom direct op het eindpunt zonder redirect.
 EXPECTED_URL="https://vitaalroute.nl/api/telegram/webhook"
-CURRENT_URL=$(curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getWebhookInfo" | jq -r '.result.url // ""')
+# 2026-12-29: ALTIJD opnieuw registreren. getWebhookInfo toont het geheim niet, dus een
+# controle op alleen de URL zag niet dat het geheim niet meer klopte (elke tik → 401).
+curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getWebhookInfo" \
+  | jq -c '.result | {url, pending_update_count, last_error_message}'
 
-if [ "$CURRENT_URL" != "$EXPECTED_URL" ]; then
-  echo "::warning::Telegram webhook kayıtlı değildi veya yanlıştı (mevcut: '$CURRENT_URL') — yeniden kaydediliyor."
-  RESULT=$(curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setWebhook" \
-    -H "Content-Type: application/json" \
-    -d "$(jq -n --arg url "$EXPECTED_URL" --arg secret "$TELEGRAM_WEBHOOK_SECRET" \
-      '{url: $url, secret_token: $secret, allowed_updates: ["callback_query"]}')")
-  echo "$RESULT"
-  OK=$(echo "$RESULT" | jq -r '.ok // false')
-  if [ "$OK" != "true" ]; then
-    echo "::error::Telegram webhook yeniden kaydı başarısız oldu."
-    exit 1
-  fi
-else
-  echo "Telegram webhook doğru kayıtlı: $CURRENT_URL"
+RESULT=$(curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setWebhook" \
+  -H "Content-Type: application/json" \
+  -d "$(jq -n --arg url "$EXPECTED_URL" --arg secret "$TELEGRAM_WEBHOOK_SECRET" \
+    '{url: $url, secret_token: $secret, allowed_updates: ["callback_query"]}')")
+echo "$RESULT"
+if [ "$(echo "$RESULT" | jq -r '.ok // false')" != "true" ]; then
+  echo "::error::Telegram webhook registratie mislukt."
+  exit 1
 fi
