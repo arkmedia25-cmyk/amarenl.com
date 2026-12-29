@@ -1,6 +1,6 @@
 {
  "property": "sc-domain:vitaalroute.nl",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "rule": "NL kuyruğu — haftalık doldurma; sitemap tohumu",
  "items": [
   {
@@ -160,43 +160,51 @@
   },
   {
    "url": "https://vitaalroute.nl/producten/skin-to-mind-neunight-restore-renew-serum",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/skin-to-mind-optimist-awaken-glow-facial-mist",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "requested",
+   "note": "NEUTRAL: URL is unknown to Google (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/triangle-of-wellness-xtreme",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/triangle-of-wellness-xtreme-3-pack",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/triangle-of-wellness-xtreme-6-pack",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/verdichten-geconcentreerde-conditioner",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/verduidelijk-droogshampoo-poeder",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "requested",
+   "note": "NEUTRAL: URL is unknown to Google (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/versterkende-collectie-voor-haarherstel",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "requested",
+   "note": "NEUTRAL: URL is unknown to Google (2026-12-29)",
+   "last_try": "2026-12-29"
   },
   {
    "url": "https://vitaalroute.nl/producten/xtreme-56ml-2-pack",
@@ -1270,6 +1278,11 @@
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/verkouden-en-moe-waarom-herstel-zo-langzaam-duurt",
+   "status": "pending",
+   "note": "sitemap tohumu"
+  },
+  {
+   "url": "https://vitaalroute.nl/blogs/nieuws/zink-en-ascorbinezuur-samen-innemen-of-niet",
    "status": "pending",
    "note": "sitemap tohumu"
   }
