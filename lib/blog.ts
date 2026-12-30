@@ -381,8 +381,8 @@ export const blogPosts: BlogPost[] = [
       <h2>Wat zit er in de Happy Juice Pack?</h2>
       <h3>MentaBiotics® — de basis van de formule</h3>
       <p>MentaBiotics bevat de klinisch onderzochte Cerebiome® blend — een combinatie van Lactobacillus helveticus Rosell-52 en Bifidobacterium longum Rosell-175. Dit zijn psychobiotica: probiotische stammen die specifiek de darm-hersen-as beïnvloeden. Daarnaast is magnesium toegevoegd (56,25 mg per capsule), wat de normale psychologische functie ondersteunt.</p>
-      <h3>Energy+ — energie zonder de caféinecrash</h3>
-      <p>Energy+ combineert natuurlijke caféine uit groene koffieboon (27,64 mg — vergelijkbaar met een kop groene thee) met L-glycine en vitamine C. De combinatie is doordacht: de caféine geeft een milde energieboost, de L-glycine dempt de "jittery" bijwerking van caféine, en de vitamine C ondersteunt het immuunsysteem.</p>
+      <h3>Energy+ — vitamine C en L-glycine</h3>
+      <p>Energy+ is een drankpoeder met inuline, L-glycine (1000 mg), vitamine C (60 mg) en plantextracten. Vitamine C draagt bij aan een normaal energieleverend metabolisme. Volgens de actuele ingrediëntenlijst van Amare bevat Energy+ geen cafeïne.</p>
       <h3>EDGE+ — focus en stressbestendigheid</h3>
       <p>EDGE+ is het meest geavanceerde product in de bundel. Het combineert mangoblad-extract, goji, Boswellia serrata en Terminalia chebula — plantaardige ingrediënten gericht op mentale scherpte en veerkracht zonder overprikkeling.</p>
       <h2>Prijsvergelijking: bundel vs los</h2>
@@ -973,7 +973,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Cerebiome® bacteriële blend (1 miljard KVE):</strong> Lactobacillus helveticus R0052, Lacticaseibacillus rhamnosus R0011 en Bifidobacterium longum R0175 — specifiek geselecteerd voor de darm-hersen-as.</li>
         <li><strong>Prebiotische vezels (isomalto- en galacto-oligosachariden):</strong> voeding voor de probiotische bacteriën, waardoor ze beter overleven en zich kunnen vermenigvuldigen.</li>
         <li><strong>Magnesium (56,25 mg, 15% RI):</strong> draagt bij aan een normale psychologische functie en een normaal energieleverend metabolisme.</li>
-        <li><strong>L-glutamine (230 mg):</strong> ondersteunt de cellen van de darmwand en draagt bij aan het behoud van een gezonde darmbarrière.</li>
+        <li><strong>L-glutamine (100 mg):</strong> ondersteunt de cellen van de darmwand en draagt bij aan het behoud van een gezonde darmbarrière.</li>
         <li><strong>Botanische extracten:</strong> groene thee, druivenpit, maritieme pijnboomschors, gember en appel leveren polyfenolen met antioxiderende eigenschappen.</li>
       </ul>
       <p>MentaBiotics wordt <strong>niet op een lege maag ingenomen</strong> — het wordt gemengd met 250 ml water en bij een maaltijd gebruikt, wat de bacteriën beschermt tegen maagzuur en de opname optimaliseert. Veel gebruikers ervaren binnen 2 tot 4 weken de eerste veranderingen (meer kalmte, minder piekeren), met optimale resultaten doorgaans na 6 tot 8 weken consistent gebruik — geen plotselinge omslag, maar een geleidelijke verbetering die past bij hoe de darm-hersen-as werkt.</p>
@@ -1173,7 +1173,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "supplementen-voor-meer-energie-dit-werkt-echt",
-    title: "Energy+: Energie Zonder Cafeïnecrash?",
+    title: "Energy+: Energie Zonder Cafeïne?",
     date: "2026-05-09",
     category: "Energie",
     excerpt: "Altijd moe? Ontdek welke supplementen écht werken voor meer energie — zonder cafeïnecrash. Van mitochondriën tot natuurlijke energieboosters.",
@@ -1215,24 +1215,24 @@ export const blogPosts: BlogPost[] = [
       <h3>5. IJzer — de zuurstoftransporteur</h3>
       <p>IJzer is essentieel voor de aanmaak van hemoglobine, het eiwit in rode bloedcellen dat zuurstof door je lichaam transporteert. Zonder voldoende ijzer krijgen je cellen niet genoeg zuurstof — en zonder zuurstof geen ATP-productie. Vooral vrouwen in de vruchtbare leeftijd hebben een verhoogd risico op ijzertekort.</p>
 
-      <h2>Energy+ in detail: wat zit erin, en waarom werkt het anders?</h2>
-      <p>Laten we concreet worden over wat er daadwerkelijk in Energy+ zit, want "natuurlijke energieboosters" is een vage term. Per portie bevat de formule 27,64 mg natuurlijke cafeïne — vergelijkbaar met een kop groene thee, niet met een dubbele espresso. Het verschil met een gewone energydrink zit in wat er om die cafeïne heen zit:</p>
+      <h2>Energy+ in detail: wat zit erin?</h2>
+      <p>Per sachet (5,75 g) bevat Energy+ volgens het etiket:</p>
       <ul>
-        <li><strong>L-glycine (1000 mg):</strong> dit aminozuur werkt als voorloper van een neurotransmitter en heeft een kalmerend effect op je zenuwstelsel, zonder dat het je suf maakt. Het houdt de cafeïne-ervaring rustiger dan bij koffie of energydrinks.</li>
-        <li><strong>Vitamine C (60 mg, 75% van de referentie-inname):</strong> een co-factor die direct betrokken is bij je energiemetabolisme — je lichaam heeft het nodig om vetten en koolhydraten om te zetten in bruikbare energie.</li>
-        <li><strong>Een polyfenolenmix</strong> uit frambozenextract, druivenpitextract, maritieme pijnboomschorsextract, appelextract en granaatappelextract: deze antioxidanten beschermen je mitochondriën tegen oxidatieve stress.</li>
+        <li><strong>L-glycine (1000 mg)</strong> en <strong>inuline (2992,74 mg)</strong>.</li>
+        <li><strong>Vitamine C (60 mg, 75% van de referentie-inname):</strong> draagt bij aan een normaal energieleverend metabolisme en aan de vermindering van vermoeidheid en moeheid.</li>
+        <li><strong>Plantextracten</strong> van framboos, maritieme pijnboomschors, druivenpit, appel en granaatappel.</li>
       </ul>
-      <p>Het resultaat is geen scherpe piek gevolgd door een crash, maar een geleidelijke helderheid die na 20 tot 30 minuten intreedt en 3 tot 4 uur aanhoudt, zonder het jachtige gevoel dat een dubbele espresso kan geven.</p>
+      <p>Volgens de actuele ingrediëntenlijst van Amare bevat Energy+ geen cafeïne. Wie een drankje zonder cafeïne zoekt, kan het dus ook later op de dag nemen.</p>
 
       <h2>De beste supplementen voor dagelijkse energie</h2>
       <p>Bij Amare zijn verschillende producten specifiek ontwikkeld om je natuurlijke energie te ondersteunen — zonder crash, zonder synthetische stimulanten:</p>
       <ul>
-        <li><strong>Energy+™:</strong> een unieke formule met natuurlijke energieboosters waaronder adaptogenen en B-vitamines. Ontwikkeld voor aanhoudende energie gedurende de dag, zonder de cafeïnecrash. De dragonfruit-smaak maakt het een favoriet in de ochtendroutine.</li>
+        <li><strong>Energy+™:</strong> een drankpoeder met vitamine C en L-glycine, zonder cafeïne. Vitamine C draagt bij aan een normaal energieleverend metabolisme. De dragonfruit-smaak maakt het een favoriet in de ochtendroutine.</li>
         <li><strong>Amare ON:</strong> een directe mentale boost met een uitgebalanceerd B-complex en natuurlijke focusondersteunende ingrediënten. Ideaal voor drukke werkdagen, studeersessies of wanneer je mentale scherpte nodig hebt.</li>
         <li><strong>Happy Juice Pack®:</strong> de alles-in-één formule voor mentale energie, focus en veerkracht. Combineert gut-brain ondersteuning met natuurlijke energieboosters voor een compleet effect op je dagelijkse vitaliteit.</li>
       </ul>
 
-      <h2>Wat het verschil is met koffie: de middagdip als voorbeeld</h2><p>Herkenbaar: het is drie uur 's middags, je staart naar je scherm en je grijpt naar een derde koffie. Een uur later voel je je nog vermoeider dan daarvoor. Die cyclus van cafeïnepieken en -dalen ontstaat doordat hoge cafeïnedoseringen je bijnieren aanzetten, je cortisol laten pieken, en je extra hard laten crashen zodra het is uitgewerkt.</p><p>Het verschil met een lager gedoseerd, plantaardig cafeïnesupplement zoals Energy+ is dat je geen scherpe piek en dal ervaart, maar een geleidelijke overgang: geen kick, geen crash, maar een langzaam optrekkende helderheid. Voor veel mensen vervangt één portie 's middags twee koppen koffie, zonder de bijbehorende gejaagdheid.</p><h2>Veelgestelde vragen</h2>
+      <h2>Koffie of Energy+?</h2><p>Koffie bevat cafeïne, Energy+ niet. Verwacht van Energy+ dus geen snelle cafeïnekick. Wil je het aantal koppen koffie minderen, dan is het een cafeïnevrij alternatief met vitamine C.</p><h2>Veelgestelde vragen</h2>
 
       <h3>Waarom ben ik altijd moe, zelfs na 8 uur slaap?</h3>
       <p>Chronische vermoeidheid ondanks voldoende slaap wijst vaak op een onderliggend probleem: een tekort aan essentiële voedingsstoffen (ijzer, B12, magnesium), een verstoorde darmflora, mitochondriale dysfunctie of chronische laaggradige stress. De kwaliteit van je slaap is net zo belangrijk als de kwantiteit — diepe, herstellende slaap is essentieel voor mitochondriale regeneratie. Laat je bloedwaarden controleren en kijk kritisch naar je voeding en stressmanagement.</p>
@@ -1473,7 +1473,7 @@ export const blogPosts: BlogPost[] = [
       <p>De Happy Juice Pack bestaat uit drie kernproducten die samen een complete mentale wellness routine vormen:</p>
       <ul>
         <li><strong>MentaBiotics (30 sachets):</strong> De kern van het pakket. MentaBiotics bevat de klinisch onderzochte Cerebiome® bacteriële blend met Lactobacillus helveticus R0052, Lacticaseibacillus rhamnosus R0011 en Bifidobacterium longum R0175 — drie stammen specifiek geselecteerd voor hun rol in de darm-hersen-as. Aangevuld met magnesium (56,25 mg) voor psychologische functie, L-glutamine voor de darmwand, en prebiotische vezels als voeding voor de goede bacteriën.</li>
-        <li><strong>Energy+ (30 sachets):</strong> Natuurlijke energie zonder cafeïnecrash. Bevat cafeïne (~27,6 mg per portie), gecombineerd met L-glycine en vitamine C, plus plantenextracten van druivenpit, framboos, maritieme dennenschors en granaatappel. Milde energie zonder de scherpe piek-en-dal van een kop koffie.</li>
+        <li><strong>Energy+ (30 sachets):</strong> Zonder cafeïne. Bevat L-glycine en vitamine C (geen cafeïne), plus plantenextracten van druivenpit, framboos, maritieme dennenschors en granaatappel. Milde energie zonder de scherpe piek-en-dal van een kop koffie.</li>
         <li><strong>Amare EDGE+ (30 sachets, keuze Mango of Watermelon):</strong> Een plantaardig supplement dat mentale scherpte en focus ondersteunt. Bevat mangoblad-extract, goji, Boswellia serrata, Terminalia chebula en pantotheenzuur (vitamine B5). De Mango-variant bevat 75 mg cafeïne per stickpack, de Watermelon-variant is cafeïnevrij.</li>
       </ul>
       <p>Alle drie de producten worden als sachetpoeder geleverd dat je mengt met 250 ml water — een ochtendritueel dat nog geen twee minuten kost.</p>
@@ -1481,7 +1481,7 @@ export const blogPosts: BlogPost[] = [
       <h2>Waarom een bundel meer waarde biedt dan losse producten</h2>
       <p>De Happy Juice Pack is niet zomaar drie producten in één doos. De formules zijn <strong>wetenschappelijk op elkaar afgestemd</strong> zodat ze elkaars werking versterken:</p>
       <ul>
-        <li><strong>MentaBiotics + Energy+ synergie:</strong> De Cerebiome® blend in MentaBiotics ondersteunt de aanmaak van serotonine (90% gebeurt in je darmen) en GABA, terwijl de natuurlijke cafeïne en B-vitamines in Energy+ zorgen voor de energie om de dag door te komen. Samen bestrijden ze zowel de biologische als de psychologische kant van vermoeidheid.</li>
+        <li><strong>MentaBiotics + Energy+ synergie:</strong> De Cerebiome® blend in MentaBiotics ondersteunt de aanmaak van serotonine (90% gebeurt in je darmen) en GABA, terwijl de vitamine C in Energy+ bijdraagt aan een normaal energieleverend metabolisme. Samen bestrijden ze zowel de biologische als de psychologische kant van vermoeidheid.</li>
         <li><strong>Energy+ + EDGE+ synergie:</strong> Waar Energy+ zorgt voor fysieke energie en uithoudingsvermogen, richt EDGE+ zich op mentale energie — focus, concentratie en creativiteit. Geen nerveuze energie zoals bij synthetische stimulanten, maar een gebalanceerd gevoel van alertheid.</li>
         <li><strong>Prijsvoordeel:</strong> De losse producten bij elkaar kosten aanzienlijk meer. Als bundel bespaar je tot 15% ten opzichte van de individuele abonnementsprijzen. Op jaarbasis scheelt dat ruim €200.</li>
       </ul>
@@ -2036,7 +2036,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Ik was het zat. Altijd moe, nergens zin in. Toen dook ik in hoe je metabolisme écht werkt. Dit is wat ik leerde.",
     author: "Mark",
     citations: [{ author: "Kapoor MP, et al.", name: "Journal of Nutritional Biochemistry (2016)", url: "https://doi.org/10.1016/j.jnutbio.2016.10.013" }],
-    content: `<p>Dit artikel is anders dan de meeste die je hier leest. Geen 'Top 10 Supplementen Voor Meer Energie'. Geen ingewikkelde termen. Gewoon eerlijk.</p><h2>Waar het bij mij misging</h2><p>Drie jaar geleden was ik constant moe. Niet het soort moe dat overgaat na een goede nacht slapen — dat probeerde ik namelijk. Acht uur, negen uur, tien uur per nacht. Maakte niet uit. Om drie uur 's middags stortte ik in. Mijn collega's dachten dat ik lui was. Ik dacht dat er iets mis was met mij.</p><p>Ik ben naar de huisarts gegaan. Bloedtest. 'Alles is prima'. Ik was 'gewoon gestrest'. Dat antwoord kreeg ik twee keer, bij twee verschillende artsen.</p><p>Toen ben ik zelf gaan uitzoeken hoe het zit. En wat bleek? Het lag niet aan hoevéél ik sliep. Het lag aan mijn metabolisme. Dat ding dat de hele dag door energie maakt uit wat je eet. Bij mij werkte het gewoon niet goed.</p><h2>Wat je metabolisme écht is (in normaal Nederlands)</h2><p>Je metabolisme is niet één ding. Het is duizenden chemische processen tegelijk. Elke seconde. Je hartslag? Metabolisme. Je ademhaling? Metabolisme. Je cellen die zichzelf repareren terwijl je slaapt? Ook metabolisme.</p><p>Het probleem is: als je metabolisme traag loopt — door stress, verkeerd eten, tekorten — dan merk je dat niet meteen. Het sluipt erin. Eerst ben je wat sneller moe. Dan slaap je slechter. Dan kom je aan zonder dat je anders eet. Uiteindelijk voel je je gewoon... uitgeput. De hele dag.</p><h2>Wat ik heb veranderd (en wat hielp)</h2><p>Ik ga je geen lijst geven van '10 dingen die je moet doen'. Dat werkt niet. Je houdt het drie dagen vol en dan ben je terug bij af. Dit is wat ik heb gedaan, stap voor stap:</p><p><strong>Stap 1: Magnesium.</strong> Dit is het mineraal waar bijna iedereen tekort aan heeft. En het is betrokken bij 300 — ja, DRIEHONDERD — processen in je lijf. Waaronder energieproductie. Ik begon met een magnesium supplement dat ook probiotica bevat. Het idee: magnesium voor de energie, probiotica voor de opname. Na twee weken sliep ik voor het eerst in maanden door. Dat alleen al gaf me meer energie dan welke kop koffie dan ook.</p><p><strong>Stap 2: B-vitamines.</strong> Dit is saai maar waar. Je B-vitamines zijn de sleutel tot energie. Zonder B1, B2, B3, B5, B6 en B12 kan je lichaam helemaal niks met de calorieën die je eet. Ik nam een B-complex en binnen een week had ik minder van die 'dipjes' om vier uur 's middags.</p><p><strong>Stap 3: Minder koffie, meer water.</strong> Dit was de moeilijkste. Maar het werkte. Koffie geeft je een piek en daarna een dal. Door van vier koppen naar één te gaan (en de rest water), bleef mijn energie constanter.</p><h2>Welke supplementen ik nu gebruik (en waarom)</h2><p>Na een jaar experimenteren is dit wat ik dagelijks neem:</p><ul><li><strong>MentaBiotics</strong> — voor de darm-hersen-as. Magnesium + probiotica. Mijn basis.</li><li><strong>Energy+</strong> — voor de middagdip. 27.6 mg natuurlijke cafeïne met L-glycine. Genoeg om wakker te blijven, niet genoeg om 's avonds niet te kunnen slapen.</li><li><strong>Sunrise</strong> — vitamine C + volledig B-complex. Voor de dagen dat ik mijn losse B-complex vergeet.</li></ul><p>Dit is geen magisch recept. Maar het is het enige wat bij mij werkte na jaren van uitproberen.</p><h2>Wat je vandaag nog kunt doen</h2><p>Begin niet meteen met drie supplementen. Begin met magnesium. Dat is de basis. Doe dat twee weken. Kijk hoe je je voelt. Voeg dan een goed B-complex toe. Daarna kijk je verder.</p><p>En als je naar de huisarts gaat: vraag expliciet om een bloedtest op ferritine, vitamine D, vitamine B12 en schildklier. Laat je niet afschepen met 'het is gewoon stress'. Soms is het dat. Maar niet altijd.</p><p><em>* Voedingssupplement. Geen geneesmiddel. Raadpleeg bij aanhoudende klachten een arts.</em></p>
+    content: `<p>Dit artikel is anders dan de meeste die je hier leest. Geen 'Top 10 Supplementen Voor Meer Energie'. Geen ingewikkelde termen. Gewoon eerlijk.</p><h2>Waar het bij mij misging</h2><p>Drie jaar geleden was ik constant moe. Niet het soort moe dat overgaat na een goede nacht slapen — dat probeerde ik namelijk. Acht uur, negen uur, tien uur per nacht. Maakte niet uit. Om drie uur 's middags stortte ik in. Mijn collega's dachten dat ik lui was. Ik dacht dat er iets mis was met mij.</p><p>Ik ben naar de huisarts gegaan. Bloedtest. 'Alles is prima'. Ik was 'gewoon gestrest'. Dat antwoord kreeg ik twee keer, bij twee verschillende artsen.</p><p>Toen ben ik zelf gaan uitzoeken hoe het zit. En wat bleek? Het lag niet aan hoevéél ik sliep. Het lag aan mijn metabolisme. Dat ding dat de hele dag door energie maakt uit wat je eet. Bij mij werkte het gewoon niet goed.</p><h2>Wat je metabolisme écht is (in normaal Nederlands)</h2><p>Je metabolisme is niet één ding. Het is duizenden chemische processen tegelijk. Elke seconde. Je hartslag? Metabolisme. Je ademhaling? Metabolisme. Je cellen die zichzelf repareren terwijl je slaapt? Ook metabolisme.</p><p>Het probleem is: als je metabolisme traag loopt — door stress, verkeerd eten, tekorten — dan merk je dat niet meteen. Het sluipt erin. Eerst ben je wat sneller moe. Dan slaap je slechter. Dan kom je aan zonder dat je anders eet. Uiteindelijk voel je je gewoon... uitgeput. De hele dag.</p><h2>Wat ik heb veranderd (en wat hielp)</h2><p>Ik ga je geen lijst geven van '10 dingen die je moet doen'. Dat werkt niet. Je houdt het drie dagen vol en dan ben je terug bij af. Dit is wat ik heb gedaan, stap voor stap:</p><p><strong>Stap 1: Magnesium.</strong> Dit is het mineraal waar bijna iedereen tekort aan heeft. En het is betrokken bij 300 — ja, DRIEHONDERD — processen in je lijf. Waaronder energieproductie. Ik begon met een magnesium supplement dat ook probiotica bevat. Het idee: magnesium voor de energie, probiotica voor de opname. Na twee weken sliep ik voor het eerst in maanden door. Dat alleen al gaf me meer energie dan welke kop koffie dan ook.</p><p><strong>Stap 2: B-vitamines.</strong> Dit is saai maar waar. Je B-vitamines zijn de sleutel tot energie. Zonder B1, B2, B3, B5, B6 en B12 kan je lichaam helemaal niks met de calorieën die je eet. Ik nam een B-complex en binnen een week had ik minder van die 'dipjes' om vier uur 's middags.</p><p><strong>Stap 3: Minder koffie, meer water.</strong> Dit was de moeilijkste. Maar het werkte. Koffie geeft je een piek en daarna een dal. Door van vier koppen naar één te gaan (en de rest water), bleef mijn energie constanter.</p><h2>Welke supplementen ik nu gebruik (en waarom)</h2><p>Na een jaar experimenteren is dit wat ik dagelijks neem:</p><ul><li><strong>MentaBiotics</strong> — voor de darm-hersen-as. Magnesium + probiotica. Mijn basis.</li><li><strong>Energy+</strong> — voor de middagdip: vitamine C en L-glycine, zonder cafeïne.</li><li><strong>Sunrise</strong> — vitamine C + volledig B-complex. Voor de dagen dat ik mijn losse B-complex vergeet.</li></ul><p>Dit is geen magisch recept. Maar het is het enige wat bij mij werkte na jaren van uitproberen.</p><h2>Wat je vandaag nog kunt doen</h2><p>Begin niet meteen met drie supplementen. Begin met magnesium. Dat is de basis. Doe dat twee weken. Kijk hoe je je voelt. Voeg dan een goed B-complex toe. Daarna kijk je verder.</p><p>En als je naar de huisarts gaat: vraag expliciet om een bloedtest op ferritine, vitamine D, vitamine B12 en schildklier. Laat je niet afschepen met 'het is gewoon stress'. Soms is het dat. Maar niet altijd.</p><p><em>* Voedingssupplement. Geen geneesmiddel. Raadpleeg bij aanhoudende klachten een arts.</em></p>
 <h2>Gerelateerde producten & categorieën</h2><p>Meer lezen: <a href="/sunrise">Amare Sunrise</a> · <a href="/mentabiotics">Amare MentaBiotics</a> · <a href="/gewichtsbeheer">gewichtsbeheer</a>.</p>
     `
   },
@@ -2132,7 +2132,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
   "gut-brain-connectie-darmen-stemming-mentaal": [
     { name: "Happy Juice Pack", url: `${AFFILIATE_BASE}/happy-juice-edge-plus-mango`, isInternal: false, price: "€155.33/maand", tagline: "#1 bestseller — MentaBiotics + Energy+ + EDGE+ in één bundel" },
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — klinisch onderzochte psychobiotica voor de darm-hersenas" },
-    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Natuurlijke energie zonder cafeïnecrash — onderdeel van Happy Juice Pack" },
+    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Zonder cafeïne — onderdeel van Happy Juice Pack" },
   ],
   "ashwagandha-kopen-nederland-adaptogeen-supplement": [
     { name: "EDGE+ Mango", url: `${AFFILIATE_BASE}/amareedge-plus-mango`, isInternal: false, price: "€77.28/maand", tagline: "Natuurlijke cafeïne + adaptogenen — focus, stressbestendigheid & mentale helderheid" },
@@ -2153,7 +2153,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "Sunrise 2-Pack", url: "/sunrise", isInternal: true, price: "€85.78/maand", tagline: "22 plantaardige concentraten + 9 essentiële vitaminen" },
   ],
   "supplementen-voor-meer-energie-dit-werkt-echt": [
-    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Natuurlijke energie zonder cafeïnecrash" },
+    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Vitamine C en L-glycine, zonder cafeïne" },
     { name: "Happy Juice Pack", url: "/happy-juice-pack", isInternal: true, price: "€143.08/maand", tagline: "#1 bestseller — energie, stemming & focus in één pakket" },
     { name: "Triangle of Wellness Xtreme", url: `${AFFILIATE_BASE}/triangle-of-wellness-xtreme`, isInternal: false, price: "€123.55/maand", tagline: "Sunrise + Nitro Xtreme + Sunset — complete dag-nacht energie" },
   ],
@@ -2200,7 +2200,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
     { name: "Happy Juice Pack", url: "/happy-juice-pack", isInternal: true, price: "€143.08/maand", tagline: "#1 bestseller — MentaBiotics + Energy+ + EDGE+ in één bundel" },
     { name: "Amare Happy Juice Pack", url: `${AFFILIATE_BASE}/happy-juice-edge-plus-mango`, isInternal: false, price: "€155.33/maand", tagline: "Happy Juice Pack (Mango) — bestel direct bij Amare" },
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — de kern van de Happy Juice Pack" },
-    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Natuurlijke energie zonder cafeïnecrash" },
+    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Vitamine C en L-glycine, zonder cafeïne" },
   ],
   "triangle-of-wellness-xtreme-dagelijkse-basisondersteuning-pakket": [
     { name: "Triangle of Wellness Xtreme", url: `${AFFILIATE_BASE}/triangle-of-wellness-xtreme`, isInternal: false, price: "€123.55/maand", tagline: "Sunrise + Nitro Xtreme + Sunset — complete dagcyclus" },
@@ -2222,7 +2222,7 @@ const articleProductMap: Record<string, ProductLink[]> = {
   "amare-triangle-of-wellness-ervaringen-waarom-balans-voeding-en-vitaliteit-samenkomen": [
     { name: "Happy Juice Pack", url: "/happy-juice-pack", isInternal: true, price: "€143.08/maand", tagline: "#1 bestseller — MentaBiotics + Energy+ + EDGE+ in één pakket" },
     { name: "MentaBiotics", url: "/mentabiotics", isInternal: true, price: "€71.83/maand", tagline: "Cerebiome® blend — probiotica voor de darm-hersen-as" },
-    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Natuurlijke energie zonder cafeïnecrash" },
+    { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Vitamine C en L-glycine, zonder cafeïne" },
   ],
   "altijd-moe-ontdek-hoe-cel-energie-jouw-energieniveau-bepaalt": [
     { name: "Energy+", url: "/energy", isInternal: true, price: "€55.48/maand", tagline: "Natuurlijke cafeïne + B-vitamines — energie zonder crash" },
@@ -2403,7 +2403,7 @@ const PRODUCT_FALLBACK_RULES: { match: RegExp; links: ProductLink[] }[] = [
     match: /energie|vermoei|moe|ijzer|b12|q10|mitochondri|sport|prestatie|focus|concentratie|geheugen/,
     links: [
       { name: "Amare Sunrise", url: "/sunrise", isInternal: true, price: "€85,78/maand", tagline: "9 B-vitamines + vitamine C 60 mg — draagt bij aan normale energie" },
-      { name: "Energy+", url: "/energy", isInternal: true, price: "€55,48/maand", tagline: "27,64 mg natuurlijke cafeïne per portie, vergelijkbaar met groene thee" },
+      { name: "Energy+", url: "/energy", isInternal: true, price: "€55,48/maand", tagline: "Vitamine C en L-glycine, zonder cafeïne" },
     ],
   },
 ];

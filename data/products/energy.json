@@ -4,10 +4,10 @@
   "nameNL": "Energy+",
   "shortNameNL": "Energy+",
   "category": "hersenen",
-  "taglineNL": "Natuurlijke energie zonder crash",
+  "taglineNL": "Vitamine C, L-glycine en plantextracten",
   "description": {
-    "short": "Natuurlijke energie zonder crash",
-    "long": "Amare Energy+ is een natuurlijke energieformule met vitamine C (60 mg), L-glycine (1000 mg) en plantaardige extracten zoals framboos (met 4 mg frambozenketonen), druivenpit, maritieme pijnboomschors, ApplePhenon® appelextract (met polyfenolen) en granaatappel. Bevat 27,64 mg natuurlijke cafeïne per portie — vergelijkbaar met een kop groene thee. Vrij van kunstmatige kleur- en conserveringsmiddelen."
+    "short": "Cafeïnevrij zakje met vitamine C, L-glycine en plantextracten",
+    "long": "Amare Energy+ is een drankpoeder met inuline, L-glycine (1000 mg), vitamine C (60 mg) en extracten van framboos, maritieme pijnboomschors, druivenpit, appel en granaatappel. Vitamine C draagt bij aan een normaal energieleverend metabolisme. Volgens de actuele ingrediëntenlijst van Amare bevat Energy+ geen cafeïne."
   },
   "pricing": {
     "subscription": 55.48,
@@ -22,72 +22,59 @@
   },
   "ingredients": [
     {
-      "name": "Vitamine C (L-ascorbinezuur)",
-      "amount": "60 mg (75% RI)",
-      "form": "vitamine"
+      "name": "Inuline",
+      "amount": "2992,74 mg"
     },
     {
       "name": "L-glycine",
-      "amount": "1000 mg",
-      "form": "aminozuur"
+      "amount": "1000 mg"
     },
     {
       "name": "Frambozenextract",
-      "amount": "100 mg",
-      "form": "bevat 4 mg frambozenketonen"
+      "amount": "100 mg"
     },
     {
-      "name": "Druivenpitextract",
-      "amount": "10.53 mg",
-      "form": "bevat 10 mg proanthocyanen"
+      "name": "Vitamine C",
+      "amount": "60 mg (75% RI)"
     },
     {
       "name": "Maritieme pijnboomschorsextract",
-      "amount": "10.53 mg",
-      "form": "bevat 10 mg proanthocyanen"
+      "amount": "16,96 mg"
     },
     {
-      "name": "ApplePhenon® appelextract",
-      "amount": "10 mg",
-      "form": "bevat 7 mg polyfenolen"
+      "name": "Druivenpitextract",
+      "amount": "11 mg"
+    },
+    {
+      "name": "Appelextract",
+      "amount": "10 mg"
     },
     {
       "name": "Granaatappelextract",
-      "amount": "2.5 mg",
-      "form": "gelijk aan 100 mg granaatappel"
-    },
-    {
-      "name": "Cafeïne (natuurlijk)",
-      "amount": "27.64 mg",
-      "form": "uit plantaardige bronnen"
+      "amount": "2,5 mg"
     }
   ],
   "benefits": [
-    "Vitamine C (60 mg, 75% RI) voor energiemetabolisme en vermindering van vermoeidheid",
-    "L-glycine (1000 mg) voor mentale helderheid en focus",
-    "Plantaardige polyfenolen uit framboos, druivenpit, pijnboomschors en granaatappel",
-    "ApplePhenon® appelextract met natuurlijke polyfenolen",
-    "Lichte cafeïne (27,64 mg) — geen crash zoals bij koffie"
+    "Vitamine C (60 mg, 75% RI) draagt bij aan een normaal energieleverend metabolisme",
+    "Vitamine C draagt bij aan de vermindering van vermoeidheid en moeheid",
+    "L-glycine (1000 mg) en inuline",
+    "Geen cafeïne volgens de actuele ingrediëntenlijst"
   ],
   "usage": {
-    "dosage": "Meng 1 zakje met 350 ml water, melk, sap, smoothie of yoghurt. Bij voorkeur 's ochtends innemen. Geschikt voor volwassenen en jongeren vanaf 12 jaar. Niet koken of blootstellen aan sterk verhitte vloeistoffen.",
+    "dosage": "Meng 1 sachet (5,75 g) in 250 ml water en neem dit eenmaal per dag.",
     "timing": "Raadpleeg de verpakking",
     "duration": "Eerste effecten na 3-4 weken consistent gebruik"
   },
-  "mechanismNL": "Vitamine C ondersteunt het natuurlijke energiemetabolisme en helpt vermoeidheid te verminderen. L-glycine werkt als neurotransmitter-precursor voor mentale helderheid. De polyfenolen uit framboos, druivenpit en pijnboomschors helpen cellen beschermen tegen oxidatieve stress, wat bijdraagt aan duurzame energie gedurende de dag.",
-  "targetAudienceNL": "Volwassenen en jongeren (12+) die op zoek zijn naar natuurlijke, duurzame energie zonder de crash van koffie of synthetische stimulanten. Ideaal voor drukke werkdagen, studie of actieve levensstijl.",
+  "mechanismNL": "Vitamine C draagt bij aan een normaal energieleverend metabolisme, aan de vermindering van vermoeidheid en moeheid en aan de bescherming van cellen tegen oxidatieve stress.",
+  "targetAudienceNL": "Volwassenen die een cafeïnevrij drankje met vitamine C zoeken.",
   "faqs": [
     {
-      "q": "Hoeveel cafeïne bevat Energy+ vergeleken met koffie?",
-      "a": "Energy+ bevat 27,64 mg cafeïne per portie — vergelijkbaar met een kop groene thee. Een gemiddelde kop koffie bevat 80-100 mg. Dit geeft een milde energieboost zonder de beruchte cafeïnecrash."
+      "q": "Bevat Energy+ cafeïne?",
+      "a": "Nee. Volgens de actuele ingrediëntenlijst van Amare bevat Energy+ geen cafeïne."
     },
     {
-      "q": "Kan ik Energy+ elke dag gebruiken?",
-      "a": "Ja, Energy+ is ontworpen voor dagelijks gebruik als onderdeel van een evenwichtige levensstijl. De aanbevolen dagelijkse dosis is 1 zakje."
-    },
-    {
-      "q": "Wat is het beste moment om Energy+ in te nemen?",
-      "a": "Bij voorkeur 's ochtends of vroeg in de middag. Door de lichte cafeïne-inhoud wordt afname in de avond afgeraden als je gevoelig bent voor cafeïne."
+      "q": "Hoe gebruik ik Energy+?",
+      "a": "Meng 1 sachet in 250 ml water en neem dit eenmaal per dag. Overschrijd de aanbevolen dosering niet."
     }
   ],
   "affiliate": {
@@ -110,15 +97,9 @@
     "meer energie overdag"
   ],
   "seo": {
-    "title": "Energy+ kopen | Natuurlijke energie, 30 sachets",
-    "description": "Poeder voor natuurlijke energie zonder crash, met B-vitamines. Bekijk ingrediënten, gebruik en prijs — bestel met €8 korting en 30 dagen garantie.",
-    "keywords": [
-      "natuurlijke energie supplement",
-      "energie zonder crash",
-      "supplementen tegen vermoeidheid",
-      "natuurlijke cafeïne alternatief",
-      "meer energie overdag"
-    ]
+    "title": "Amare Energy+ kopen: inhoud en prijs",
+    "description": "Amare Energy+ met vitamine C, L-glycine en plantextracten, zonder cafeïne. Bekijk inhoud, gebruik en prijs.",
+    "keywords": []
   },
   "synergies": [
     "amare-mentabiotics",

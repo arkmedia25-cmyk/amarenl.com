@@ -25,22 +25,22 @@ const guides: Record<string, () => Guide> = {
   "happy-juice-pack-amare-edge-mango": () => ({
     forWho: [
       "Je wilt EDGE+, Energy+ en MentaBiotics alle drie gebruiken.",
-      "Cafeïne is voor jou geen bezwaar: EDGE+ Mango (75 mg) en Energy+ (ongeveer 27,6 mg) samen is ruim 100 mg per dag.",
+      "Cafeïne is voor jou geen bezwaar: EDGE+ Mango bevat 75 mg per stickpack.",
     ],
     notFor: [
       "Kinderen, zwangere of zogende vrouwen en mensen die gevoelig zijn voor cafeïne.",
       "Ben je allergisch voor melk: MentaBiotics bevat een vezel die uit lactose is gemaakt.",
     ],
     price: [packPrice("happy-juice-pack-amare-edge-mango", ["edge-mango", "energy", "mentabiotics"], "De drie producten")],
-    compare: { href: "/producten/happy-juice-pack-amare-edge-watermelon", label: "Minder cafeïne: bekijk de Watermelon-variant" },
+    compare: { href: "/producten/happy-juice-pack-amare-edge-watermelon", label: "Liever zonder cafeïne: bekijk de Watermelon-variant" },
   }),
   "happy-juice-pack-amare-edge-watermelon": () => ({
     forWho: [
-      "Je wilt de drie producten, maar minder cafeïne dan in de Mango-variant.",
-      "EDGE+ Watermelon is cafeïnevrij; Energy+ levert nog ongeveer 27,6 mg per portie.",
+      "Je wilt de drie producten zonder cafeïne.",
+      "EDGE+ Watermelon, Energy+ en MentaBiotics bevatten volgens de actuele ingrediëntenlijsten geen cafeïne.",
     ],
     notFor: [
-      "Wie helemaal geen cafeïne wil: het pakket als geheel is niet cafeïnevrij.",
+      "Ben je zwanger, geef je borstvoeding of gebruik je medicijnen: overleg eerst met je arts.",
       "Ben je allergisch voor melk: MentaBiotics bevat een vezel die uit lactose is gemaakt.",
     ],
     price: [packPrice("happy-juice-pack-amare-edge-watermelon", ["edge-watermelon", "energy", "mentabiotics"], "De drie producten")],

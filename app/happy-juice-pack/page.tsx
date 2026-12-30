@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "Wat is het Happy Juice Pack precies?",
     answer:
-      "Het Happy Juice Pack is Amare's best verkochte productbundel, speciaal ontwikkeld om de gut-brain axis te ondersteunen. Het combineert drie producten — MentaBiotics (probiotica voor de darm-hersen-as), Energy+ (natuurlijke energie zonder cafeïnecrash) en Amare EDGE+ (plantaardig nootropicum voor focus) — tot één dagelijkse routine voor mentale veerkracht, energie en helderheid.",
+      "Het Happy Juice Pack is Amare's best verkochte productbundel, speciaal ontwikkeld om de gut-brain axis te ondersteunen. Het combineert drie producten — MentaBiotics (probiotica voor de darm-hersen-as), Energy+ (vitamine C en L-glycine, zonder cafeïne) en Amare EDGE+ (plantaardig nootropicum voor focus) — tot één dagelijkse routine voor mentale veerkracht, energie en helderheid.",
   },
   {
     question: "Hoe snel merk ik resultaat van Happy Juice?",
@@ -55,12 +55,12 @@ const faqs = [
   {
     question: "Is Happy Juice geschikt voor dagelijks gebruik?",
     answer:
-      "Ja, het Happy Juice Pack is ontworpen als dagelijkse ochtendroutine. De probiotica in MentaBiotics ondersteunen continu je darmflora, terwijl Energy+ en EDGE+ je overdag van energie en focus voorzien. Let op: Energy+ en EDGE+ Mango bevatten beide natuurlijke cafeïne (samen ~103 mg) — kies de cafeïnevrije EDGE+ Watermelon-variant als je dat liever vermijdt.",
+      "Ja, het Happy Juice Pack is ontworpen als dagelijkse ochtendroutine. De probiotica in MentaBiotics ondersteunen continu je darmflora, terwijl Energy+ en EDGE+ je overdag van energie en focus voorzien. Let op: EDGE+ Mango bevat 75 mg cafeïne — kies de cafeïnevrije EDGE+ Watermelon-variant als je dat liever vermijdt.",
   },
   {
     question: "Wat is het verschil tussen de Mango en Watermelon variant?",
     answer:
-      "Nee, niet helemaal. MentaBiotics en Energy+ zijn gelijk, maar EDGE+ Mango bevat 75 mg cafeïne per stickpack en EDGE+ Watermelon is cafeïnevrij. Wil je minder cafeïne, kies dan de Watermelon-variant.",
+      "Nee, niet helemaal. MentaBiotics en Energy+ zijn gelijk, maar EDGE+ Mango bevat 75 mg cafeïne per stickpack en EDGE+ Watermelon is cafeïnevrij. Wil je geen cafeïne, kies dan de Watermelon-variant.",
   },
   {
     question: "Kan ik Happy Juice combineren met andere Amare producten?",
@@ -75,7 +75,7 @@ const faqs = [
   {
     question: "Wat zit er in het Happy Juice Pack Mango?",
     answer:
-      "Drie producten: Amare EDGE+™ Mango (75 mg cafeïne per stickpack), Energy+ (ongeveer 27,6 mg cafeïne per portie) en MentaBiotics® (probiotica). Door de twee cafeïnebronnen niet bedoeld voor kinderen, zwangere of zogende vrouwen en mensen die gevoelig zijn voor cafeïne.",
+      "Drie producten: Amare EDGE+™ Mango (75 mg cafeïne per stickpack), Energy+ (zonder cafeïne) en MentaBiotics® (probiotica). Door de cafeïne in EDGE+ Mango niet bedoeld voor kinderen, zwangere of zogende vrouwen en mensen die gevoelig zijn voor cafeïne.",
   },
   {
     question: "Waar koop je Happy Juice in Nederland en wie verzendt het?",
@@ -85,8 +85,8 @@ const faqs = [
 ];
 
 const ingredients = [
-  { product: "MentaBiotics®", amount: "1 sachet", key: "Cerebiome® blend: L. helveticus R0052, L. rhamnosus R0011, B. longum R0175 (1 miljard CFU) + Magnesium (56,25 mg) + L-glutamine (230 mg) + botanische extracten", purpose: "Darm-hersen-as, stemming, stressrespons" },
-  { product: "Energy+", amount: "1 sachet (5,7 g)", key: "Cafeïne (~27,6 mg), L-glycine, vitamine C, druivenpit-, framboos-, dennenschors- en granaatappelextract", purpose: "Milde energie, vermindering vermoeidheid" },
+  { product: "MentaBiotics®", amount: "1 sachet", key: "Cerebiome® blend: L. helveticus R0052, L. rhamnosus R0011, B. longum R0175 (1 miljard CFU) + Magnesium (56,25 mg) + L-glutamine (100 mg) + botanische extracten", purpose: "Darm-hersen-as, stemming, stressrespons" },
+  { product: "Energy+", amount: "1 sachet (5,75 g)", key: "L-glycine (1000 mg), vitamine C (60 mg), druivenpit-, framboos-, dennenschors- en granaatappelextract", purpose: "Milde energie, vermindering vermoeidheid" },
   { product: "Amare EDGE+™", amount: "1 stickpack (mengen met 250 ml water)", key: "Mangoblad-extract, goji, Boswellia serrata, Terminalia chebula, pantotheenzuur (Vit B5). Mango-variant bevat 75 mg cafeïne, Watermelon-variant is cafeïnevrij.", purpose: "Mentale focus en alertheid" },
 ];
 
@@ -180,7 +180,7 @@ export default function HappyJuicePackPage() {
             </p>
             <ul className="list-disc pl-5 space-y-2">
               <li><strong>MentaBiotics®</strong> — Een probioticum met de klinisch onderzochte Cerebiome® blend (L. helveticus R0052, L. rhamnosus R0011, B. longum R0175), magnesium en L-glutamine. Gericht op de darm-hersen-as voor mentale veerkracht en een stabiele stemming.</li>
-              <li><strong>Energy+</strong> — Bevat cafeïne (~27,6 mg per portie) samen met L-glycine en vitamine C, plus plantenextracten (druivenpit, framboos, maritieme dennenschors, granaatappel). Mildere energie dan een kop koffie, zonder de scherpe piek-en-dal.</li>
+              <li><strong>Energy+</strong> — Bevat L-glycine en vitamine C, zonder cafeïne, plus plantenextracten (druivenpit, framboos, maritieme dennenschors, granaatappel). Mildere energie dan een kop koffie, zonder de scherpe piek-en-dal.</li>
               <li><strong>Amare EDGE+™</strong> — Een vloeibaar plantaardig supplement met mangoblad-extract, goji, Boswellia serrata en Terminalia chebula. Verkrijgbaar in Mango (bevat 75 mg cafeïne per stickpack) en Watermelon (cafeïnevrij) — beide voor mentale focus en alertheid.</li>
             </ul>
             <p>
@@ -263,7 +263,7 @@ export default function HappyJuicePackPage() {
                 <span className="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--color-primary)] text-white text-xs font-bold flex items-center justify-center">2</span>
                 <div>
                   <strong className="text-sm text-[var(--color-text)]">Energy+ sachet</strong>
-                  <p className="text-xs text-[var(--color-text-muted)] mt-1">Meng 1 sachet met water, bij voorkeur in de ochtend. Cafeïne (~27,6 mg), L-glycine en vitamine C ondersteunen milde, aanhoudende energie gedurende de dag.</p>
+                  <p className="text-xs text-[var(--color-text-muted)] mt-1">Meng 1 sachet met water, bij voorkeur in de ochtend. Vitamine C draagt bij aan een normaal energieleverend metabolisme. Zonder cafeïne.</p>
                 </div>
               </li>
               <li className="flex gap-4">

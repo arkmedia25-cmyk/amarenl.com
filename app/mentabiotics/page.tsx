@@ -84,14 +84,14 @@ const ingredientGroups = [
   },
   {
     group: "Mineralen & Aminozuren",
-    items: "Magnesium(oxide) (56,25 mg, 15% RI), L-glutamine (230 mg)",
-    amount: "286,25 mg",
+    items: "Magnesium(oxide) (56,25 mg, 15% RI), L-glutamine (100 mg)",
+    amount: "156,25 mg",
     purpose: "Magnesium draagt bij aan normale psychologische functie en vermindering van vermoeidheid",
   },
   {
     group: "Botanische Extracten",
-    items: "Groene thee-extract (26,41 mg), Appelextract (100 mg), Gemberwortelextract (25 mg), Pijnboomschorsextract (20 mg), Druivenpitextract (15 mg)",
-    amount: "186,41 mg",
+    items: "Groene thee-extract (230 mg), Appelextract (25 mg), Gemberwortelextract (20 mg), Pijnboomschorsextract (10 mg), Druivenpitextract (15 mg)",
+    amount: "300 mg",
     purpose: "Polyfenolen en antioxidanten uit natuurlijke bronnen",
   },
 ];
@@ -243,7 +243,7 @@ export default function MentaBioticsPage() {
                 vermoeidheid.
               </li>
               <li>
-                <strong>L-glutamine (230 mg)</strong> — een aminozuur dat een
+                <strong>L-glutamine (100 mg)</strong> — een aminozuur dat een
                 rol speelt in de darmgezondheid.
               </li>
               <li>

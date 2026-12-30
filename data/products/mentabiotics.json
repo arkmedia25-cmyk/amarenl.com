@@ -43,12 +43,12 @@
     },
     {
       "name": "Groene thee-extract (Camellia sinensis)",
-      "amount": "26.41 mg",
+      "amount": "230 mg",
       "form": "gestandaardiseerd extract"
     },
     {
       "name": "L-glutamine",
-      "amount": "230 mg",
+      "amount": "100 mg",
       "form": "aminozuur"
     },
     {
@@ -58,15 +58,15 @@
     },
     {
       "name": "Appelextract (Malus domestica)",
-      "amount": "100 mg"
-    },
-    {
-      "name": "Gemberwortelextract (Zingiber officinale)",
       "amount": "25 mg"
     },
     {
-      "name": "Maritieme pijnboomschorsextract (Pinus pinaster)",
+      "name": "Gemberwortelextract (Zingiber officinale)",
       "amount": "20 mg"
+    },
+    {
+      "name": "Maritieme pijnboomschorsextract (Pinus pinaster)",
+      "amount": "10 mg"
     },
     {
       "name": "Druivenpitextract (Vitis vinifera)",

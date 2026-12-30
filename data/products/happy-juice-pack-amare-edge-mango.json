@@ -7,7 +7,7 @@
   "taglineNL": "Mentale focus & veerkracht",
   "description": {
     "short": "Bundel van EDGE+ Mango, Energy+ en MentaBiotics",
-    "long": "Het Amare Happy Juice Pack® combineert drie mentale-wellnessproducten in één bundel: Amare EDGE+™ Mango (bevat cafeïne, 75 mg per stickpack), Energy+ (bevat cafeïne, ~27,6 mg per portie) en MentaBiotics® (probiotica voor mentale veerkracht). Let op: deze Mango-variant bevat dus cafeïne uit twee bronnen — niet aanbevolen voor kinderen, zwangere of zogende vrouwen of mensen die gevoelig zijn voor cafeïne. Wil je een cafeïnevrije variant, kies dan het Happy Juice Pack met EDGE+ Watermelon."
+    "long": "Het Amare Happy Juice Pack® combineert drie producten: Amare EDGE+™ Mango (75 mg cafeïne per stickpack), Energy+ (zonder cafeïne) en MentaBiotics® (bacteriestammen, vezels en magnesium). EDGE+ Mango bevat cafeïne: niet aanbevolen voor kinderen, zwangere of zogende vrouwen en mensen die gevoelig zijn voor cafeïne. Wil je geen cafeïne, kies dan het pakket met EDGE+ Watermelon."
   },
   "pricing": {
     "subscription": 155.33,
@@ -23,12 +23,12 @@
   "benefits": [
     "Combinatie van drie mentale-wellnessproducten in één bundel",
     "EDGE+ Mango: cafeïne (75 mg) + adaptogene plantenextracten voor focus",
-    "Energy+: cafeïne (~27,6 mg) + L-glycine voor energie zonder crash",
+    "Energy+: vitamine C en L-glycine, zonder cafeïne",
     "MentaBiotics: probiotica voor de darm-hersen-as"
   ],
   "usage": {
     "dosage": "Raadpleeg de verpakking van elk product voor de aanbevolen dosering.",
-    "timing": "Bevat cafeïne uit twee bronnen (EDGE+ Mango + Energy+) — niet combineren met andere cafeïnebronnen op dezelfde dag.",
+    "timing": "Bevat cafeïne (EDGE+ Mango, 75 mg). Houd rekening met koffie en andere cafeïnebronnen op dezelfde dag.",
     "duration": "Eerste effecten na 3-4 weken consistent gebruik"
   },
   "ingredients": [
@@ -38,7 +38,7 @@
     },
     {
       "name": "Amare Energy+™",
-      "amount": "Bevat cafeïne (~27,6 mg per portie), L-glycine, vitamine C"
+      "amount": "L-glycine (1000 mg), vitamine C (60 mg), geen cafeïne"
     },
     {
       "name": "Amare MentaBiotics®",

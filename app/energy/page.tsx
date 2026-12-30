@@ -13,13 +13,13 @@ import {
 } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Energy+ Kopen: Energie Zonder Crash | ${SITE_NAME}`,
+  title: `Amare Energy+ Kopen: Inhoud & Prijs | ${SITE_NAME}`,
   description:
-    "Amare Energy+ met vitamine C, L-glycine en natuurlijke cafeïne (27,64 mg) — energie zonder de crash van koffie. Plantaardig, natuurlijke ingrediënten. Direct van Amare — premium kwaliteit.",
+    "Amare Energy+ met vitamine C, L-glycine en plantextracten, zonder cafeïne. Bekijk inhoud, gebruik en prijs.",
   alternates: { canonical: "/energy" },
   openGraph: {
-    title: `Energy+ Kopen: Energie Zonder Crash | ${SITE_NAME}`,
-    description: "Amare Energy+ met vitamine C, L-glycine en natuurlijke cafeïne — energie zonder de crash van koffie.",
+    title: `Amare Energy+ Kopen: Inhoud & Prijs | ${SITE_NAME}`,
+    description: "Amare Energy+ met vitamine C, L-glycine en plantextracten, zonder cafeïne.",
     url: "/energy",
     type: "website",
     siteName: `${SITE_NAME}`,
@@ -28,37 +28,24 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `Energy+ Kopen: Energie Zonder Crash | ${SITE_NAME}`,
-    description: "Amare Energy+ met vitamine C, L-glycine en natuurlijke cafeïne — energie zonder de crash van koffie.",
+    title: `Amare Energy+ Kopen: Inhoud & Prijs | ${SITE_NAME}`,
+    description: "Amare Energy+ met vitamine C, L-glycine en plantextracten, zonder cafeïne.",
     images: ["/images/og-default.jpg"],
   },
 }
 
 const faqs = [
   {
-    question: "Hoeveel cafeïne bevat Energy+ vergeleken met koffie?",
-    answer:
-      "Energy+ bevat 27,64 mg natuurlijke cafeïne per portie — vergelijkbaar met een kop groene thee of een klein stukje pure chocolade. Een gemiddelde kop koffie bevat 80-100 mg. Dit geeft een milde, houdbare energieboost zonder de beruchte cafeïnecrash die je van koffie kent. De cafeïne komt uit natuurlijke plantaardige bronnen, niet uit synthetische toevoegingen.",
+    question: "Bevat Energy+ cafeïne?",
+    answer: "Nee. Volgens de actuele ingrediëntenlijst van Amare bevat Energy+ geen cafeïne. Verwacht dus geen cafeïnekick zoals bij koffie of energydrinks.",
   },
   {
     question: "Kan ik Energy+ elke dag gebruiken?",
-    answer:
-      "Ja, Energy+ is specifiek ontworpen voor dagelijks gebruik als onderdeel van een evenwichtige levensstijl. De formule bevat geen ingrediënten waaraan je lichaam went of die uitputtend werken op je bijnieren. Veel gebruikers maken het onderdeel van hun vaste ochtendroutine. De aanbevolen dosering is 1 zakje per dag.",
-  },
-  {
-    question: "Wat is het beste moment om Energy+ in te nemen?",
-    answer:
-      "Bij voorkeur 's ochtends of vroeg in de middag. De lichte cafeïne-inhoud (27,64 mg) geeft je een natuurlijke oppepper zonder je slaap te verstoren — mits je het niet vlak voor bedtijd neemt. Als je gevoelig bent voor cafeïne, neem het dan voor 14:00 uur. De vitamine C en L-glycine werken het beste op een lege maag of bij een lichte maaltijd.",
-  },
-  {
-    question: "Is Energy+ geschikt voor sporters?",
-    answer:
-      "Energy+ is uitstekend geschikt voor mensen met een actieve levensstijl. Vitamine C ondersteunt het energiemetabolisme en helpt bij de vermindering van vermoeidheid — relevant voor zowel sporters als mensen met een drukke werkdag. De L-glycine (1000 mg) ondersteunt mentale helderheid. De lichte cafeïnedosering maakt het een goed alternatief voor zware pre-workouts met synthetische stimulanten.",
+    answer: "De aanbevolen dosering is 1 sachet per dag, gemengd met 250 ml water. Overschrijd die niet. Een voedingssupplement vervangt geen gevarieerde voeding.",
   },
   {
     question: "Wat is het verschil tussen Energy+ en Amare EDGE+?",
-    answer:
-      "Energy+ richt zich op natuurlijke, aanhoudende energie via vitamine C, L-glycine en polyfenolen — met cafeïne (~27,6 mg per portie). Amare EDGE+ is een vloeibaar supplement met mangoblad-extract, goji, Boswellia serrata en Terminalia chebula, gericht op mentale focus (de Mango-variant bevat 75 mg cafeïne, de Watermelon-variant is cafeïnevrij). Ze vullen elkaar perfect aan: Energy+ voor energie, EDGE+ voor focus. Samen met MentaBiotics vormen ze het populaire Happy Juice Pack.",
+    answer: "Energy+ bevat vitamine C, L-glycine en plantextracten, zonder cafeïne. EDGE+ Mango bevat 75 mg cafeïne per stickpack; EDGE+ Watermelon is cafeïnevrij. Samen met MentaBiotics vormen Energy+ en EDGE+ het Happy Juice Pack.",
   },
   {
     question: "Kan ik dit product gebruiken in combinatie met medicatie?",
@@ -78,19 +65,13 @@ const ingredientGroups = [
     group: "Aminozuren",
     items: "L-glycine",
     amount: "1000 mg",
-    purpose: "Neurotransmitter-precursor voor mentale helderheid en focus",
+    purpose: "Aminozuur",
   },
   {
-    group: "Plantaardige Polyfenolen",
-    items: "Frambozenextract (4 mg frambozenketonen), Druivenpitextract (10 mg proanthocyanen), Pijnboomschorsextract (10 mg proanthocyanen), ApplePhenon® appelextract (7 mg polyfenolen), Granaatappelextract",
-    amount: "133,56 mg totaal",
-    purpose: "Beschermen cellen tegen oxidatieve stress — voor duurzame energie",
-  },
-  {
-    group: "Natuurlijke Cafeïne",
-    items: "Cafeïne uit plantaardige bronnen",
-    amount: "27,64 mg",
-    purpose: "Milde energieboost — vergelijkbaar met groene thee, geen crash",
+    group: "Plantextracten",
+    items: "Frambozenextract (100 mg), Pijnboomschorsextract (16,96 mg), Druivenpitextract (11 mg), Appelextract (10 mg), Granaatappelextract (2,5 mg)",
+    amount: "140,46 mg totaal",
+    purpose: "Plantaardige extracten uit fruit en boomschors",
   },
 ];
 
@@ -104,7 +85,7 @@ export default function EnergyPlusPage() {
     name: "Energy+",
     nameNL: "Amare Energy+",
     description:
-      "Amare Energy+ is een natuurlijke energieformule met vitamine C (60 mg), L-glycine (1000 mg) en plantaardige polyfenolen uit framboos, druivenpit, pijnboomschors, appel en granaatappel. Bevat 27,64 mg natuurlijke cafeïne — vergelijkbaar met groene thee. Vrij van synthetische stimulanten.",
+      "Amare Energy+ is een drankpoeder met vitamine C (60 mg), L-glycine (1000 mg) en extracten van framboos, druivenpit, pijnboomschors, appel en granaatappel. Zonder cafeïne.",
     image: productImage,
     slug: "energy",
     priceRetail: 59.84,
@@ -162,7 +143,7 @@ export default function EnergyPlusPage() {
                 Amare Energy<span className="text-[var(--color-primary)]">+</span>
               </h1>
               <p className="text-lg text-[var(--color-text-muted)] mb-2 leading-relaxed">
-                Natuurlijke energie zonder crash — met vitamine C, L-glycine en
+                Zonder cafeïne — met vitamine C, L-glycine en
                 plantaardige polyfenolen.
               </p>
               <p className="text-sm text-[var(--color-text-muted)] mb-6">
@@ -199,21 +180,9 @@ export default function EnergyPlusPage() {
           </h2>
           <div className="prose prose-sm max-w-none text-[var(--color-text)] space-y-4">
             <p>
-              <strong>Energy+</strong> is Amare's natuurlijke energieformule —
-              ontwikkeld voor mensen die overdag meer energie willen zonder de
-              nadelen van koffie of synthetische stimulanten. In plaats van je
-              lichaam op te peppen met hoge doses cafeïne, werkt Energy+ via
-              drie complementaire mechanismen:{" "}
-              <strong>vitamine C voor het energiemetabolisme</strong>,{" "}
-              <strong>L-glycine voor mentale helderheid</strong>, en{" "}
-              <strong>plantaardige polyfenolen</strong> die cellen helpen
-              beschermen tegen oxidatieve stress.
-            </p>
-            <p>
-              Het resultaat is een formule die je natuurlijke energieniveau
-              ondersteunt — niet overstimuleert. De 27,64 mg natuurlijke
-              cafeïne per portie is vergelijkbaar met een kop groene thee en
-              geeft een milde oppepper zonder de beruchte middagdip.
+              <strong>Energy+</strong> is een drankpoeder van Amare met vitamine C,
+              L-glycine en plantextracten. Vitamine C draagt bij aan een normaal
+              energieleverend metabolisme. Volgens de actuele ingrediëntenlijst van Amare bevat Energy+ geen cafeïne.
             </p>
             <p>Elk zakje Energy+ bevat:</p>
             <ul className="list-disc pl-5 space-y-2">
@@ -224,19 +193,13 @@ export default function EnergyPlusPage() {
                 immuunsysteem.
               </li>
               <li>
-                <strong>L-glycine (1000 mg)</strong> — een aminozuur dat werkt
-                als neurotransmitter-precursor en bijdraagt aan mentale
-                helderheid en focus.
+                <strong>L-glycine (1000 mg)</strong> — een aminozuur.
               </li>
               <li>
                 <strong>Plantaardige polyfenolenmix</strong> — framboos (met
-                frambozenketonen), druivenpit, pijnboomschors, ApplePhenon®
+                druivenpit, pijnboomschors, 
                 appel en granaatappel leveren een breed spectrum aan
                 antioxidanten.
-              </li>
-              <li>
-                <strong>Natuurlijke cafeïne (27,64 mg)</strong> — uit
-                plantaardige bronnen, voor een milde energieboost.
               </li>
             </ul>
             <p>
@@ -259,12 +222,12 @@ export default function EnergyPlusPage() {
               {
                 icon: "☕",
                 title: "Koffiedrinkers die willen minderen",
-                desc: "Die op zoek zijn naar een natuurlijk alternatief zonder cafeïnecrash, trillende handen of een verstoorde nachtrust.",
+                desc: "Die op zoek zijn naar een drankje zonder cafeïne.",
               },
               {
                 icon: "💻",
                 title: "Drukke professionals",
-                desc: "Die aanhoudende energie nodig hebben voor een lange werkdag — zonder de achtbaan van suiker en cafeïne.",
+                desc: "Die op een werkdag geen cafeïne of toegevoegde suiker willen.",
               },
               {
                 icon: "🏃",
@@ -367,7 +330,7 @@ export default function EnergyPlusPage() {
                 </span>
                 <div>
                   <strong className="text-sm text-[var(--color-text)]">
-                    Meng 1 zakje met 350 ml koude vloeistof
+                    Meng 1 sachet met 250 ml koude vloeistof
                   </strong>
                   <p className="text-xs text-[var(--color-text-muted)] mt-1">
                     Gebruik koud water, melk, sap, een smoothie of roer het door
@@ -386,8 +349,7 @@ export default function EnergyPlusPage() {
                   </strong>
                   <p className="text-xs text-[var(--color-text-muted)] mt-1">
                     Het beste moment is bij het ontbijt of vroeg in de middag.
-                    Door de lichte cafeïne-inhoud wordt inname in de avond
-                    afgeraden als je gevoelig bent voor cafeïne. De vitamine C
+                    Energy+ bevat geen cafeïne. De vitamine C
                     en L-glycine werken optimaal in de eerste helft van de dag.
                   </p>
                 </div>
@@ -416,9 +378,7 @@ export default function EnergyPlusPage() {
               <strong>👤 Geschikt voor:</strong> Volwassenen en jongeren vanaf
               12 jaar.
               <br />
-              <strong>⚠ Let op:</strong> Bevat 27,64 mg cafeïne per portie.
-              Niet gebruiken in combinatie met andere cafeïnehoudende
-              supplementen op dezelfde dag.
+              <strong>⚠ Let op:</strong> Ben je zwanger, geef je borstvoeding of gebruik je medicijnen, overleg dan eerst met je arts.
             </div>
           </div>
         </div>
@@ -501,7 +461,7 @@ export default function EnergyPlusPage() {
       <section className="py-12 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-primary-light)]">
         <div className="container-page max-w-3xl text-center">
           <h2 className="text-2xl md:text-3xl font-cormorant font-bold text-white mb-3">
-            Klaar voor natuurlijke energie zonder crash?
+            Energy+ proberen?
           </h2>
           <p className="text-sm text-white/80 mb-6 max-w-lg mx-auto">
             Probeer Energy+ 30 dagen risicovrij. Niet tevreden? Geld terug.
@@ -608,7 +568,7 @@ export default function EnergyPlusPage() {
         <div className="container-page max-w-2xl text-center">
           <div className="bg-[var(--color-bg-soft)] rounded-2xl p-8 border border-[var(--color-border)]">
             <h2 className="text-2xl font-cormorant font-bold text-[var(--color-text)] mb-3">
-              Ervaar natuurlijke energie zonder crash
+              Vitamine C, zonder cafeïne
             </h2>
             <p className="text-sm text-[var(--color-text-muted)] mb-6 max-w-md mx-auto">
               Energy+ is de natuurlijke energieformule van Amare — met vitamine

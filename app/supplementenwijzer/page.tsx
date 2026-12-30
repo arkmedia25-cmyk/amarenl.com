@@ -61,7 +61,7 @@ const questions: Question[] = [
 ];
 
 const recommendations: Record<string, { name: string; slug: string; desc: string; url: string }> = {
-  energy: { name: "Energy+", slug: "energy", desc: "Natuurlijke energie zonder cafeïnecrash — ondersteunt je mitochondriën voor de hele dag.", url: "/energy" },
+  energy: { name: "Energy+", slug: "energy", desc: "Vitamine C en L-glycine, zonder cafeïne.", url: "/energy" },
   mentaal: { name: "Happy Juice Pack", slug: "happy-juice-pack", desc: "De #1 bestseller: energie, focus en stemming in één pakket via de gut-brain connectie.", url: "/happy-juice-pack" },
   darmen: { name: "MentaBiotics + Restore", slug: "mentabiotics", desc: "Probiotica voor de darm-hersen-as en spijsverteringsenzymen — de basis van je welzijn.", url: "/darmgezondheid" },
   schoonheid: { name: "HL5 Collageen", slug: "hl5", desc: "5g gehydrolyseerd collageen per dag voor huid, haar en nagels — van binnenuit stralen.", url: "/hl5" },
