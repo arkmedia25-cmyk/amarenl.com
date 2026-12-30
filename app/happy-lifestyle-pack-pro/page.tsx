@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
 import { generateProductSchema, generateFAQSchema, generateBreadcrumbSchema, combineSchemas } from "@/lib/schema";
 import { ShoppingCart, CheckCircle2, Rocket, Users, BookOpen, Headphones } from "lucide-react";
@@ -50,6 +51,8 @@ export default function HappyLifestyleProPage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="happy-lifestyle-pack-pro" />
 
       {/* Wat zit erin */}
       <section className="py-16 bg-white">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductGuide from "@/components/sections/ProductGuide";
+import ProductFacts from "@/components/sections/ProductFacts";
 import { notFound, permanentRedirect } from "next/navigation";
 
 /** Launch Packs met een eigen dedicated pagina — voorkom duplicate content op /producten/[slug] */
@@ -96,7 +97,7 @@ export default async function ProductPage({ params }: Props) {
     {
       question: `Is ${product.nameNL} veilig en zijn er bijwerkingen?`,
       answer:
-        `${product.nameNL} is een voedingssupplement — geen geneesmiddel. De ingrediënten zijn wetenschappelijk onderbouwd en worden al jaren veilig gebruikt. ${product.ingredientsNL?.length ? `Het bevat onder andere ${product.ingredientsNL.slice(0, 3).map((i: { name: string }) => i.name).join(", ")}.` : ""} Amare gebruikt alleen natuurlijke ingrediënten van farmaceutische kwaliteit. Bij normaal gebruik zijn er geen bijwerkingen bekend. Gebruik je medicatie of heb je een medische aandoening? Overleg dan eerst met je huisarts. Niet geschikt tijdens zwangerschap, tenzij anders aangegeven.`,
+        `${product.nameNL} is een voedingssupplement of verzorgingsproduct, geen geneesmiddel. Lees vóór gebruik het etiket en houd je aan de aanbevolen dosering. Gebruik je medicatie, heb je een medische aandoening, ben je zwanger of geef je borstvoeding? Overleg dan eerst met je huisarts.`,
     },
     {
       question: "Wat als het niet werkt? Is er garantie?",
@@ -262,6 +263,8 @@ export default async function ProductPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug={slug} />
 
       {/* WAT IS HET? — menselijke taal, hook-driven */}
       <section className="py-16 bg-white">

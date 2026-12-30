@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ProductFacts from "@/components/sections/ProductFacts";
 import ProductGuide from "@/components/sections/ProductGuide";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
@@ -170,6 +171,8 @@ export default function SunsetPage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="sunset" />
 
       <ProductGuide slug="sunset" />
 

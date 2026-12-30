@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import Image from "next/image";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
@@ -191,6 +192,8 @@ export default function HL5Page() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="hl5-2-pack" />
 
       {/* ── Nieuw naast HL5: NexCollagen ── */}
       <section className="py-10 bg-white border-b border-[var(--color-border)]">

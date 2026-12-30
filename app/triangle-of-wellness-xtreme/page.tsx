@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
@@ -191,6 +192,8 @@ export default function TriangleOfWellnessXtremePage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="triangle-of-wellness-xtreme" />
 
       {/* Video */}
       <section className="py-12 bg-white">

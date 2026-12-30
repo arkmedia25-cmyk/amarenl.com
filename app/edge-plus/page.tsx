@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import Image from "next/image";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
@@ -64,6 +65,8 @@ export default function EdgePlusPage() {
         </div>
       </div>
     </section>
+
+    <ProductFacts slug="edge-mango" />
 
     <section className="py-16 bg-white"><div className="container-page max-w-3xl">
       <h2 className="text-2xl md:text-3xl font-cormorant font-bold text-[var(--color-text)] mb-6">Wat is EDGE+?</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
@@ -162,6 +163,8 @@ export default function HappyJuicePackPage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="happy-juice-pack-amare-edge-mango" />
 
       <ProductGuide slug="happy-juice-pack-amare-edge-mango" />
 

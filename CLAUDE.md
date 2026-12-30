@@ -1461,3 +1461,12 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 - Karşılaştırma için başlangıç (28.09–28.12): ürün sayfaları 645 gösterim / 23 tık; "happy juice" aramaları 99 / 3. ~10.02.2027'de karşılaştır.
 - Sunset: Amare'de şu an stokta yok, ama kullanıcı isteğiyle (30.12) sitede "yok" yazısı kaldırıldı; düğme Amare'ye gidiyor (mağaza ana sayfasına yönleniyor). Amaç ilgiyi ölçmek: GA4 `affiliate_click` (product_id=sunset) ve Cited `amare_klik`. Yazıyı geri koyma.
 - Açık: (2) Kanıtsız puanlar ("4.8/5 (750+ reviews)", 11 üründe 4.5/500) duruyor. (3) Amare NL banner'ı ücretsiz kargo için 100 € diyor, sitede 175 € yazıyor; doğrulanmalı.
+
+## 36. ÜRÜN "DE FEITEN" BLOĞU VE ETİKET DÜZELTMELERİ (30 Aralık 2026) — yayında
+
+- `components/sections/ProductFacts.tsx` tüm ürün sayfalarında: kısa cevap, fiyat tablosu, etiket tablosu (`data/labels.json`, kaynak linkli), AB 432/2012 alıntıları, EFSA kafein, "Laatst bijgewerkt" tarihi.
+- Etiket değişirse `data/labels.json` ve `UPDATED_ISO`/`UPDATED_NL` değerlerini birlikte güncelle, çünkü tarih elle yazılı. 90 günde bir kontrol (sıradaki ~30.03.2027).
+- Energy+ kafein İÇERMİYOR (Amare içerik listesi); kafein iddiası yazma. MentaBiotics: yeşil çay 230 mg, L-glutamine 100 mg.
+- Sunset: NL etiket görseli eski (498/207 mg); 2026 DE/FR etiketleri 520/223 mg, sitede bu kullanılıyor.
+- Rakam yazmadan önce Amare etiket görselini oku, çünkü eski site metinleri yanlış çıktı.
+- Etiketi olmayan ürünlerde (NexCollagen, Restore, Ignite, serum/şampuan) içerik tablosu yok; tahmin ekleme.

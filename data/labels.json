@@ -1,0 +1,398 @@
+{
+  "sunrise": {
+    "name": "Amare Sunrise",
+    "portion": "1 sachet (30 ml)",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/Sunrise-Nutritable_2_NL_25.jpg",
+    "rows": [
+      {
+        "name": "Vitamine C",
+        "amount": "60 mg",
+        "ri": 75
+      },
+      {
+        "name": "Niacine",
+        "amount": "25 mg NE",
+        "ri": 156
+      },
+      {
+        "name": "Pantotheenzuur",
+        "amount": "15 mg",
+        "ri": 250
+      },
+      {
+        "name": "Vitamine B6",
+        "amount": "1,7 mg",
+        "ri": 121
+      },
+      {
+        "name": "Thiamine",
+        "amount": "1,5 mg",
+        "ri": 136
+      },
+      {
+        "name": "Riboflavine",
+        "amount": "1,7 mg",
+        "ri": 121
+      },
+      {
+        "name": "Foliumzuur",
+        "amount": "200 µg",
+        "ri": 100
+      },
+      {
+        "name": "Biotine",
+        "amount": "150 µg",
+        "ri": 300
+      },
+      {
+        "name": "Vitamine B12",
+        "amount": "3 µg",
+        "ri": 120
+      },
+      {
+        "name": "Taurine",
+        "amount": "200 mg"
+      },
+      {
+        "name": "Inositol",
+        "amount": "25 mg"
+      },
+      {
+        "name": "Panax ginseng-extract",
+        "amount": "1,57 mg"
+      }
+    ],
+    "summary": "Amare Sunrise is een vloeibaar supplement in sachets van 30 ml met vitamine C, zeven B-vitamines, biotine, vruchtensapconcentraten, taurine en Panax ginseng. Eén doos bevat 30 dagporties."
+  },
+  "nitro": {
+    "name": "Amare Nitro Xtreme",
+    "portion": "3 ml",
+    "doses": 18,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/NitroXtreme-Nutritable_NL.jpg",
+    "rows": [
+      {
+        "name": "Thiamine",
+        "amount": "1,5 mg",
+        "ri": 136
+      },
+      {
+        "name": "Niacine",
+        "amount": "3,6 mg NE",
+        "ri": 23
+      },
+      {
+        "name": "Zink",
+        "amount": "3,45 mg",
+        "ri": 35
+      },
+      {
+        "name": "Chroom",
+        "amount": "14,5 µg",
+        "ri": 36
+      },
+      {
+        "name": "Co-enzym Q10",
+        "amount": "750 µg"
+      },
+      {
+        "name": "Nonivruchtconcentraat",
+        "amount": "240 mg"
+      }
+    ],
+    "summary": "Amare Nitro Xtreme is een vloeibaar concentraat met vitamine B1, niacine, zink, chroom, co-enzym Q10 en nonivruchtconcentraat. Een flesje van 56 ml is bij 3 ml per dag goed voor ongeveer 18 dagen."
+  },
+  "sunset": {
+    "name": "Amare Sunset",
+    "portion": "3 capsules",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/DE/Sunset-Nutritable_DE_25.jpg",
+    "rows": [
+      {
+        "name": "Vitamine A",
+        "amount": "200 µg RE",
+        "ri": 25
+      },
+      {
+        "name": "Vitamine D",
+        "amount": "6 µg",
+        "ri": 120
+      },
+      {
+        "name": "Vitamine E",
+        "amount": "18 mg α-TE",
+        "ri": 150
+      },
+      {
+        "name": "Omega-3 uit visolie",
+        "amount": "786 mg"
+      },
+      {
+        "name": "waarvan EPA",
+        "amount": "520 mg"
+      },
+      {
+        "name": "waarvan DHA",
+        "amount": "223 mg"
+      },
+      {
+        "name": "Astaxanthine-oleohars",
+        "amount": "2 mg"
+      }
+    ],
+    "summary": "Amare Sunset is een supplement in capsules met omega-3 uit visolie (520 mg EPA en 223 mg DHA), vitamine D, E en A en astaxanthine. De dagportie is 3 capsules; een verpakking is goed voor 30 dagen.",
+    "note": "Het Nederlandstalige etiket op amare.com noemt nog 498 mg EPA en 207 mg DHA; de nieuwere etiketten (2026) noemen 520 en 223 mg. Controleer je verpakking."
+  },
+  "energy": {
+    "name": "Amare Energy+",
+    "portion": "1 sachet (5,75 g)",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/ENERGY+-Nutritable_NL_26.png",
+    "rows": [
+      {
+        "name": "Inuline",
+        "amount": "2992,74 mg"
+      },
+      {
+        "name": "L-glycine",
+        "amount": "1000 mg"
+      },
+      {
+        "name": "Frambozenextract",
+        "amount": "100 mg"
+      },
+      {
+        "name": "Vitamine C",
+        "amount": "60 mg",
+        "ri": 75
+      },
+      {
+        "name": "Maritieme pijnboomschorsextract",
+        "amount": "16,96 mg"
+      },
+      {
+        "name": "Druivenpitextract",
+        "amount": "11 mg"
+      },
+      {
+        "name": "Appelextract",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Granaatappelextract",
+        "amount": "2,5 mg"
+      }
+    ],
+    "summary": "Amare Energy+ is een drankpoeder met inuline, L-glycine, vitamine C en plantextracten. Eén doos bevat 30 sachets. Volgens de actuele ingrediëntenlijst van Amare bevat het geen cafeïne."
+  },
+  "mentabiotics": {
+    "name": "Amare MentaBiotics",
+    "portion": "1 stick",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/MentaBiotics-Nutritable_NL_25.png",
+    "rows": [
+      {
+        "name": "Isomalto-oligosacharide",
+        "amount": "2752 mg"
+      },
+      {
+        "name": "Galacto-oligosacharide",
+        "amount": "1800 mg"
+      },
+      {
+        "name": "Gehydrolyseerde guargom",
+        "amount": "1200 mg"
+      },
+      {
+        "name": "Cerebiome®-bacteriemix",
+        "amount": "1 miljard KVE"
+      },
+      {
+        "name": "Groene thee-extract",
+        "amount": "230 mg"
+      },
+      {
+        "name": "L-glutamine",
+        "amount": "100 mg"
+      },
+      {
+        "name": "Magnesium",
+        "amount": "56,25 mg",
+        "ri": 15
+      },
+      {
+        "name": "Appelextract",
+        "amount": "25 mg"
+      },
+      {
+        "name": "Gemberwortelextract",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Druivenpitextract",
+        "amount": "15 mg"
+      },
+      {
+        "name": "Zeedennenbastextract",
+        "amount": "10 mg"
+      }
+    ],
+    "summary": "Amare MentaBiotics is een poeder in sticks met drie bacteriestammen (1 miljard KVE), vezels, L-glutamine, magnesium en plantextracten. Eén verpakking bevat 30 dagporties van één stick."
+  },
+  "edge-mango": {
+    "name": "Amare EDGE+ Mango",
+    "portion": "1 stickpack (3,1 g)",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/EDGE_mango-Nutritable_NL_25.jpg",
+    "rows": [
+      {
+        "name": "Terminalia chebula-extract",
+        "amount": "216 mg"
+      },
+      {
+        "name": "Isomalto-oligosacharide",
+        "amount": "173 mg"
+      },
+      {
+        "name": "Mango-extract",
+        "amount": "100 mg"
+      },
+      {
+        "name": "Cafeïne (uit Coffea arabica)",
+        "amount": "75 mg"
+      },
+      {
+        "name": "Boswellia serrata-extract",
+        "amount": "54 mg"
+      },
+      {
+        "name": "Gojibes-extract",
+        "amount": "50 mg"
+      }
+    ],
+    "summary": "Amare EDGE+ Mango is een drankpoeder met 75 mg cafeïne per stickpack en extracten van Terminalia chebula, mango, Boswellia serrata en gojibes. Eén verpakking bevat 30 stickpacks.",
+    "caffeineMg": 75
+  },
+  "edge-watermelon": {
+    "name": "Amare EDGE+ Watermelon",
+    "portion": "1 stickpack (3,9 g)",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/EDGE_wm-Nutritable_NL_25.jpg",
+    "rows": [
+      {
+        "name": "Pantotheenzuur",
+        "amount": "3 mg",
+        "ri": 50
+      },
+      {
+        "name": "Isomalto-oligosacharide",
+        "amount": "945 mg"
+      },
+      {
+        "name": "Terminalia chebula-extract",
+        "amount": "216 mg"
+      },
+      {
+        "name": "Mango-extract",
+        "amount": "100 mg"
+      },
+      {
+        "name": "Boswellia serrata-extract",
+        "amount": "54 mg"
+      },
+      {
+        "name": "Gojibes-extract",
+        "amount": "50 mg"
+      }
+    ],
+    "summary": "Amare EDGE+ Watermelon is een cafeïnevrij drankpoeder met pantotheenzuur (vitamine B5) en extracten van Terminalia chebula, mango, Boswellia serrata en gojibes. Eén verpakking bevat 30 stickpacks."
+  },
+  "on": {
+    "name": "Amare ON",
+    "portion": "1 zakje (30 ml)",
+    "doses": 7,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/ON_Shots-Nutritable_NL_26.jpg",
+    "rows": [
+      {
+        "name": "Guarana-zaadextract",
+        "amount": "395,3 mg"
+      },
+      {
+        "name": "Inositol",
+        "amount": "360 mg"
+      },
+      {
+        "name": "Taurine",
+        "amount": "240 mg"
+      },
+      {
+        "name": "Groene theebladextract",
+        "amount": "164,7 mg"
+      },
+      {
+        "name": "Laoswortelextract",
+        "amount": "105,4 mg"
+      },
+      {
+        "name": "Citrulline",
+        "amount": "105 mg"
+      },
+      {
+        "name": "Choline",
+        "amount": "82,5 mg"
+      },
+      {
+        "name": "Blauwebessenpoeder",
+        "amount": "67,5 mg"
+      },
+      {
+        "name": "Niacine",
+        "amount": "16 mg",
+        "ri": 100
+      },
+      {
+        "name": "Vitamine B6",
+        "amount": "1,4 mg",
+        "ri": 100
+      },
+      {
+        "name": "Thiamine",
+        "amount": "1,1 mg",
+        "ri": 100
+      },
+      {
+        "name": "Riboflavine",
+        "amount": "1,4 mg",
+        "ri": 100
+      },
+      {
+        "name": "Vitamine B12",
+        "amount": "3 µg",
+        "ri": 120
+      }
+    ],
+    "summary": "Amare ON is een drankje in zakjes van 30 ml met guarana (80 mg cafeïne per dagportie), groene theebladextract, inositol, taurine, choline, citrulline en B-vitamines. Eén verpakking bevat 7 zakjes.",
+    "caffeineMg": 80
+  },
+  "hl5": {
+    "name": "Amare HL5",
+    "portion": "1 zakje (30 ml)",
+    "doses": 30,
+    "source": "https://amarecdn.azureedge.net/webassets/images/sfp/NL/HL5-Nutritable_NL.jpg",
+    "rows": [
+      {
+        "name": "Gehydrolyseerd collageen",
+        "amount": "5 g"
+      },
+      {
+        "name": "Fructo-oligosachariden",
+        "amount": "103 mg"
+      },
+      {
+        "name": "Appelciderazijn",
+        "amount": "25,75 mg"
+      }
+    ],
+    "summary": "Amare HL5 is vloeibaar collageen in zakjes van 30 ml met 5 gram gehydrolyseerd collageen per portie, fructo-oligosachariden en appelciderazijn. Eén doos bevat 30 porties."
+  }
+}

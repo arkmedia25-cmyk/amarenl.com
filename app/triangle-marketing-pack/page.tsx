@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
 import { generateProductSchema, generateFAQSchema, generateBreadcrumbSchema, combineSchemas } from "@/lib/schema";
 import { ShoppingCart, CheckCircle2, Share2, Gift, Users } from "lucide-react";
@@ -49,6 +50,8 @@ export default function TriangleMarketingPage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="triangle-marketing-pack" />
 
       {/* Hoe werkt het */}
       <section className="py-16 bg-white">

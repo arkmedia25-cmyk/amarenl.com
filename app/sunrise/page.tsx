@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import Image from "next/image";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
@@ -162,6 +163,8 @@ export default function SunrisePage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="sunrise" />
 
       {/* ── Wat is Sunrise? ── */}
       <section className="py-16 bg-white">

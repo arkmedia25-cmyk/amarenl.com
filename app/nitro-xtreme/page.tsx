@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
@@ -70,6 +71,8 @@ export default function NitroXtremePage() {
         </div>
       </div>
     </section>
+
+    <ProductFacts slug="nitro-xtreme-56ml" />
 
     <section className="py-16 bg-white"><div className="container-page max-w-3xl">
       <h2 className="text-2xl md:text-3xl font-cormorant font-bold text-[var(--color-text)] mb-6">De brug tussen ochtend en avond</h2>

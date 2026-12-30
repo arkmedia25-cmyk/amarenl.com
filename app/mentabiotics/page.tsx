@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductFacts from "@/components/sections/ProductFacts";
 import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
@@ -197,6 +198,8 @@ export default function MentaBioticsPage() {
           </div>
         </div>
       </section>
+
+      <ProductFacts slug="mentabiotics" />
 
       <ProductGuide slug="mentabiotics" />
 
