@@ -148,8 +148,6 @@ export interface ProductSchemaInput {
   affiliateUrl: string;
   /** Andere namen waaronder mensen dit product zoeken */
   alternateName?: string[];
-  /** Verkoper in de Offers; standaard Amare Global */
-  sellerName?: string;
   /** Launch Packs: eenmalige aankoop, geen abonnement — één vaste prijs (gebruik priceSubscription als de prijs) */
   oneTimeOnly?: boolean;
 }
@@ -203,7 +201,7 @@ export function generateProductSchema(input: ProductSchemaInput) {
             },
             seller: {
               '@type': 'Organization',
-              name: input.sellerName || 'Amare Global',
+              name: 'Amare Global',
             },
           },
         ]
@@ -236,7 +234,7 @@ export function generateProductSchema(input: ProductSchemaInput) {
         },
         seller: {
           '@type': 'Organization',
-          name: input.sellerName || 'Amare Global',
+          name: 'Amare Global',
         },
       },
       {
@@ -260,7 +258,7 @@ export function generateProductSchema(input: ProductSchemaInput) {
         },
         seller: {
           '@type': 'Organization',
-          name: input.sellerName || 'Amare Global',
+          name: 'Amare Global',
         },
       },
     ],

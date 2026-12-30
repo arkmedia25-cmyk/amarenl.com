@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductGuide from "@/components/sections/ProductGuide";
 import { notFound, permanentRedirect } from "next/navigation";
 
 /** Launch Packs met een eigen dedicated pagina — voorkom duplicate content op /producten/[slug] */
@@ -319,6 +320,8 @@ export default async function ProductPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {slug !== "happy-juice-pack-amare-edge-mango" && <ProductGuide slug={slug} />}
 
       {/* TERS İÇ LİNK — ürün sayfasından makalelere (crawl yolu + topical otorite) */}
       {relatedArticles.length > 0 && (

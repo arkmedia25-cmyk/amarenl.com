@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
@@ -456,6 +457,8 @@ export default function TriangleOfWellnessXtremePage() {
         posterSrc="/images/videos/dr-derosimo-triangle-wellness-poster.jpg"
         title="De wetenschap achter Triangle of Wellness Xtreme"
       />
+
+      <ProductGuide slug="triangle-of-wellness-xtreme" />
 
       {/* FAQ */}
       <section className="py-16 bg-white">

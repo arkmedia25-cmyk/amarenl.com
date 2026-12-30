@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
@@ -15,7 +16,7 @@ import {
 } from "@/lib/schema";
 
 const PRODUCT_ID = "happy-juice-pack-amare-edge-mango";
-const META_TITLE = "Amare Happy Juice® Mango Nederland | Partner ID 2075008";
+const META_TITLE = `Amare Happy Juice Pack Kopen: Prijs & Inhoud | ${SITE_NAME}`;
 const META_DESCRIPTION =
   "Amare Happy Juice® Mango: EDGE+ Mango, Energy+ en MentaBiotics in één pakket. Inhoud, cafeïne en prijs. Bestel via de officiële Amare webshop.";
 
@@ -104,7 +105,6 @@ export default function HappyJuicePackPage() {
     priceRetail: 172.22,
     priceSubscription: 155.33,
     alternateName: [...(product?.synonyms ?? []), "Amare Happy Juice® Trio Pack — Mango"],
-    sellerName: "VitaalRoute - Amare Partner ID 2075008",
     affiliateUrl: affiliateUrl,
   });
 
@@ -162,6 +162,8 @@ export default function HappyJuicePackPage() {
           </div>
         </div>
       </section>
+
+      <ProductGuide slug="happy-juice-pack-amare-edge-mango" />
 
       {/* ── Wat is het Happy Juice Pack? ── */}
       <section className="py-16 bg-white">

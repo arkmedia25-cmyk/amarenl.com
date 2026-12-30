@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ProductGuide from "@/components/sections/ProductGuide";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
 import SchemaMarkup from "@/components/ui/SchemaMarkup";
 import { getProduct } from "@/lib/products";
@@ -169,6 +170,8 @@ export default function SunsetPage() {
           </div>
         </div>
       </section>
+
+      <ProductGuide slug="sunset" />
 
       {/* ── Wat is Sunset? ── */}
       <section className="py-16 bg-white">
