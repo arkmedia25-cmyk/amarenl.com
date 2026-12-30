@@ -115,8 +115,6 @@ export default function TriangleOfWellnessXtremePage() {
     slug: "triangle-of-wellness-xtreme",
     priceRetail: 137.27,
     priceSubscription: 123.55,
-    ratingValue: 4.7,
-    ratingCount: 350,
     affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/triangle-of-wellness-xtreme",
   });
 
@@ -157,9 +155,6 @@ export default function TriangleOfWellnessXtremePage() {
               <div className="inline-flex items-center gap-2 mb-4">
                 <span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
                   Compleet Systeem
-                </span>
-                <span className="text-[9px] text-[var(--color-text-muted)]">
-                  ⭐ 4.7/5 (350+ reviews)
                 </span>
               </div>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-cormorant font-bold text-[var(--color-text)] mb-4 leading-tight">

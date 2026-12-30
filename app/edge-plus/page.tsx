@@ -202,9 +202,7 @@ export default function EdgePlusPage() {
           <div className="flex flex-wrap justify-center gap-4 text-[10px] font-bold text-[var(--color-text-muted)] uppercase tracking-wider">
             <span>🛡️ 30 dagen garantie</span><span className="text-[var(--color-border)]">|</span>
             <span>☕ Cafeïnevrij</span><span className="text-[var(--color-border)]">|</span>
-            <span>🌿 Plantaardig</span><span className="text-[var(--color-border)]">|</span>
-            <span>⭐ 10.000+ klanten</span>
-          </div>
+            <span>🌿 Plantaardig</span>          </div>
           <p className="mt-6 text-[9px] text-[var(--color-text-muted)]">
             * Affiliate link — je betaalt hetzelfde bedrag, wij ontvangen een commissie.<br />
             * Deze uitspraken zijn niet beoordeeld door de NVWA. Voedingssupplementen zijn geen vervanging voor een gevarieerd voedingspatroon en een gezonde levensstijl.<br />

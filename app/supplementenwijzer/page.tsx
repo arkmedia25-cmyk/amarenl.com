@@ -131,7 +131,6 @@ export default function SupplementenWijzerPage() {
               >
                 Start de test →
               </button>
-              <p className="mt-4 text-xs text-[var(--color-text-muted)]">Al 10.000+ mensen gingen je voor</p>
             </>
           )}
 

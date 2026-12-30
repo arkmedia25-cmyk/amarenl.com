@@ -122,8 +122,6 @@ export default async function ProductPage({ params }: Props) {
       slug,
       priceRetail: product.priceRetail,
       priceSubscription: product.priceSubscription,
-      ratingValue: 4.6,
-      ratingCount: 250,
       affiliateUrl: product.affiliateUrl,
       ...(product.unavailable ? { availability: "https://schema.org/OutOfStock" } : {}),
     }),

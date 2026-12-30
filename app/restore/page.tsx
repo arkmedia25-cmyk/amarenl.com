@@ -112,8 +112,6 @@ export default function RestorePage() {
     availability: "https://schema.org/OutOfStock",
     priceRetail: 33.01,
     priceSubscription: 29.70,
-    ratingValue: 4.5,
-    ratingCount: 380,
     affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/restore",
   });
 
@@ -160,9 +158,6 @@ export default function RestorePage() {
             </div>
             <div>
               <div className="inline-flex items-center gap-2 mb-4">
-                <span className="text-[9px] text-[var(--color-text-muted)]">
-                  ⭐ 4.5/5 (380+ reviews)
-                </span>
               </div>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-cormorant font-bold text-[var(--color-text)] mb-4 leading-tight">
                 Amare <span className="text-[var(--color-primary)]">Restore</span>
@@ -490,9 +485,7 @@ export default function RestorePage() {
             <div className="flex flex-wrap justify-center gap-4 text-[10px] font-bold text-[var(--color-text-muted)] uppercase tracking-wider">
               <span>🛡️ 30 dagen garantie</span><span className="text-[var(--color-border)]">|</span>
               <span>🚚 Wetenschappelijk onderbouwd</span><span className="text-[var(--color-border)]">|</span>
-              <span>🌿 Natuurlijke ingrediënten</span><span className="text-[var(--color-border)]">|</span>
-              <span>⭐ 10.000+ klanten</span>
-            </div>
+              <span>🌿 Natuurlijke ingrediënten</span>            </div>
             <p className="mt-6 text-[9px] text-[var(--color-text-muted)]">
               * Affiliate link — je betaalt hetzelfde bedrag, wij ontvangen een commissie.<br />
               * Deze uitspraken zijn niet beoordeeld door de NVWA. Voedingssupplementen zijn geen vervanging voor een gevarieerd voedingspatroon en een gezonde levensstijl.<br />

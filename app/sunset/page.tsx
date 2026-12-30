@@ -89,8 +89,6 @@ export default function SunsetPage() {
     slug: "sunset",
     priceRetail: 75,
     priceSubscription: 67.50,
-    ratingValue: 4.6,
-    ratingCount: 400,
     affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/sunset",
   });
 
@@ -133,9 +131,6 @@ export default function SunsetPage() {
               <div className="inline-flex items-center gap-2 mb-4">
                 <span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
                   Avondherstel
-                </span>
-                <span className="text-[9px] text-[var(--color-text-muted)]">
-                  ⭐ 4.6/5 (400+ reviews)
                 </span>
               </div>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-cormorant font-bold text-[var(--color-text)] mb-4 leading-tight">
@@ -630,8 +625,6 @@ export default function SunsetPage() {
               <span>🔬 Wetenschappelijk onderbouwd</span>
               <span className="text-[var(--color-border)]">|</span>
               <span>🐟 Wilde visolie</span>
-              <span className="text-[var(--color-border)]">|</span>
-              <span>⭐ 10.000+ klanten</span>
             </div>
             <p className="mt-6 text-[9px] text-[var(--color-text-muted)]">
               * Affiliate link — je betaalt hetzelfde bedrag, wij ontvangen een commissie.

@@ -1470,3 +1470,4 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 - Sunset: NL etiket görseli eski (498/207 mg); 2026 DE/FR etiketleri 520/223 mg, sitede bu kullanılıyor.
 - Rakam yazmadan önce Amare etiket görselini oku, çünkü eski site metinleri yanlış çıktı.
 - Etiketi olmayan ürünlerde (NexCollagen, Restore, Ignite, serum/şampuan) içerik tablosu yok; tahmin ekleme.
+- Puan, yorum sayısı ve "10.000+ klanten" kaldırıldı (30.12), çünkü kaynağı yoktu. Gerçek yorum sistemi olmadan puan ekleme.

@@ -40,8 +40,6 @@ export default function WellnessEssentials() {
       slug: "collections/amare-wellness-essentials-2",
       priceRetail: 299.0,
       priceSubscription: 269.1,
-      ratingValue: 4.6,
-      ratingCount: 320,
       affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/shop-all",
     }),
     generateBreadcrumbSchema([
