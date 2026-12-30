@@ -1453,3 +1453,10 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 ### Kurallar
 - Buton çalışmıyorsa önce `vercel logs --project amarenl-com --since 30m --json` ile durum koduna bak, çünkü `getWebhookInfo` adresi doğru gösterse de anahtar yanlış olabilir.
 - Taslak yayınlamadan önce dosyaların `main`'de olup olmadığına bak, çünkü eski paketler yayınlanmış yazıları yeniden içerebiliyor (wearkmedia #85: 11 dosya zaten canlıydı).
+
+## 35. ARAMA VE ÜRÜN REHBERİ (30 Aralık 2026) — yayında
+
+- Arama: `lib/search.ts`, `/api/search`, `components/layout/ProductSearch.tsx`. Takma ad eklemek için ürün JSON'una `synonyms` / `searchTags` / `searchPriority`, sonra `npx tsx scripts/generate-product-index.ts`.
+- "Goed om te weten" bloğu: `components/sections/ProductGuide.tsx` (7 sayfa; fiyatlar ürün verisinden).
+- Karşılaştırma için başlangıç (28.09–28.12): ürün sayfaları 645 gösterim / 23 tık; "happy juice" aramaları 99 / 3. ~10.02.2027'de karşılaştır.
+- Açık: (1) Kullanıcı Sunset'in tek satıldığını söylüyor; NL mağaza listesinde (30.12, girişsiz) yoktu. Ürün linkini kullanıcıdan almadan `unavailable` bayrağını kaldırma, çünkü düğme mağaza ana sayfasına düşer. (2) Kanıtsız puanlar ("4.8/5 (750+ reviews)", 11 üründe 4.5/500) duruyor. (3) Amare NL banner'ı ücretsiz kargo için 100 € diyor, sitede 175 € yazıyor; doğrulanmalı.
