@@ -283,7 +283,7 @@ Affiliate ID: 2075008
 
 #### 🎁 Pakketten & Bundels
 - Happy Juice Pack, FundaMentals Pack®, DermaBiotics Pack, Kids Pack
-- Altijd tonen als "beste waarde" — hogere orderwaarde → gratis verzending vanaf €175
+- Altijd tonen als "beste waarde" — hogere orderwaarde → gratis verzending vanaf €100
 
 ### Productprioritering op de site
 1. **Happy Juice Pack** — meest populair, eerste positie
@@ -313,7 +313,7 @@ Affiliate ID: 2075008
 ```
 🛡️  30 dagen geld-terug-garantie
 🎁  €8 korting op eerste bestelling
-🚚  Gratis verzending vanaf €175
+🚚  Gratis verzending vanaf €100
 🌿  100% natuurlijke ingrediënten
 ⭐  10.000+ tevreden klanten wereldwijd
 ```
@@ -1471,3 +1471,5 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 - Rakam yazmadan önce Amare etiket görselini oku, çünkü eski site metinleri yanlış çıktı.
 - Etiketi olmayan ürünlerde (NexCollagen, Restore, Ignite, serum/şampuan) içerik tablosu yok; tahmin ekleme.
 - Puan, yorum sayısı ve "10.000+ klanten" kaldırıldı (30.12), çünkü kaynağı yoktu. Gerçek yorum sistemi olmadan puan ekleme.
+
+- Gratis verzending: vanaf €100 (bevestigd door de eigenaar, 30.12.2026). Schrijf nooit meer €175. Homepage-testimonials blijven op verzoek van de eigenaar staan.

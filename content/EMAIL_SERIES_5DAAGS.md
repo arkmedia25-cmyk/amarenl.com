@@ -147,7 +147,7 @@ Dit is wat ik je aanraad om mee te beginnen:
 
 **Jouw voordeel als nieuwe klant:**
 - ✅ €8 korting op je eerste bestelling
-- ✅ Gratis verzending vanaf €175
+- ✅ Gratis verzending vanaf €100
 - ✅ 30 dagen geld-terug-garantie (zelfs als de verpakking leeg is!)
 
 **[Bekijk de Happy Juice Pack met €8 korting →]**

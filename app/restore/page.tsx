@@ -408,7 +408,7 @@ export default function RestorePage() {
             <AffiliateCTA label="Bestel nu — Abonnement €29,70/maand" product="restore" variant="urgency" />
           </div>
           <p className="mt-4 text-[10px] text-white/60">
-            🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf €175 &middot; 📦 Direct van Amare
+            🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf €100 &middot; 📦 Direct van Amare
           </p>
         </div>
       </section>

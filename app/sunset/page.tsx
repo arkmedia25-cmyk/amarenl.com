@@ -505,7 +505,7 @@ export default function SunsetPage() {
           </div>
           <p className="mt-4 text-[10px] text-white/60">
             🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf
-            €175 &middot; 📦 Direct van Amare
+            €100 &middot; 📦 Direct van Amare
           </p>
         </div>
       </section>

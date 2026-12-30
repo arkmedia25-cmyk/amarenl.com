@@ -189,7 +189,7 @@ export default function Contact() {
                     <span className="font-bold text-[var(--color-text)]">Bestellen:</span> Je bestelt via de officiële Amare.com website. Klik op &quot;Bestel bij Amare&quot; bij een product.
                   </li>
                   <li>
-                    <span className="font-bold text-[var(--color-text)]">Verzending:</span> Gratis verzending vanaf €175. Levering binnen 3-5 werkdagen in Nederland.
+                    <span className="font-bold text-[var(--color-text)]">Verzending:</span> Gratis verzending vanaf €100. Levering binnen 3-5 werkdagen in Nederland.
                   </li>
                   <li>
                     <span className="font-bold text-[var(--color-text)]">Retourneren:</span> 30 dagen geld-terug-garantie via Amare Global.

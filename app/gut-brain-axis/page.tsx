@@ -454,7 +454,7 @@ export default function GutBrainAxisPage() {
           />
           <p className="mt-4 text-[10px] text-white/60">
             🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf
-            €175
+            €100
           </p>
         </div>
       </section>

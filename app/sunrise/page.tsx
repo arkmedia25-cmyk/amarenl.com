@@ -294,7 +294,7 @@ export default function SunrisePage() {
           <h2 className="text-2xl md:text-3xl font-cormorant font-bold text-white mb-3">Start je ochtend met 22 superfoods</h2>
           <p className="text-sm text-white/80 mb-6 max-w-lg mx-auto">Probeer Sunrise 30 dagen risicovrij. Niet tevreden? Geld terug.</p>
           <AffiliateCTA label="Bestel nu — Abonnement €85,78/maand" product="sunrise-2-pack" variant="urgency" />
-          <p className="mt-4 text-[10px] text-white/60">🛡️ 30 dagen garantie &middot; 🚚 Gratis verzending vanaf €175 &middot; 📦 Vanuit Nederland</p>
+          <p className="mt-4 text-[10px] text-white/60">🛡️ 30 dagen garantie &middot; 🚚 Gratis verzending vanaf €100 &middot; 📦 Vanuit Nederland</p>
         </div>
       </section>
 

@@ -130,7 +130,7 @@ export default function FeaturedProducts() {
             </div>
             <div>
               <p className="text-2xl font-bold text-[var(--color-primary)] mb-2">Gratis Verzending</p>
-              <p className="text-sm text-[var(--color-text-muted)]">Vanaf €175 (of abonnement -10%)</p>
+              <p className="text-sm text-[var(--color-text-muted)]">Vanaf €100 (of abonnement -10%)</p>
             </div>
           </div>
         </div>

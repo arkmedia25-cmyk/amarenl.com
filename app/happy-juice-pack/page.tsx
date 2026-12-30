@@ -331,7 +331,7 @@ export default function HappyJuicePackPage() {
             <AffiliateCTA label="Bestel nu — Abonnement €155,33/maand" product="happy-juice-pack-amare-edge-mango" variant="urgency" />
           </div>
           <p className="mt-4 text-[10px] text-white/60">
-            🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf €175 &middot; 📦 Direct van Amare
+            🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf €100 &middot; 📦 Direct van Amare
           </p>
         </div>
       </section>

@@ -39,7 +39,7 @@ export default function GuaranteeBlock() {
             <div>
               <h3 className="text-xl font-bold font-cormorant mb-2">Gratis Verzending</h3>
               <p className="text-sm text-white/80 leading-relaxed">
-                Bestel voor meer dan <strong>€175</strong> en wij betalen de verzendkosten. Je pakket wordt direct vanuit Amare geleverd.
+                Bestel voor meer dan <strong>€100</strong> en wij betalen de verzendkosten. Je pakket wordt direct vanuit Amare geleverd.
               </p>
             </div>
           </div>

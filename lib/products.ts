@@ -400,7 +400,7 @@ export function buildProductMetaTitle(shortName: string, tagline: string): strin
  */
 export function buildProductMetaDescription(shortName: string, tagline: string): string {
   const base = `${shortName}: ${tagline}.`;
-  const longSuffix = " 30 dagen garantie, gratis verzending vanaf €175.";
+  const longSuffix = " 30 dagen garantie, gratis verzending vanaf €100.";
   const shortSuffix = " 30 dagen garantie.";
 
   if ((base + longSuffix).length <= META_DESC_MAX) return base + longSuffix;

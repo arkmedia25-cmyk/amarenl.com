@@ -102,7 +102,7 @@ export default async function ProductPage({ params }: Props) {
     {
       question: "Wat als het niet werkt? Is er garantie?",
       answer:
-        "Amare biedt 30 dagen geld-terug garantie — zelfs als de verpakking leeg is. Je kunt het product een volledige maand uitproberen. Ben je niet tevreden? Dan krijg je je geld terug, zonder gedoe. Dit geldt ook voor je eerste bestelling. Daarnaast krijg je als nieuwe klant €8 welkomstkorting en is verzending gratis vanaf €175.",
+        "Amare biedt 30 dagen geld-terug garantie — zelfs als de verpakking leeg is. Je kunt het product een volledige maand uitproberen. Ben je niet tevreden? Dan krijg je je geld terug, zonder gedoe. Dit geldt ook voor je eerste bestelling. Daarnaast krijg je als nieuwe klant €8 welkomstkorting en is verzending gratis vanaf €100.",
     },
     // Extra FAQ als er product-specifieke vragen zijn
     ...(product.faqNL?.length
@@ -228,7 +228,7 @@ export default async function ProductPage({ params }: Props) {
                   🎁 €8 welkomstkorting
                 </span>
                 <span className="inline-flex items-center gap-1 bg-[var(--color-bg-soft)] text-[var(--color-primary)] text-[10px] font-bold px-3 py-1.5 rounded-full border border-[var(--color-border)]">
-                  🚚 Gratis verzending &ge;€175
+                  🚚 Gratis verzending &ge;€100
                 </span>
               </div>
 
@@ -438,7 +438,7 @@ export default async function ProductPage({ params }: Props) {
             {[
               { icon: "🛡️", title: "30 dagen garantie", desc: "Niet tevreden? Geld terug — zelfs als de verpakking leeg is." },
               { icon: "🎁", title: "€8 welkomstkorting", desc: "Nieuwe klanten krijgen korting op hun eerste bestelling." },
-              { icon: "🚚", title: "Gratis verzending", desc: "Bij bestellingen vanaf €175 betaal je geen verzendkosten." },
+              { icon: "🚚", title: "Gratis verzending", desc: "Bij bestellingen vanaf €100 betaal je geen verzendkosten." },
             ].map((item, i) => (
               <div key={i} className="bg-[var(--color-bg-soft)] rounded-xl p-5 border border-[var(--color-border)]">
                 <div className="text-2xl mb-2">{item.icon}</div>

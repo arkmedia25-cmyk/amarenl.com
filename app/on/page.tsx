@@ -125,7 +125,7 @@ export default function OnPage() {
         <h2 className="text-2xl md:text-3xl font-cormorant font-bold text-white mb-3">Klaar met die middagdip?</h2>
         <p className="text-sm text-white/80 mb-6 max-w-lg mx-auto">Probeer Amare ON 30 dagen risicovrij. Niet tevreden? Geld terug.</p>
         <AffiliateCTA label="Bestel ON nu → €27,41/maand" product="on" variant="urgency" />
-        <p className="mt-4 text-[10px] text-white/60">🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf €175 &middot; 📦 Direct van Amare</p>
+        <p className="mt-4 text-[10px] text-white/60">🛡️ 30 dagen geld-terug-garantie &middot; 🚚 Gratis verzending vanaf €100 &middot; 📦 Direct van Amare</p>
       </div>
     </section>
 

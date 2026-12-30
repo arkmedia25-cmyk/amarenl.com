@@ -35,7 +35,7 @@ export const homeFaqs: HomeFaq[] = [
   {
     question: "Wat zijn de verzendkosten naar Nederland?",
     answer:
-      "Bij bestellingen boven de €175 geniet je van gratis verzending binnen Nederland. Voor kleinere bestellingen worden de standaard verzendtarieven van Amare toegepast tijdens het afrekenen.",
+      "Bij bestellingen boven de €100 geniet je van gratis verzending binnen Nederland. Voor kleinere bestellingen worden de standaard verzendtarieven van Amare toegepast tijdens het afrekenen.",
   },
   {
     question: "Hoe lang duurt de levering?",

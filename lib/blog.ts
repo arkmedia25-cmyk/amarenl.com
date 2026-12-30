@@ -396,7 +396,7 @@ export const blogPosts: BlogPost[] = [
       <p>Per jaar bespaar je met de bundel €738,12 ten opzichte van losse abonnementen. Dat is ruim 4 maanden gratis supplementen — alleen door ze in één bundel te bestellen.</p>
       <h2>De verborgen kosten van los kopen</h2>
       <p>De prijs per maand is niet het hele verhaal. Los kopen brengt verborgen kosten met zich mee:</p>
-      <p><strong>Verzendkosten.</strong> Amare rekent verzendkosten onder €175. Koop je los, dan start je met één product van €71,83 (MentaBiotics) — onder de gratis-verzending-drempel. De Happy Juice Pack (€143,08) zit dichter bij die grens, en met het abonnement krijg je vaak free shipping. Elke losse bestelling die verzendkosten met zich meebrengt, verkleint het prijsvoordeel van "goedkoop beginnen".</p>
+      <p><strong>Verzendkosten.</strong> Amare rekent verzendkosten onder €100. Koop je los, dan start je met één product van €71,83 (MentaBiotics) — onder de gratis-verzending-drempel. De Happy Juice Pack (€143,08) zit dichter bij die grens, en met het abonnement krijg je vaak free shipping. Elke losse bestelling die verzendkosten met zich meebrengt, verkleint het prijsvoordeel van "goedkoop beginnen".</p>
       <p><strong>Administratieve last.</strong> Drie losse abonnementen betekent drie startdata, drie facturen, drie momenten waarop je voorraad opraakt. De Happy Juice Pack is één doos met een uniforme cyclus — je bestelt, ontvangt en gebruikt alles synchroon. Voor drukke professionals is dit gemak geld waard.</p>
       <p><strong>Timing van opstarten.</strong> Supplementen werken cumulatief. Als je MentaBiotics in januari start, Energy+ in maart en EDGE+ in mei, verspreid je de opbouwfase over een half jaar — terwijl de volledige synergie van de drie formules pas in mei begint. Met de bundel start je alles tegelijk; binnen 4 tot 8 weken ervaar je het volledige effect van de combinatie.</p>
       <h2>Wanneer kies je voor los, en wanneer voor de bundel?</h2>
@@ -1610,7 +1610,7 @@ export const blogPosts: BlogPost[] = [
       <p>De <strong>HL5 2-Pack</strong> levert twee maandvoorraden (2 x 30 porties) in één bestelling tegen een lagere prijs per portie dan de losse aankoop. Hier is waarom dat voordelig is:</p>
       <ul>
         <li><strong>Lagere prijs per portie:</strong> Met het abonnement op de 2-Pack betaal je rond de €65,21 per maandvoorraad, terwijl een losse HL5 op abonnementsbasis duurder uitvalt. Op jaarbasis scheelt dat al snel tientallen euro's.</li>
-        <li><strong>Minder verzendkosten:</strong> Bij bestellingen boven €175 is de verzending gratis. De 2-Pack komt daar met €130,42 dicht bij in de buurt — combineer met één ander product en je verzending is gratis.</li>
+        <li><strong>Minder verzendkosten:</strong> Bij bestellingen boven €100 is de verzending gratis. De 2-Pack komt daar met €130,42 dicht bij in de buurt — combineer met één ander product en je verzending is gratis.</li>
         <li><strong>Nooit zonder:</strong> Eén bestelling, twee maanden voorraad. Geen gedoe met maandelijks opnieuw bestellen of het risico dat je een paar dagen zonder zit.</li>
       </ul>
       <p>Collageen werkt cumulatief — hoe consistenter je het inneemt, hoe beter de resultaten. Een 2-Pack ondersteunt die consistentie.</p>
@@ -1665,7 +1665,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Sunrise:</strong> 22 superfoods + 9 vitamines voor de ochtendbasis</li>
         <li><strong>HL5:</strong> 5 g vloeibaar collageen Type 1 & 3 voor huid, haar en nagels</li>
       </ul>
-      <p>Met de Basic bundel ben je goed voor ongeveer <strong>€277,68 per maand</strong> op abonnementsbasis — een besparing van 15-20% ten opzichte van losse aankopen. Verzending is gratis (boven €175).</p>
+      <p>Met de Basic bundel ben je goed voor ongeveer <strong>€277,68 per maand</strong> op abonnementsbasis — een besparing van 15-20% ten opzichte van losse aankopen. Verzending is gratis (boven €100).</p>
 
       <h2>Happy Lifestyle Pack Pro — voor de volledige ervaring</h2>
       <p>De Pro variant tilt het naar een hoger niveau met tot <strong>15 producten</strong>, inclusief:</p>
@@ -1696,10 +1696,10 @@ export const blogPosts: BlogPost[] = [
       <p>Ja, je abonnement is flexibel. Je kunt de ene maand Basic bestellen en de volgende maand upgraden naar Pro — of andersom. De abonnementskorting blijft van toepassing zolang je een actief abonnement hebt. Aanpassingen kunnen eenvoudig via je Amare account of door contact op te nemen met de klantenservice.</p>
 
       <h3>Wat is het prijsverschil tussen de Happy Lifestyle Pack en los kopen?</h3>
-      <p>De besparing loopt op naarmate je meer producten in de bundel hebt. Bij de Basic bundel bespaar je ongeveer 15-20% ten opzichte van losse abonnementsprijzen. Bij de Pro bundel kan de besparing oplopen tot 25% — dat is honderden euro's per jaar. Plus: je betaalt één keer verzendkosten (gratis boven €175) in plaats van per product.</p>
+      <p>De besparing loopt op naarmate je meer producten in de bundel hebt. Bij de Basic bundel bespaar je ongeveer 15-20% ten opzichte van losse abonnementsprijzen. Bij de Pro bundel kan de besparing oplopen tot 25% — dat is honderden euro's per jaar. Plus: je betaalt één keer verzendkosten (gratis boven €100) in plaats van per product.</p>
 
       <h3>Zit de €8 nieuwe-klant-korting ook op de Happy Lifestyle Pack?</h3>
-      <p>De €8 korting is beschikbaar op je eerste bestelling, ook als die eerste bestelling een Happy Lifestyle Pack is. Combineer dit met de gratis verzending (de bundel zit ruim boven €175) en je eerste maand is meteen de voordeligste. Na je eerste bestelling geldt het standaard abonnementstarief.</p>
+      <p>De €8 korting is beschikbaar op je eerste bestelling, ook als die eerste bestelling een Happy Lifestyle Pack is. Combineer dit met de gratis verzending (de bundel zit ruim boven €100) en je eerste maand is meteen de voordeligste. Na je eerste bestelling geldt het standaard abonnementstarief.</p>
 
       <h2>Conclusie</h2>
       <p>De Happy Lifestyle Pack is de ultieme keuze voor wie serieus werk wil maken van zijn of haar welzijn. Geen gedoe met het uitzoeken van losse producten, geen twijfel of je iets vergeet — één bundel, één bestelling, één prijs. De Basic is de perfecte upgrade vanaf de Happy Juice Pack; de Pro is voor de echte wellness-enthousiasteling.</p>
