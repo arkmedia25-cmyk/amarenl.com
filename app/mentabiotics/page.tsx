@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
@@ -196,6 +197,8 @@ export default function MentaBioticsPage() {
           </div>
         </div>
       </section>
+
+      <ProductGuide slug="mentabiotics" />
 
       {/* ── Wat is MentaBiotics? ── */}
       <section className="py-16 bg-white">

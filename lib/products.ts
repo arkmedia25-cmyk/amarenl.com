@@ -123,6 +123,11 @@ export interface Product {
 
   // Voorraad (tijdelijk niet leverbaar bij Amare)
   unavailable?: boolean;
+
+  // Site-zoekfunctie (lib/search.ts). searchPriority: hoger = bovenaan; 0 = geen boost.
+  synonyms: string[];
+  searchTags: string[];
+  searchPriority: number;
 }
 
 // ── Categories ─────────────────────────────────────────────────────────────
@@ -196,6 +201,9 @@ interface RawProduct {
   publishedAt?: string;
   updatedAt?: string;
   unavailable?: boolean;
+  synonyms?: string[];
+  searchTags?: string[];
+  searchPriority?: number;
 }
 
 function normalizeProduct(p: RawProduct): Product {
@@ -254,6 +262,10 @@ function normalizeProduct(p: RawProduct): Product {
     publishedAt: p.publishedAt ?? '',
     updatedAt: p.updatedAt ?? '',
     unavailable: p.unavailable ?? false,
+
+    synonyms: p.synonyms ?? [],
+    searchTags: p.searchTags ?? [],
+    searchPriority: p.searchPriority ?? 0,
   };
 }
 

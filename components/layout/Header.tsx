@@ -7,6 +7,7 @@ import Image from "next/image";
 import { Menu, X, ArrowRight, ChevronDown } from "lucide-react";
 import { getAffiliateUrl, AFFILIATE_BASE_URL } from "@/lib/products";
 import { SITE_NAME } from "@/lib/site-config";
+import ProductSearch from "@/components/layout/ProductSearch";
 
 // Paginapad → productslug, alleen voor pagina's met één ondubbelzinnig product
 // (geen bundels/gidsen zoals happy-juice-pack of magnesium-supplement). Op deze
@@ -136,6 +137,7 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
+          <ProductSearch />
           <a
             href={ctaUrl}
             target="_blank"

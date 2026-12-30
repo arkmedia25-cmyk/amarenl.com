@@ -65,5 +65,24 @@
   "isPack": false,
   "priority": 1,
   "publishedAt": "2024-01-15",
-  "updatedAt": "2026-09-13"
+  "updatedAt": "2026-09-13",
+  "synonyms": [
+    "Happy Juice",
+    "Happy Juice Pack",
+    "Happy Juice Edge Plus Mango",
+    "Happy Juice Pack Edge Plus (Mango)",
+    "Amare Happy Juice Mango"
+  ],
+  "searchTags": [
+    "bağırsak sağlığı",
+    "gut health",
+    "mutlu bağırsak",
+    "doğal enerji",
+    "amare happy juice",
+    "happy juice mango",
+    "darmgezondheid",
+    "energie drink",
+    "mentabiotics"
+  ],
+  "searchPriority": 100
 }

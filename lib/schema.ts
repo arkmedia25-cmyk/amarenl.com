@@ -146,6 +146,8 @@ export interface ProductSchemaInput {
   ratingCount?: number;
   /** Affiliate URL */
   affiliateUrl: string;
+  /** Andere namen waaronder mensen dit product zoeken */
+  alternateName?: string[];
   /** Launch Packs: eenmalige aankoop, geen abonnement — één vaste prijs (gebruik priceSubscription als de prijs) */
   oneTimeOnly?: boolean;
 }
@@ -165,6 +167,7 @@ export function generateProductSchema(input: ProductSchemaInput) {
     '@type': 'Product',
     name: input.nameNL || input.name,
     description: input.description,
+    ...(input.alternateName && { alternateName: input.alternateName }),
     sku: input.slug,
     url: productUrl,
     ...(input.image && {

@@ -66,7 +66,26 @@
     "isPack": false,
     "priority": 1,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-09-13"
+    "updatedAt": "2026-09-13",
+    "synonyms": [
+      "Happy Juice",
+      "Happy Juice Pack",
+      "Happy Juice Edge Plus Mango",
+      "Happy Juice Pack Edge Plus (Mango)",
+      "Amare Happy Juice Mango"
+    ],
+    "searchTags": [
+      "bağırsak sağlığı",
+      "gut health",
+      "mutlu bağırsak",
+      "doğal enerji",
+      "amare happy juice",
+      "happy juice mango",
+      "darmgezondheid",
+      "energie drink",
+      "mentabiotics"
+    ],
+    "searchPriority": 100
   },
   {
     "slug": "happy-juice-pack-amare-edge-watermelon",
@@ -2247,7 +2266,7 @@
       "CoQ10 (750 µg) voor mitochondriale energieproductie"
     ],
     "usage": {
-      "dosage": "Neem tot driemaal per dag 1 ml (20 druppels). Totaal 3 ml (60 druppels) per dag. Een flesje bevat 56 ml — voldoende voor 1 maand. Geschikt vanaf 12 jaar.",
+      "dosage": "Neem tot driemaal per dag 1 ml (20 druppels). Totaal 3 ml (60 druppels) per dag. Een flesje bevat 56 ml — bij 3 ml per dag ongeveer 18 dagen. Geschikt vanaf 12 jaar.",
       "timing": "Raadpleeg de verpakking",
       "duration": "Eerste effecten na 3-4 weken consistent gebruik"
     },
@@ -2436,9 +2455,7 @@
     "isPack": false,
     "priority": 15,
     "publishedAt": "2024-01-15",
-    "updatedAt": "2026-05-17",
-    "unavailable": true,
-    "unavailableNote": "Amare verkoopt Sunset in Nederland alleen binnen Triangle of Wellness Xtreme."
+    "updatedAt": "2026-05-17"
   },
   {
     "slug": "xtreme-56ml-2-pack",

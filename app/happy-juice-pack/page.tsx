@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProductGuide from "@/components/sections/ProductGuide";
 import Image from "next/image";
 import AffiliateCTA from "@/components/ui/AffiliateCTA";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
@@ -14,26 +15,30 @@ import {
   combineSchemas,
 } from "@/lib/schema";
 
-export const metadata: Metadata = {
-  title: `Amare Happy Juice Pack Kopen: Prijs & Inhoud | ${SITE_NAME}`,
-  description:
-    "Het Happy Juice Pack van Amare is de #1 bundel voor mentale energie, focus en een stabiele stemming. MentaBiotics + Energy+ + EDGE+. Bekijk het pakket →",
-  alternates: { canonical: "/happy-juice-pack" },
-  openGraph: {
-    title: `Amare Happy Juice Pack Kopen: Prijs & Inhoud | ${SITE_NAME}`,
-    description: "Het Happy Juice Pack van Amare is de #1 bundel voor mentale energie, focus en een stabiele stemming.",
-    url: "/happy-juice-pack",
-    type: "website",
-    siteName: `${SITE_NAME}`,
-    locale: "nl_NL",
-    images: [{ url: "/images/og-default.jpg", width: 1200, height: 630 }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `Amare Happy Juice Pack Kopen: Prijs & Inhoud | ${SITE_NAME}`,
-    description: "Het Happy Juice Pack van Amare is de #1 bundel voor mentale energie, focus en een stabiele stemming.",
-    images: ["/images/og-default.jpg"],
-  },
+const PRODUCT_ID = "happy-juice-pack-amare-edge-mango";
+const META_TITLE = `Amare Happy Juice Pack Kopen: Prijs & Inhoud | ${SITE_NAME}`;
+const META_DESCRIPTION =
+  "Amare Happy Juice® Mango: EDGE+ Mango, Energy+ en MentaBiotics in één pakket. Inhoud, cafeïne en prijs. Bestel via de officiële Amare webshop.";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const product = getProduct(PRODUCT_ID);
+  const image = { url: product?.image || "/images/og-default.jpg", alt: product?.images.alt || META_TITLE };
+  return {
+    title: META_TITLE,
+    description: META_DESCRIPTION,
+    keywords: ["Happy Juice Nederland", "Amare Happy Juice Mango", "Darmgezondheid supplement", "MentaBiotics EU", "Energy Plus Amare"],
+    alternates: { canonical: "/happy-juice-pack" },
+    openGraph: {
+      title: META_TITLE,
+      description: META_DESCRIPTION,
+      url: "/happy-juice-pack",
+      type: "website",
+      siteName: SITE_NAME,
+      locale: "nl_NL",
+      images: [{ ...image, width: 800, height: 800 }],
+    },
+    twitter: { card: "summary_large_image", title: META_TITLE, description: META_DESCRIPTION, images: [image] },
+  };
 }
 
 const faqs = [
@@ -55,7 +60,7 @@ const faqs = [
   {
     question: "Wat is het verschil tussen de Mango en Watermelon variant?",
     answer:
-      "Beide varianten bevatten exact dezelfde werkzame ingrediënten en doseringen. Het enige verschil is de smaak van de EDGE+ drank — Mango of Watermelon. Kies de smaak die je het meest aanspreekt. De Mango-variant is het populairst onder Nederlandse gebruikers.",
+      "Nee, niet helemaal. MentaBiotics en Energy+ zijn gelijk, maar EDGE+ Mango bevat 75 mg cafeïne per stickpack en EDGE+ Watermelon is cafeïnevrij. Wil je minder cafeïne, kies dan de Watermelon-variant.",
   },
   {
     question: "Kan ik Happy Juice combineren met andere Amare producten?",
@@ -67,6 +72,16 @@ const faqs = [
     answer:
       "Raadpleeg altijd eerst je arts voordat je supplementen combineert met voorgeschreven medicatie. Hoewel Amare producten gemaakt zijn met natuurlijke ingrediënten, kunnen interacties met bepaalde medicijnen niet worden uitgesloten. Je arts kent jouw medische geschiedenis en kan het beste adviseren.",
   },
+  {
+    question: "Wat zit er in het Happy Juice Pack Mango?",
+    answer:
+      "Drie producten: Amare EDGE+™ Mango (75 mg cafeïne per stickpack), Energy+ (ongeveer 27,6 mg cafeïne per portie) en MentaBiotics® (probiotica). Door de twee cafeïnebronnen niet bedoeld voor kinderen, zwangere of zogende vrouwen en mensen die gevoelig zijn voor cafeïne.",
+  },
+  {
+    question: "Waar koop je Happy Juice in Nederland en wie verzendt het?",
+    answer:
+      "Je bestelt in de officiële Amare webshop; Amare regelt betaling en verzending. VitaalRoute is een onafhankelijke Amare partner (ID 2075008) en verkoopt of verzendt zelf niets. Verzendkosten en levertijd zie je bij het afrekenen.",
+  },
 ];
 
 const ingredients = [
@@ -76,7 +91,7 @@ const ingredients = [
 ];
 
 export default function HappyJuicePackPage() {
-  const product = getProduct("happy-juice-pack-amare-edge-mango");
+  const product = getProduct(PRODUCT_ID);
   const affiliateUrl = getAffiliateUrl("happy-juice-pack-amare-edge-mango");
   const productImage = product?.image || "https://amarecdn.azureedge.net/webassets/web/prod/products/HJ_mango-EU-800_25.jpg";
 
@@ -89,8 +104,7 @@ export default function HappyJuicePackPage() {
     slug: "happy-juice-pack",
     priceRetail: 172.22,
     priceSubscription: 155.33,
-    ratingValue: 4.8,
-    ratingCount: 750,
+    alternateName: [...(product?.synonyms ?? []), "Amare Happy Juice® Trio Pack — Mango"],
     affiliateUrl: affiliateUrl,
   });
 
@@ -148,6 +162,8 @@ export default function HappyJuicePackPage() {
           </div>
         </div>
       </section>
+
+      <ProductGuide slug="happy-juice-pack-amare-edge-mango" />
 
       {/* ── Wat is het Happy Juice Pack? ── */}
       <section className="py-16 bg-white">
