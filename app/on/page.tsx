@@ -28,7 +28,7 @@ export default function OnPage() {
   const img = product?.images?.primary || "/images/products/on-shots.jpg";
 
   const schema = combineSchemas(
-    generateProductSchema({ name: "Amare ON", nameNL: "Amare ON", description: "Amare ON combineert guarana-cafeïne met B-vitamines (B1, B2, B3, B6, B12) voor snelle, natuurlijke energie zonder crash. Vloeibare framboos-grapefruit shot.", image: img, slug: "on", priceRetail: 30.45, priceSubscription: 27.41, ratingValue: 4.5, ratingCount: 500, affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/onshots" }),
+    generateProductSchema({ name: "Amare ON", nameNL: "Amare ON", description: "Amare ON combineert guarana-cafeïne met B-vitamines (B1, B2, B3, B6, B12) voor snelle, natuurlijke energie zonder crash. Vloeibare framboos-grapefruit shot.", image: img, slug: "on", priceRetail: 30.45, priceSubscription: 27.41, affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/onshots" }),
     generateFAQSchema(faqs),
     generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Amare ON", url: "/on" }])
   );
@@ -42,7 +42,7 @@ export default function OnPage() {
         <div className="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
           <div className="relative aspect-square rounded-2xl overflow-hidden bg-white border border-[var(--color-border)]"><Image src={img} alt="Amare ON — framboos-grapefruit energie shot" fill className="object-contain p-6" priority /></div>
           <div>
-            <div className="inline-flex items-center gap-2 mb-4"><span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Bestseller</span><span className="text-[9px] text-[var(--color-text-muted)]">⭐ 4.5/5 (500+ reviews)</span></div>
+            <div className="inline-flex items-center gap-2 mb-4"><span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Bestseller</span></div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-cormorant font-bold text-[var(--color-text)] mb-4 leading-tight">Amare <span className="text-[var(--color-primary)]">ON</span></h1>
             <p className="text-lg text-[var(--color-text-muted)] mb-2 leading-relaxed">De energie shot die wél werkt — guarana-cafeïne en B-vitamines, geen crash.</p>
             <p className="text-sm text-[var(--color-text-muted)] mb-6">Framboos-grapefruit smaak. <strong>Direct van Amare.</strong></p>
@@ -171,7 +171,7 @@ export default function OnPage() {
           <div className="flex flex-wrap justify-center gap-4 text-[10px] font-bold text-[var(--color-text-muted)] uppercase tracking-wider">
             <span>🛡️ 30 dagen garantie</span><span className="text-[var(--color-border)]">|</span>
             <span>⚡ Snelle energie</span><span className="text-[var(--color-border)]">|</span>
-            <span>🌿 Natuurlijke cafeïne</span>          </div>
+            <span>🌿 Cafeïne uit guarana</span>          </div>
           <p className="mt-6 text-[9px] text-[var(--color-text-muted)]">
             * Affiliate link — je betaalt hetzelfde bedrag, wij ontvangen een commissie.<br />
             * Deze uitspraken zijn niet beoordeeld door de NVWA. Voedingssupplementen zijn geen vervanging voor een gevarieerd voedingspatroon en een gezonde levensstijl.<br />

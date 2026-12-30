@@ -30,7 +30,7 @@ export default function EdgePlusPage() {
   const img = product?.images?.primary || "https://amarecdn.azureedge.net/webassets/web/prod/products/EU_Watermelon_800_25.jpg";
 
   const schema = combineSchemas(
-    generateProductSchema({ name: "Amare EDGE+™ Watermelon", nameNL: "Amare EDGE+™ Watermelon", description: "EDGE+ Watermelon is Amare's cafeïnevrije, plantaardige nootropicum met pantotheenzuur (Vit B5, 3 mg), goji, mango-extract, Terminalia chebula en Boswellia serrata. Ondersteunt focus, energiemetabolisme en dagelijkse vitaliteit. (De Mango-variant van EDGE+ bevat wél 75 mg natuurlijke cafeïne.)", image: img, slug: "edge-plus", priceRetail: 86.00, priceSubscription: 77.28, ratingValue: 4.5, ratingCount: 500, affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/amareedge-plus-watermelon" }),
+    generateProductSchema({ name: "Amare EDGE+™ Watermelon", nameNL: "Amare EDGE+™ Watermelon", description: "EDGE+ Watermelon is Amare's cafeïnevrije, plantaardige nootropicum met pantotheenzuur (Vit B5, 3 mg), goji, mango-extract, Terminalia chebula en Boswellia serrata. Ondersteunt focus, energiemetabolisme en dagelijkse vitaliteit. (De Mango-variant van EDGE+ bevat wél 75 mg natuurlijke cafeïne.)", image: img, slug: "edge-plus", priceRetail: 86.00, priceSubscription: 77.28, affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/amareedge-plus-watermelon" }),
     generateFAQSchema(faqs),
     generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "EDGE+", url: "/edge-plus" }])
   );
@@ -46,7 +46,7 @@ export default function EdgePlusPage() {
         <div className="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
           <div className="relative aspect-square rounded-2xl overflow-hidden bg-white border border-[var(--color-border)]"><Image src={img} alt="Amare EDGE+ Watermelon — cafeïnevrij nootropicum" fill className="object-contain p-6" priority /></div>
           <div>
-            <div className="inline-flex items-center gap-2 mb-4"><span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Cafeïnevrij</span><span className="text-[9px] text-[var(--color-text-muted)]">⭐ 4.5/5 (500+ reviews)</span></div>
+            <div className="inline-flex items-center gap-2 mb-4"><span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Cafeïnevrij</span></div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-cormorant font-bold text-[var(--color-text)] mb-4 leading-tight">Amare <span className="text-[var(--color-primary)]">EDGE+™</span> Watermelon</h1>
             <p className="text-lg text-[var(--color-text-muted)] mb-2 leading-relaxed">Het cafeïnevrije nootropicum voor focus, drive en dagelijkse mentale helderheid.</p>
             <p className="text-sm text-[var(--color-text-muted)] mb-4">Plantaardig, adaptogeen, geen crash. <strong>Direct van Amare.</strong></p>
