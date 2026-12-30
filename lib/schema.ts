@@ -142,8 +142,6 @@ export interface ProductSchemaInput {
   priceCurrency?: string;
   availability?: string;
   /** AggregateRating (0-5) */
-  ratingValue?: number;
-  ratingCount?: number;
   /** Affiliate URL */
   affiliateUrl: string;
   /** Andere namen waaronder mensen dit product zoeken */
@@ -271,16 +269,6 @@ export function generateProductSchema(input: ProductSchemaInput) {
       description: '30 dagen geld-terug-garantie — zelfs als de verpakking leeg is',
     },
   };
-
-  if (input.ratingValue && input.ratingCount) {
-    schema.aggregateRating = {
-      '@type': 'AggregateRating',
-      ratingValue: input.ratingValue,
-      reviewCount: input.ratingCount,
-      bestRating: 5,
-      worstRating: 1,
-    };
-  }
 
   return schema;
 }

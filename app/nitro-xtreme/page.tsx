@@ -38,7 +38,7 @@ export default function NitroXtremePage() {
   const img = product?.images?.primary || "/images/products/nitro-xtreme.jpg";
 
   const schema = combineSchemas(
-    generateProductSchema({ name: "Amare Nitro Xtreme 56ml", nameNL: "Amare Nitro Xtreme 56ml", description: "Nitro Xtreme is Amare's vloeibare noni-concentraat verrijkt met B-vitamines (B1, B3), zink, chroom en CoQ10. De middagboost binnen de Triangle of Wellness: Sunrise → Nitro → Sunset.", image: img, slug: "nitro-xtreme", priceRetail: 59.71, priceSubscription: 53.74, ratingValue: 4.5, ratingCount: 250, affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/nitro-xtreme" }),
+    generateProductSchema({ name: "Amare Nitro Xtreme 56ml", nameNL: "Amare Nitro Xtreme 56ml", description: "Nitro Xtreme is Amare's vloeibare noni-concentraat verrijkt met B-vitamines (B1, B3), zink, chroom en CoQ10. De middagboost binnen de Triangle of Wellness: Sunrise → Nitro → Sunset.", image: img, slug: "nitro-xtreme", priceRetail: 59.71, priceSubscription: 53.74, affiliateUrl: "https://www.amare.com/susp_2075008/nl-nl/nitro-xtreme" }),
     generateFAQSchema(faqs),
     generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Nitro Xtreme", url: "/nitro-xtreme" }])
   );
@@ -52,7 +52,7 @@ export default function NitroXtremePage() {
         <div className="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
           <div className="relative aspect-square rounded-2xl overflow-hidden bg-white border border-[var(--color-border)]"><Image src={img} alt="Amare Nitro Xtreme — noni vruchtenconcentraat" fill className="object-contain p-6" priority /></div>
           <div>
-            <div className="inline-flex items-center gap-2 mb-4"><span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Triangle of Wellness</span><span className="text-[9px] text-[var(--color-text-muted)]">⭐ 4.5/5 (250+ reviews)</span></div>
+            <div className="inline-flex items-center gap-2 mb-4"><span className="bg-[var(--color-primary)] text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Triangle of Wellness</span></div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-cormorant font-bold text-[var(--color-text)] mb-4 leading-tight">Amare <span className="text-[var(--color-primary)]">Nitro Xtreme</span></h1>
             <p className="text-lg text-[var(--color-text-muted)] mb-2 leading-relaxed">De middagboost van de Triangle of Wellness — noni, B-vitamines, zink en CoQ10.</p>
             <p className="text-sm text-[var(--color-text-muted)] mb-4">Vloeibaar concentraat; bij 3 ml per dag ongeveer 18 dagen per flesje. <strong>Direct van Amare.</strong></p>
