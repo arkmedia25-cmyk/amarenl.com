@@ -1459,5 +1459,5 @@ Amare NL leverde Restore en Ignite for HIM niet meer (hun product-URL redirect n
 - Arama: `lib/search.ts`, `/api/search`, `components/layout/ProductSearch.tsx`. Takma ad eklemek için ürün JSON'una `synonyms` / `searchTags` / `searchPriority`, sonra `npx tsx scripts/generate-product-index.ts`.
 - "Goed om te weten" bloğu: `components/sections/ProductGuide.tsx` (7 sayfa; fiyatlar ürün verisinden).
 - Karşılaştırma için başlangıç (28.09–28.12): ürün sayfaları 645 gösterim / 23 tık; "happy juice" aramaları 99 / 3. ~10.02.2027'de karşılaştır.
-- Sunset: normalde tek satılır, şu an Amare'de stokta olmadığı için görünmüyor (kullanıcı, 30.12). Sayfayı kaldırma, "geçici olarak yok" durumunda kalsın; stok gelince `unavailable` bayrağını kaldır.
+- Sunset: Amare'de şu an stokta yok, ama kullanıcı isteğiyle (30.12) sitede "yok" yazısı kaldırıldı; düğme Amare'ye gidiyor (mağaza ana sayfasına yönleniyor). Amaç ilgiyi ölçmek: GA4 `affiliate_click` (product_id=sunset) ve Cited `amare_klik`. Yazıyı geri koyma.
 - Açık: (2) Kanıtsız puanlar ("4.8/5 (750+ reviews)", 11 üründe 4.5/500) duruyor. (3) Amare NL banner'ı ücretsiz kargo için 100 € diyor, sitede 175 € yazıyor; doğrulanmalı.
