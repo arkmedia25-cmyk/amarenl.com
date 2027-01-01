@@ -1,6 +1,6 @@
 {
  "property": "sc-domain:vitaalroute.nl",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "rule": "NL kuyruğu — haftalık doldurma; sitemap tohumu",
  "items": [
   {
@@ -256,43 +256,51 @@
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/amare-sunset-review-omega-3-vitamine-d3-avondsupplement",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/amare-triangle-of-wellness-ervaringen-waarom-balans-voeding-en-vitaliteit-samenkomen",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/apotheek-of-groenteboer",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/ashwagandha-kopen-nederland-complete-gids",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/ashwagandha-vs-rhodiola-adaptogeen-vergelijking",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/b-vitamines-energie-supplement-nederland",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/berberine-bloedsuiker-metabolisme-supplement",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-collageen-supplement-2026-werkt-echt",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-01)",
+   "last_try": "2027-01-01"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-eiwitpoeder-2026-plantaardig-wei-vergelijking",
