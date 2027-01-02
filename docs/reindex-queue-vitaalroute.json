@@ -1,6 +1,6 @@
 {
  "property": "sc-domain:vitaalroute.nl",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "rule": "NL kuyruğu — haftalık doldurma; sitemap tohumu",
  "items": [
   {
@@ -304,43 +304,51 @@
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-eiwitpoeder-2026-plantaardig-wei-vergelijking",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-eiwitshake-2026-kant-en-klaar-of-zelf-mixen",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "requested",
+   "note": "NEUTRAL: Discovered - currently not indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-multivitamine-supplementen-vergelijking",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-probiotica-2026-kopen-vergelijken",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-supplementen-haar-nagels-werkt-echt",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/beste-supplementen-tegen-vermoeidheid-energie",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/biotine-haar-nagels-werkt-het-echt",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "indexed",
+   "note": "PASS: Submitted and indexed (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/borrelende-buik-gas-lucht-darmen",
-   "status": "pending",
-   "note": "sitemap tohumu"
+   "status": "requested",
+   "note": "NEUTRAL: URL is unknown to Google (2027-01-02)",
+   "last_try": "2027-01-02"
   },
   {
    "url": "https://vitaalroute.nl/blogs/nieuws/botgezondheid-calcium-vitamine-d-k2",
